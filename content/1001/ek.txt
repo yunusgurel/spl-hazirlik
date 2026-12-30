@@ -9,7 +9,7 @@ Aşağıdaki girişimlerden hangisi, tüzel kişiliği olmamasına rağmen SPKn 
 = Tüzel kişilik şartının istisnası yatırım fonudur.
 @q senaryo|3|Kanun'un istisnaları|7
 Halka açılmayı planlamayan bir bankanın pay sahibi sayısı 900'e çıkıyor. SPKn bakımından sonuç nedir?
-* Yalnız bu nedenle halka açık sayılmaz ~ Ortak sayısına ilişkin hüküm bankalara uygulanmaz.
+* Bu nedenle halka açık sayılmaz ~ Ortak sayısına ilişkin hüküm bankalara uygulanmaz.
 - Payları kendiliğinden halka arz olunmuş sayılır ve borsaya başvurur ~ Bu, diğer anonim ortaklıklar içindir.
 - İki yıl içinde ortak sayısını beş yüzün altına indirmek zorundadır ~ Böyle bir yükümlülük yoktur.
 - Faaliyet izni Kurulca iptal edilir ~ Ortak sayısı iptal nedeni değildir.
@@ -19,7 +19,7 @@ Halka açılmayı planlamayan bir bankanın pay sahibi sayısı 900'e çıkıyor
 @q senaryo|3|Kaydi sistem|11
 İki kişi, kayden izlenen bir payın sahibinin kim olduğu konusunda anlaşamıyor. MKK kayıtlarının niteliği nasıl değerlendirilir?
 * Kural olarak açıklayıcıdır ~ Kitaba göre kurucu nitelik benimsenmemiştir.
-- Her durumda kurucudur; hak yalnız kayıtla doğar ~ Kural bunun tersidir.
+- Kural olarak kurucudur ~ Kitaba göre açıklayıcı kayıt sistemi benimsenmiştir.
 - Hiçbir hukuki değeri yoktur ~ Kaydi sistemde kayıt esastır.
 - Yalnız senet basılırsa geçerli olur ~ Haklar ayrıca senede bağlanmaz.
 - Kamu tüzel kişisi tuttuğu için kesindir ~ MKK özel hukuk tüzel kişisidir.

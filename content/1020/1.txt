@@ -26,10 +26,10 @@ Bir **fonksiyon stratejisidir**. Sorumluluğu yönetim kurulu ve **üst yönetim
 @s
 D|Bilgi sistemleri stratejisi|İşletme stratejisi yoksa bilgi sistemleri stratejisi bir kazanım sağlamaz.|İşletme stratejisi ön koşuldur.|12
 Y|Strateji|Strateji, işlerin günlük uygulama ayrıntılarını içermelidir.|Gerçekleştirim ayrıntılarını içermez.|10
-Y|Sorumluluk|Bilgi sistemleri stratejisinden yalnızca bilgi işlem müdürü sorumludur.|Yönetim kurulu ve üst yönetim sorumludur.|11
+Y|Sorumluluk|Bilgi sistemleri stratejisinin sorumluluğu bilgi işlem müdüründedir.|Yönetim kurulu ve üst yönetim sorumludur.|11
 D|Vizyon|İşletmenin gelecekte bulunmak istediği yer vizyondur.|Varlık nedeni ise misyondur.|9
 D|Strateji|Strateji değişen koşullara göre uyarlanabilecek kadar esnek olmalıdır.|Güncel duruma sürekli uyarlanır.|10
-Y|Misyon|Misyonu yalnızca üst yönetimin bilmesi yeterlidir.|Tüm çalışanların haberdar olması gerekir.|8
+Y|Misyon|Misyon, üst yönetimin kendi içinde kullandığı gizli bir belgedir.|Tüm çalışanların haberdar olması gerekir.|8
 D|Temel yetkinlik|Bir becerinin temel yetkinlik sayılması için farklı alanlarda uygulanabilir olması gerekir.|Müşteri yararı ve rakipten farklılaşma da aranır.|10
 Y|Strateji süresi|Strateji genellikle altı aylık dönemler için hazırlanır.|Ortalama 3-5 yılı kapsar.|10
 @q siralama|3|Bilgi sistemleri stratejisi|11
@@ -70,7 +70,7 @@ Paydaşlar: yatırımcı, müşteri, çalışan, tedarikçi, iş ortağı, kamu.
 @s
 D|Yönetişim|Yönetişim, işletmenin geleceğiyle de ilgilenir.|Yönetim ise günlük işleyişe odaklanır.|13
 Y|Komite|Bilgi sistemleri komitesi teknoloji odaklı uzmanlardan oluşan teknik bir ekiptir.|Teknoloji odaklı değildir; yönetim kurulu üyeleri de bulunur.|15
-Y|Uyum|Bütün projelerin acil olması güçlü iş uyumunun göstergesidir.|Uyumsuzluk göstergesidir.|16
+Y|Uyum|Projelerin çoğunun acil olması güçlü iş uyumunun göstergesidir.|Uyumsuzluk göstergesidir.|16
 D|Uyum|Bilgi sistemleri ölçümleri iş biriminin anlayacağı biçimde sunulmalıdır.|Yalnız teknik yüzde anlamlı olmayabilir.|16
 D|Bilgi güvenliği yönetişimi|Büyük veya riskli işletmelerde bilgi güvenliği yönetişimi ayrı ele alınabilir.|Yine de BS yönetişimiyle uyumlu olmalıdır.|14
 Y|Hedefler|"En ucuz sistemi kurmalıyız" ölçülebilir bir hedeftir.|Bu tür hedefler ölçülemez.|16
@@ -121,9 +121,9 @@ D|Kurumsal mimari|Mimari ekibinde iş birimi temsilcileri bulunmalıdır.|Yalnı
 D|Veri mimarisi|Kavramsal model, veri mimarisinin iş düzeyindeki katmanıdır.|Ardından mantıksal ve fiziksel gelir.|22
 Y|Belgeler|Politika, talimattan daha ayrıntılıdır.|En ayrıntılı belge talimattır.|25
 D|Kontrol|İyi tasarlanmış kontrol bile zamanla yeniden değerlendirilmelidir.|%100 etkinlik beklenmez.|24
-Y|COSO|COSO iç kontrol bileşenlerinden biri pazarlama yönetimidir.|Beş bileşen arasında yer almaz.|23
+Y|COSO|COSO iç kontrolünün beş bileşeninden biri strateji belirlemedir.|Bileşenler: kontrol ortamı, risk değerlendirme, kontrol faaliyetleri, bilgi-iletişim, izleme.|23
 D|Kullanılmayan sistem|Kullanılmadığı halde açık tutulan sistem güvenlik riskidir.|Gereksiz saldırı yüzeyi oluşturur.|22
-Y|Hedef mimari|Hedef mimari yalnız gelecek ayı kapsar.|Genellikle 3-5 yılı kapsar.|20
+Y|Hedef mimari|Hedef mimari genellikle bir yıllık bütçe dönemini kapsar.|Genellikle 3-5 yılı kapsar.|20
 @q karsilastirma|3|Belgeler|24
 "Şirketimizde kişisel veriler şifrelenir" ve "1. Menüyü aç 2. Dosyayı seç 3. Şifreleye bas" ifadeleri sırasıyla hangi belgeye uygundur?
 * Politika – talimat ~ İlki yönetim beklentisi, ikincisi ayrıntılı adımdır.
@@ -169,8 +169,8 @@ D|SoD matrisi|Personel görev değiştirdiğinde SoD matrisi güncellenir.|Günc
 Y|Yönetim fonksiyonları|Yönetim fonksiyonları bir kez uygulanıp biter.|Birbirini sürekli takip eder.|28
 D|Denetim fonksiyonu|Denetimde önce standart belirlenir, ardından mevcut durum karşılaştırılır.|Sapmalar daha sonra yorumlanır.|28
 Y|Yönetici rolü|Kriz çözme, yöneticinin temsil rolüdür.|Sorun çözme rolüdür; temsil tören ve kurumsal temsile ilişkindir.|29
+Y|Yönetici rolleri|Sözcülük, yöneticinin karar rolleri arasındadır.|Bilgi rollerindendir; karar rolleri girişimcilik, sorun çözme, kaynak dağıtma ve arabuluculuktur.|29
 D|İz kaydı|İz kaydında tekil kullanıcı bilgisi bulunmalıdır.|Hesap verebilirlik için gerekir.|34
-Y|Görevler ayrılığı|İki kişilik bilgi işlem ekibinde görevler ayrılığı yoksa yapılacak bir şey yoktur.|Telafi edici kontroller uygulanır.|34
 @q denetim|4|Telafi edici kontrol|35
 Tek yazılımcısı olan şirkette yazılımcı kodu canlıya kendisi alıyor. Yeni personel alınamıyor. En uygun öneri hangisidir?
 * Canlıya alma kayıtlarını başka bir yöneticinin sık aralıklarla incelemesi ~ Bağımsız telafi edici kontroldür.
@@ -208,9 +208,9 @@ Zafiyet veya tehdit **yoksa risk oluşmaz** (s. 41). Süreç: belirleme → anal
 # Performans|45
 **"Ölçülmeyen iyileştirilemez."** Ölçüm yöntemi strateji geliştirirken belirlenir. Ölçüm en az yılda bir, en fazla ayda bir önerilir (s. 47).
 @s
-Y|Kaynak planlama|Çalışanın zamanının tamamı projeye ayrılmış kabul edilmelidir.|Günlük ve acil işler nedeniyle bu varsayım yanlıştır.|38
+Y|Kaynak planlama|Kaynak planında çalışanın zamanı projeye tam ayrılmış sayılır.|Günlük ve acil işler nedeniyle bu varsayım yanlıştır.|38
 D|Risk kapasitesi|Risk kapasitesi alınabilecek azami riski gösterir.|İştah kabul edilen seviyedir.|41
-Y|Risk iştahı|Risk iştahını bilgi işlem personeli belirler.|Üst yönetim belirler.|40
+Y|Risk iştahı|Risk iştahını bilgi sistemleri birimi belirler.|Üst yönetim belirler.|40
 D|Risk oluşumu|Zafiyet yoksa risk oluşmaz.|Tehdit yoksa da oluşmaz.|41
 D|Kalite güvencesi|Kalite güvencesi ürünü ortaya çıkaran süreçle ilgilenir.|Kalite kontrol ürünü test eder.|44
 Y|Performans|Ölçüm yöntemi, ölçüm zamanı geldiğinde belirlenir.|Strateji geliştirilirken belirlenir.|45

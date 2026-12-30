@@ -63,7 +63,7 @@ Bir cihazın adresi 2001:db8::5, kendine dönüş adresi ::1. Aynı cihaz için 
 | Uzaktan erişim | Evden bağlanan kullanıcının ağı tehlikeye atması |
 @s
 D|Ağ alanları|Katmansız düz ağ tasarımı yerel alan ağı riskidir.|Saldırgan ağda kolay yayılır.|61
-Y|Ağ alanları|Hizmet sağlayıcısının altyapı zayıflığı yalnız iş istasyonunun riskidir.|Uzak alan ağı riskidir.|61
+Y|Ağ alanları|Hizmet sağlayıcının altyapı zayıflığı, iş istasyonu alanının riskidir.|Uzak alan ağı riskidir.|61
 @in g11
 @l
 # Üç savunma katmanı|73
@@ -72,7 +72,7 @@ Y|Ağ alanları|Hizmet sağlayıcısının altyapı zayıflığı yalnız iş is
 Bağlantının geldiği bölgeden şüphe varsa o bölge **düşük güvenlikli** kabul edilir. Risk büyüdükçe önlem de artar.
 @s
 D|Güvenlik bölgeleri|Güvenliği belirsiz bölgeden gelen bağlantı yüksek riskli sayılır.|Önlem buna göre alınır.|77
-Y|Derinliğine savunma|İşletim sistemi kullanılmayan bütün hizmetler açık tutularak korunur.|Gereksiz hizmetler kapatılır.|73
+Y|Derinliğine savunma|İşletim sisteminde kullanılmayan hizmetler ileride gerekebileceği için açık tutulur.|Gereksiz hizmetler kapatılır.|73
 @in g12
 @l
 # Güvenlik duvarı için iyi uygulama|80
@@ -84,7 +84,7 @@ Y|Derinliğine savunma|İşletim sistemi kullanılmayan bütün hizmetler açık
 - Tek duvara güvenme; katman ekle
 @s
 D|Güvenlik duvarı|Güvenlik duvarında varsayılan olarak reddet yaklaşımı önerilir.|Yalnız gereken trafiğe izin verilir.|80
-Y|Güvenlik duvarı|Yapılandırma yedeği yalnız güvenlik duvarının kendi üzerinde saklanmalıdır.|Yedek farklı bir ortamda tutulur.|80
+Y|Güvenlik duvarı|Güvenlik duvarının yapılandırma yedeği cihazın kendi üzerinde saklanır.|Yedek farklı bir ortamda tutulur.|80
 @q denetim|4|Güvenlik duvarı|80
 Güvenlik duvarı kuralı "hepsine izin ver, bilinen kötüleri engelle" biçiminde. Kurallar üç yıldır incelenmemiş. En doğru öneri nedir?
 * Varsayılan reddete geçip kuralları gözden geçirmek ~ İki eksik birlikte giderilir.
@@ -102,4 +102,4 @@ Güvenlik duvarı kuralı "hepsine izin ver, bilinen kötüleri engelle" biçimi
 - Kurumdan çıkan varlık **onay ve kayıtla** mı çıkıyor?
 @s
 D|Fiziksel denetim|Kurum dışına çıkan bilgi varlığı için onay ve kayıt süreci aranır.|Yetkisiz çıkış önlenir.|19
-Y|Fiziksel denetim|Ziyaretçi girişleri kayıt altına alınmasa da olur, yalnız personel yeterlidir.|Ziyaretçiler için de prosedür ve kayıt gerekir.|19
+Y|Fiziksel denetim|Ziyaretçi girişinde refakat varsa kayıt tutulmaz.|Ziyaretçi giriş ve çıkışları kayıt altına alınır.|19

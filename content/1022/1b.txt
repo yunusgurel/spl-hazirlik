@@ -34,13 +34,13 @@ Bir **ürün değil, ortamdır**. İş zekâsının (BI) çekirdeğidir. Operasy
 @s
 D|Veri ambarı|Veri ambarı bir ürün değil, bir ortamdır.|Bir bilgi sisteminin mimari yapısıdır.|30
 Y|Veri ambarı|Veri ambarı, işletmenin operasyonel veri tabanının içinde tutulur.|Operasyonel veri tabanından ayrı tutulur.|30
-Y|Veri tabanı türleri|NoSQL veri tabanları yalnızca yapılandırılmamış veriyi saklayabilir.|Yapılandırılmış veriyi de saklar ve işler.|27
+Y|Veri tabanı türleri|NoSQL veri tabanları yapılandırılmış veriyi saklayamaz.|Yapılandırılmış veriyi de saklar ve işler.|27
 D|Veri tabanı türleri|Kolon tabanlı veri tabanları, çok okuma yapılan büyük ortamlarda yüksek performans sağlar.|Veri ambarı ve iş zekâsı için kullanışlıdır.|27
 D|Şifreleme anahtarı|Şifrelenmiş yedeğe, şifreleme anahtarı olmadan erişilemez.|Bu nedenle anahtarın yedeği ve güvenliği ayrıca ele alınmalıdır.|29
 Y|Veri modelleri|Fiziksel veri modeli en soyut veri modelidir.|En az soyut olandır; en soyut olan kavramsal modeldir.|31
 Y|Normalleştirme|Normalleştirme, veri tabanının depolama ihtiyacını artırır.|Depolama ihtiyacını azaltma eğilimindedir; maliyeti sorgu performansında olabilir.|31
 D|Veri modelleri|Mantıksal veri modelleri teknik sistem gereksinimi belirtmez.|Veri türü ve uzunluklarını belirtir ama teknik gereksinim içermez.|31
-Y|Veri tabanı yedekleme|Yedekleme sıklığına yalnızca teknik birim karar vermelidir.|İş birimlerinin de katılımı ve yönetim onayı gerekir.|29
+Y|Veri tabanı yedekleme|Yedekleme sıklığına karar vermek teknik birimin işidir.|İş birimlerinin de katılımı ve yönetim onayı gerekir.|29
 D|Veri tabanı denetimi|İstemcilerdeki veri tabanı sürücüleri de sürüm kontrolüne tabi olmalıdır.|Sürücüler VTYS bağlantısı için elzemdir.|28
 @q senaryo|3|Veri tabanı türleri|28
 Bir banka, dolandırıcılık ağlarını bulmak için kişileri, hesapları ve aralarındaki transfer ilişkilerini düğüm ve bağlantılar olarak saklamak istiyor. En uygun veri tabanı hangisidir?
@@ -168,11 +168,11 @@ D|Hizmet modelleri|IaaS modelinde tüketici işletim sistemleri ve depolama üze
 Y|Hizmet modelleri|PaaS modelinde tüketici, işletim sistemi ve depolamayı kendisi yönetir.|Yalnız uygulamalar ve muhtemelen barındırma ayarları üzerinde kontrolü vardır.|39
 Y|Hizmet modelleri|IaaS modelinde tüketici temel bulut altyapısını da yönetir.|Hiçbir modelde temel altyapıyı tüketici yönetmez.|39
 D|Bulut tanımı|Beş temel özelliği taşımayan bir hizmet bulut değil, yalnızca dış kaynak kullanımıdır.|Bulut, dış kaynağın alt türü sayılabilir ama ayırt edici özellikleri vardır.|39
-Y|Dağıtım modelleri|Özel bulut mutlaka kuruluşun kendi tesisinde bulunmalıdır.|Tesis içinde veya dışında olabilir; üçüncü tarafça işletilebilir.|39
+Y|Dağıtım modelleri|Kuruluşun tesisi dışında bulunan bulut, özel bulut sayılmaz.|Tesis içinde veya dışında olabilir; üçüncü tarafça işletilebilir.|39
 Y|Bulut riski|Bulut hizmeti alınması, hizmetin taşıdığı riskleri sağlayıcıya devrederek ortadan kaldırır.|Riskler ortadan kalkmaz; dış kaynakta olduğu gibi sürer.|41
 D|Bulut güvenliği|Bulut güvenliği hem hizmet verenin hem hizmet alanın sorumluluğundadır.|Sınır, hizmet ve dağıtım modeline göre değişir.|40
 D|Bulut denetimi|Bulut denetiminde ilk yapılması gereken işletmenin bulut politikasını kontrol etmektir.|Politika geçiş sürecini, paydaşları ve riskleri tanımlar.|40
-Y|Kaynak havuzu|Kaynak havuzunda tüketici, kaynağın tam konumunu her zaman bilir ve belirler.|Genellikle bilmez; ancak ülke veya şehir düzeyinde bilebilir.|38
+Y|Kaynak havuzu|Kaynak havuzunda tüketici, kaynağın tam konumunu bilir ve belirler.|Genellikle bilmez; ancak ülke veya şehir düzeyinde bilebilir.|38
 D|Bulut denetimi|Denetim hakkı alınamadığında üçüncü taraf güvence raporları önem kazanır.|Bunların talep edilebilmesi sözleşme aşamasında düşünülmelidir.|42
 @q senaryo|3|Hizmet modelleri|39
 Bir aracı kurum buluttan sanal kaynak kiralıyor; işletim sistemini kendisi kuruyor, yamalıyor ve depolamayı yönetiyor. Fiziksel sunuculara ise karışmıyor. Kullanılan model hangisidir?
@@ -237,7 +237,7 @@ Denetçinin gündemi: kişisel verinin sınırlandırılması, iş verisinin kor
 D|3V|Büyük verinin üç ölçütü hacim, hız ve çeşitliliktir.|İngilizce karşılıkları Volume, Velocity, Variety'dir.|43
 Y|3V|Kaynağa göre toplam verinin yaklaşık %95'i yapılandırılmıştır.|Yapılandırılmış verinin payı yalnızca %5 olarak tahmin edilir.|43
 D|Veri gölü|Veri gölüne aktarılan verinin önceden temizlenmesi ve yapılandırılması gerekmez.|Veri ambarından temel farklarından biridir.|43
-Y|Veri gölü|Veri gölü yalnızca yapılandırılmamış veri saklar.|İki tür veriyi aynı anda saklar.|43
+Y|Veri gölü|Veri gölü yapılandırılmış veri saklamaz.|İki tür veriyi aynı anda saklar.|43
 Y|Hadoop ve Spark|Spark'ın ayırt edici özelliği veriyi ikincil depolamada analiz etmesidir.|Ana bellek üzerinde analiz eder; hız buradan gelir.|43
 D|Büyük veri denetimi|Veri büyüdükçe gizlilik riski de artar.|Yeni eklemeler verinin sınıfını ve riskini değiştirebilir.|44
 Y|Büyük veri denetimi|Büyük veri projeleri yeni teknoloji oldukları için mevcut kontrollerden bağımsız yürütülmelidir.|Kontrollerden bağımsız olmamalı, gerekirse kontroller uyarlanmalıdır.|44
@@ -295,7 +295,7 @@ Poliçe yenileme, fatura bilgisini tabloya alma, bayilere e-posta, ödeme mutaba
 @s
 D|YZ gözetimi|Yapay zekâ sistemleri üretime alındıktan sonra da gözetim altında tutulmalıdır.|Veri arttıkça sonuçlarda beklenmeyen değişiklikler olabilir.|47
 Y|YZ yönetişimi|Yapay zekâ projeleri geleneksel yazılım geliştirme süreçleriyle birlikte değerlendirilmelidir.|Kendine özgü riskleri vardır; ayrı veya uyarlanmış yönetişim gerekir.|47
-Y|Veri önyargısı|Verinin temizlenmesi, önyargı riskini kesin olarak ortadan kaldırır.|Temizleme süreci de kendi içinde önyargı taşıyabilir.|47
+Y|Veri önyargısı|Verinin temizlenmesi önyargı riskini ortadan kaldırır.|Temizleme süreci de kendi içinde önyargı taşıyabilir.|47
 D|YZ etiği|IOSCO çalışmalarında son karar mercii olarak insan gücü öngörülür.|Üst yönetimde sorumlu kişilerin sistemi anlaması da beklenir.|48
 Y|RPA|Robotik süreç otomasyonu, sık karar verilmesi gereken işler için uygundur.|Tekrara dayalı ve sıkça karar gerektirmeyen rutin işler içindir.|48
 D|YZ ve siber güvenlik|Yapay zekâ tabanlı IDS, imzası bulunmayan zararlı yazılımı tespit edebilir.|Kural ve imza yerine tahmin modeli kullanır.|46
@@ -368,7 +368,7 @@ Y|Düğüm türleri|Hafif düğümler, zincirin tüm kopyasını tutarak yeni bl
 D|PoW ve PoS|Hisse kanıtında blok üretimi, donanım sahipliğinden varlık sahipliğine geçmiştir.|Onaylayıcılar varlık kilitleyerek sürece katılır.|52
 Y|PoW ve PoS|Çalışma kanıtı, hisse kanıtına göre daha az enerji tüketir ve daha hızlıdır.|Tersi doğrudur.|52
 D|Anahtarlar|Genel anahtar özel anahtardan elde edilir, tersi mümkün değildir.|Asimetrik anahtarlamanın temelidir.|52
-Y|Anahtarlar|Genel anahtar ile cüzdan adresi her zaman aynı şeydir.|Adres, genel anahtardan algoritmayla üretilir.|53
+Y|Anahtarlar|Genel anahtar ile cüzdan adresi aynı şeydir.|Adres, genel anahtardan algoritmayla üretilir.|53
 Y|Kriptoloji|Blok zincirde blokların değişmezliği dijital imza ile sağlanır.|Değişmezlik özetleme (hash) ile, kimlik dijital imzayla sağlanır.|50
 D|PoW ve PoS|Çalışma kanıtında madenci, hedef değere ulaşana kadar nonce'u değiştirip özetlemeyi tekrarlar.|İş basittir; zorluğu milyonlarca kez tekrardadır.|51
 @q coklu|3|Kriptoloji|50
@@ -455,7 +455,7 @@ Sınırlar: yüksek maliyet, yavaşlık, hata riski, müsriflik. Uygun proje: **
 @s
 D|Cüzdanlar|Cüzdanlar kripto varlığın kendisini değil, ona erişen özel anahtarı tutar.|Varlık daima blok zincir üzerindedir.|57
 Y|Coin ve token|Yeni bir token üretmek için yeni bir blok zincir ağı kurmak gerekir.|Bu coin için geçerlidir; token mevcut zincirde akıllı sözleşmeyle üretilir.|54
-Y|ICO|ICO'ya katılan yatırımcı, ihraç eden şirkette mutlaka pay sahibi olur.|IPO'ya benzese de pay sahipliği hakkı vermeyebilir.|56
+Y|ICO|ICO'ya katılan yatırımcı, ihraç eden şirkette pay sahibi olur.|IPO'ya benzese de pay sahipliği hakkı vermeyebilir.|56
 D|CEX ve DEX|Merkezi borsalar, yavaşlık yarattığı için her alım satımda blok zincirle iletişime geçmez.|Zincir dışı çalışır ve kendi listelerini tutarlar.|57
 Y|MPC ve multisig|Multisig protokolünde tek bir özel anahtar parçalara bölünür.|Anahtarı bölen MPC'dir; multisig'de birden çok anahtar vardır.|59
 D|Ağ türleri|Hibrit blok zincirlerde katılım izne bağlı olduğundan %51 atağı yapılamaz.|Özel zincirlerin de bu saldırıya bağışıklığı vardır.|60

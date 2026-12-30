@@ -32,7 +32,7 @@ p{margin:0}small{font-size:13px;color:var(--mut)}
 .tiles button{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-align:left;color:var(--mut);font-size:14px;line-height:1.3}
 .tiles b{display:block;font-size:30px;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}.tiles i{font-style:normal;font-size:18px;color:var(--mut)}
 .tabs{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,1fr);padding:4px max(2px,calc((100vw - 680px)/2)) env(safe-area-inset-bottom);z-index:5}
-.tabs button{border:0;background:none;color:var(--mut);font-size:11px;line-height:1.2;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0;white-space:nowrap}
+.tabs button{border:0;background:none;color:var(--mut);font-size:12px;letter-spacing:-.01em;line-height:1.2;min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0;white-space:nowrap}
 .tabs [aria-current]{color:var(--act);font-weight:700}
 .part{padding:10px 4px 0;align-items:flex-end}.part h2{font-size:20px}.topic b{line-height:1.35}
 .done{display:inline-flex;gap:3px;align-items:center;color:var(--good);font-weight:650;flex:none}
@@ -75,7 +75,7 @@ details.card{display:block}details.review .stem{font-size:16px}
 .plain{list-style:none;margin:0;padding:0;display:grid;gap:6px}.plain .ok{color:var(--good)}.plain .no{color:var(--bad)}
 .stickybtn{position:sticky;bottom:calc(14px + env(safe-area-inset-bottom))}.result{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
 .toast{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;text-align:center;z-index:8}
-@media(max-width:374px){.tabs button{font-size:10px}.hero h1{font-size:30px}}
+@media(max-width:374px){.tabs button{font-size:11px}.hero h1{font-size:30px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 .exambar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}.exambar::-webkit-scrollbar{display:none}
@@ -92,3 +92,7 @@ details.card{display:block}details.review .stem{font-size:16px}
 .heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}.heat i{aspect-ratio:1;border-radius:4px;background:var(--soft)}.heat .l1{background:var(--sky)}.heat .l2{background:color-mix(in srgb,var(--act) 55%,var(--sky))}.heat .l3{background:var(--act)}
 .est{font-size:22px;font-variant-numeric:tabular-nums}.range{position:relative;height:12px;border-radius:6px;background:var(--soft)}.range i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--act)}.range .good{background:var(--good)}.range .mid{background:var(--mid)}.range .bad{background:var(--bad)}.range u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
 @media(min-width:700px){.opts button:hover:not(:disabled),.tap:hover{border-color:var(--act)}}
+
+.choose{padding:0;gap:0;overflow:hidden}.choose>button{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:center;text-align:left;border:0;background:none;color:inherit;padding:14px 16px;min-height:64px;font:inherit}.choose>button i{width:24px;height:24px;border-radius:8px;border:1.5px solid var(--mut);display:grid;place-items:center;color:var(--on)}.choose.on>button i{background:var(--act);border-color:var(--act)}.choose>button b{display:block;color:var(--act)}.choose.on{border-color:var(--act)}.choose .field{padding:0 16px 14px}
+.fold summary{list-style:none;cursor:pointer;display:grid;gap:2px;min-height:44px;align-content:center;position:relative;padding-right:28px}.fold summary::-webkit-details-marker{display:none}.fold summary::after{content:"";position:absolute;right:6px;top:50%;width:9px;height:9px;border:solid var(--act);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}.fold[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.review summary small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}

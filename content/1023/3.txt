@@ -4,7 +4,7 @@
 @t dikw|Bilgi|"Nasıl" sorusunu yanıtlayan düzey|97
 @t dikw|Bilgelik|"Neden" sorusunu yanıtlayan en üst düzey|97
 @t iz|Metaveri|Veri hakkında veri|97
-@t iz|İz kaydı (log)|Sistem ve ağda meydana gelen olayların kaydı|99
+@t iz|İz kaydı (log)|Sistem ve ağda meydana gelen olayların satır satır tutulduğu günlük|99
 @t iz|Zaman damgası|Elektronik verinin üretildiği veya değiştirildiği anı elektronik imzayla doğrulayan kayıt|99
 @t iz|SIEM|Farklı kaynaklardan gelen logları toplayıp ilişkilendiren sistem|100
 @t iz|Kişisel veri|Kimliği belirli veya belirlenebilir gerçek kişiye ait her türlü bilgi|97
@@ -28,7 +28,7 @@ Y|Yaşam döngüsü|Veri yaşam döngüsünün beş aşamasından biri değişti
 Y|Önem derecesi|Seviye 7 (debug), sistemin kullanım dışı olduğunu gösterir.|Bu 0 numaralı emergency seviyesidir.|100
 D|SIEM|SIEM farklı sistemlerin iz kayıtlarını ilişkilendirebilir.|Tek kaynaktan görülemeyen olay ortaya çıkar.|100
 D|İz kaydı|İz kaydının bütünlüğü için özet değer ve zaman damgası kullanılabilir.|Sonradan değişiklik anlaşılır.|99
-Y|İz kaydı|İz kaydı yalnızca başarılı işlemleri tutmalıdır.|Yetkisiz erişim denemeleri de kaydedilir.|99
+Y|İz kaydı|İz kaydında başarısız erişim denemelerine yer verilmez.|Yetkisiz erişim denemeleri de kaydedilir.|99
 Y|Metaveri|Metaveri, verinin şifrelenmiş halidir.|Veri hakkında veridir.|97
 D|Saklama|Kişisel veri içeren iz kaydı, saklama süresi bitince imha edilmelidir.|Süre KVKK çerçevesinde belirlenir.|100
 @q senaryo|3|SIEM|100
@@ -49,8 +49,8 @@ Bir uygulamanın logunda işlem türü ve yapan kullanıcı yazıyor. BSY Tebli�
 = Ne yapıldı, kim yaptı, ne zaman?
 @topic g16|6|Şifreleme, özet ve açık anahtar altyapısı|101-108
 @t kripto|Özet (hash)|Anahtarsız, her boyuttaki metinden sabit uzunlukta değer üreten yöntem|101
-@t kripto|Simetrik şifreleme|Aynı anahtarla şifreleme ve çözme|102
-@t kripto|Asimetrik şifreleme|Açık anahtarla şifreleyip gizli anahtarla çözme|103
+@t kripto|Simetrik şifreleme|Gizleme ve açmada aynı anahtarın kullanılması|102
+@t kripto|Asimetrik şifreleme|Gizlemede açık, çözmede gizli anahtarın kullanılması|103
 @t kripto|Tek kullanımlık şerit|Kırılması mümkün olmayan ama dağıtımı zor yapı|101
 @t pki|CA|Sertifikayı üreten otorite|106
 @t pki|RA|Talep sahibinin kimliğini doğrulayıp talebi ileten kayıt birimi|106
@@ -137,7 +137,7 @@ Hesap, uzak erişim, sertifika ve **SSH anahtarları** kaldırılır; güvenlik 
 @s
 D|Aşamalar|Düzenli testler, üçüncü taraf ilişkisinin sürdürme aşamasındadır.|Başlama aşamasında hizmet seviyesi ve gizlilik belirlenir.|113
 Y|Beyaz takım|Beyaz takım, savunma ekibiyle birlikte saldırıları durdurur.|Tarafsız hakemdir; saldırı ve savunmaya katılmaz.|111
-Y|Mor takım|Mor takım yalnızca test sonuçlarını belgeleyen gözlemcidir.|Saldıran ve savunan ekiplerle aktif çalışır.|111
+Y|Mor takım|Mor takım, tatbikatta kuralları gözeten tarafsız hakemdir.|Hakem beyaz takımdır; mor takım saldıran ve savunanı birlikte çalıştırır.|111
 D|Sonlandırma|Sözleşme bitince üçüncü tarafın uzak erişim yetkileri kaldırılır.|Fiziksel erişim ve sertifikalar da kapsamdadır.|113
 D|Veri konumu|BSY Tebliği kapsamında birincil ve ikincil sistemler yurt içinde barındırılır.|Veri konumu gizlilik açısından incelenir.|109
 Y|Yeşil takım|Yeşil takımın görevi kuruma saldırı düzenlemektir.|Sarı ve mavi takım arasında eğitim köprüsüdür.|112

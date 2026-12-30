@@ -118,12 +118,12 @@ Denetçi, son raporunu verdiği müşteride altı ay sonra müdür olmak istiyor
 @in y14
 @q denetim|3|Politika onayı|117
 Bilgi güvenliği politikasını ağ ekibi yazmış, ağ müdürü onaylamış ve yürürlüğe koymuş. Eksik olan nedir?
-* Üst yönetim onayı ~ Politikayı yönetim kurulu veya üst yönetim onaylar.
-- Politikanın ağ ekibince hazırlanması ~ Hazırlığa teknik ekip katılabilir.
-- Politikanın yazılı olması ~ Yazılı olması doğrudur.
-- Kurulun politikayı önceden onaylaması ~ Böyle bir onay aranmaz.
-- Politikanın dış denetçiye yazdırılması ~ Denetçi bağımsız kalmalıdır.
-= Politika yukarıdan onaylanır.
+* Üst yönetimin hazırlaması, yönetim kurulunun onaylaması ~ Tebliğ hazırlığı üst yönetime, onayı yönetim kuruluna verir.
+- Yönetim kurulunun hazırlaması, üst yönetimin onaylaması ~ Hazırlayan ve onaylayan yer değiştirmiştir.
+- Bilgi güvenliği sorumlusunun hazırlayıp kendisinin onaylaması ~ Onay yetkisi yönetim kurulundadır.
+- Üst yönetimin hazırlaması, Sermaye Piyasası Kurulunun onaylaması ~ Onaylayan kurumun kendi yönetim kuruludur.
+- Denetim komitesinin hazırlaması, genel kurulun onaylaması ~ Tebliğde böyle bir sıra yoktur.
+= Politika: üst yönetim hazırlar, yönetim kurulu onaylar.
 @q senaryo|3|Bilgi güvenliği sorumlusu|118
 Aday üç yıl bilgi güvenliği deneyimine sahip. Tebliğe göre bilgi güvenliği sorumlusu olabilir mi?
 * Hayır, en az beş yıl gerekir ~ Üç yıl yeterli değildir.

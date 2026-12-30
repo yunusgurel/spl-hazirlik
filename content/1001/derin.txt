@@ -2,9 +2,9 @@
 @t tedbir|Kanuna aykırı ihraç tedbiri|Toplanan paranın iadesi veya ortaklığın tasfiyesi için dava yolu|52
 @t tedbir|Malvarlığını azaltıcı işlem tedbiri|Aykırılığın giderilmesini isteme ve imza yetkisini kaldırma|53
 @t tedbir|Erişimin engellenmesi|İnternetten izinsiz faaliyet veya reklamda, kararın Erişim Sağlayıcıları Birliğine gönderilmesi|56
-@t tedbir|İşlem yasağı|Makul şüphe altındaki kişinin borsada geçici veya sürekli işlem yapmasının önlenmesi|56
+@t tedbir|İşlem yasağı|Makul şüphe altındaki kişinin borsada geçici veya sürekli alım satım yapmasının önlenmesi|56
 @t suc|Güveni kötüye kullanma|Örtülü kazanç aktarımının da girdiği, hapis cezası üç yıldan az olamayan suç|59
-@t suc|Kayıtları bozma suçu|Yatırım kuruluşundaki kayıtları yok etme, değiştirme veya erişilmez kılma|60
+@t suc|Kayıtları bozma suçu|Yatırım kuruluşundaki veriyi yok etme, değiştirme veya erişilmez kılma|60
 @t suc|Defter saklamama suçu|Yasal kayıtları kasten usulüne uygun tutmama veya süresince korumama|61
 @l
 # Kurul neyi denetler?|51
@@ -30,15 +30,15 @@ SPKn hükümlerinin, diğer kanunların sermaye piyasasıyla ilgili hükümlerin
 Pay alım teklifini süresinde yapmayana, **teklife konu payların toplam bedeline kadar** idari para cezası verilir. Fiil tüzel kişinin faaliyeti içindeyse ayrıca tüzel kişiye de ceza verilir.
 @s
 D|Kanuna aykırı ihraç|Kanuna aykırı ihraçta muhatap, topladığı parayı ve ilgilileri en geç 30 gün içinde ilan eder.|Bilgiler Kurula da iletilir.|52
-Y|Kanuna aykırı ihraç|Kanuna aykırı ihraç tedbirleri yalnızca halka arz yapılmışsa uygulanabilir.|Kanun daha geniş olan ihraç kavramını kullanır; halka arz şart değildir.|52
+Y|Kanuna aykırı ihraç|Kanuna aykırı ihraç tedbirleri için aracın halka arz edilmiş olması gerekir.|Kanun daha geniş olan ihraç kavramını kullanır; halka arz şart değildir.|52
 D|Kanuna aykırı ihraç|Aykırı ihracın sonuçları ihbardan sonra bir yılda giderilmezse Kurul dava açabilir.|Dava iade veya tasfiye amaçlıdır.|52
 D|Kurum tedbirleri|Kurul, sermaye piyasası kurumunun yöneticisini görevden alıp ilk genel kurula kadar yenisini atayabilir.|Kurumlara uygulanabilen tedbirlerdendir.|54
-Y|Kurum tedbirleri|Kurul çalışanın lisansını yalnız geçici olarak iptal edebilir, sürekli iptal edemez.|Lisans geçici veya sürekli iptal edilebilir.|54
+Y|Kurum tedbirleri|Kurul, çalışanın lisansını geçici olarak iptal edebilir ama sürekli iptal edemez.|Lisans geçici veya sürekli iptal edilebilir.|54
 Y|Kripto varlık|Yurt dışındaki platformun Türkiye'de yerleşik kişilere hizmet sunması izinsiz faaliyet sayılmaz.|Türkiye'de yerleşik kişilere yönelik faaliyet izinsiz hizmet sağlayıcılığı sayılır.|55
 D|Kripto varlık|İzinsiz kripto varlık hizmet sağlayıcılığının cezası üç yıldan beş yıla kadar hapistir.|Ayrıca adli para cezası verilir.|59
 Y|Defter ve belge|Defterleri kasten saklamamanın cezası üç yıldan beş yıla kadar hapistir.|Altı aydan iki yıla kadar hapistir.|61
 D|Belge saklama|İlişkili taraf işlemlerinin emsale uygunluğunu gösteren belgeler en az sekiz yıl saklanır.|Yükümlülük halka açık ortaklıklar içindir.|61
-Y|İdari para cezası|Tüzel kişinin faaliyeti içinde işlenen kabahatte yalnız gerçek kişiye ceza verilir.|Tüzel kişiye de ayrıca idari para cezası verilir.|63
+Y|İdari para cezası|Tüzel kişinin faaliyeti içinde işlenen kabahatte ceza gerçek kişiyle sınırlıdır.|Tüzel kişiye de ayrıca idari para cezası verilir.|63
 @q karsilastirma|4|Suç ve ceza|59
 I. Aracı kurum çalışanı işlem kayıtlarını siliyor. II. Şirket defterlerini kasten saklamıyor. III. İzinsiz kripto platformu işletiliyor. Hapis cezaları sırasıyla nedir?
 * 2-5 yıl – 6 ay-2 yıl – 3-5 yıl ~ Kayıt bozma, defter saklamama, izinsiz hizmet.
@@ -74,7 +74,7 @@ Yurt dışında kurulu bir platform Türkçe reklamla Türkiye'deki kişilere kr
 @topic m18|2|Pay sahipliği hakları: TTK ve kurumsal yönetim ilkeleri|83-106
 @t ttk|Eşit işlem ilkesi|Eşit şartlardaki pay sahiplerine aynı davranma; aykırı yönetim kurulu kararı batıldır|83
 @t ttk|Şirkete borçlanma yasağı|Sermaye borcunu ödemeyen veya şirket zararı kapanmamışken ortağın şirketten para alamaması|83
-@t ttk|Oydan yoksunluk|Ortağın kendisi, eşi veya altsoyuyla şirket arasındaki kişisel işte oy verememesi|84
+@t ttk|Oydan yoksunluk|Ortağın kendisi, eşi, altsoyu veya üstsoyuyla şirket arasındaki kişisel işte oy verememesi|84
 @t ttk|Hâkimiyetin hukuka aykırı kullanılması|Hâkim şirketin bağlı şirketi kayba uğratıp o yıl içinde denkleştirmemesi|86
 @t ky|Yatırımcı ilişkileri bölümü|Pay sahiplerinin yazılı bilgi isteklerini yanıtlayan ve kayıtları tutan birim|99
 @t ky|Sürdürülebilirlik ilkeleri uyum raporu|Çevresel ve sosyal ilkelere uyumu, uyulmuyorsa gerekçesini anlatan belge|96
@@ -93,20 +93,21 @@ Sermaye azaltımında alacaklılar, **üçüncü ilandan itibaren 2 ay** içinde
 Genel kurulda yanıtlanamayan soru, en geç **30 gün** içinde internet sitesinde yanıtlanır. İnternet sitesinde en az **son 5 yılın** bilgisi bulunur; %5'ten yüksek paya sahip gerçek kişilerin tablosu **en az 6 ayda bir** güncellenir (s. 104).
 Bağış politikası **genel kurul onayına** sunulur (s. 103).
 # Uyum süreleri|96
-- İlk kez halka açılan ortaklık: borsada işlem başladıktan sonra **6 ay** içinde yükümlülüklere uyar (s. 100)
+- İlk kez halka açılan ortaklık: **yatırımcı ilişkileri bölümüne** ilişkin yükümlülükleri borsada işlem başladıktan sonra **6 ay** içinde yerine getirir (s. 99-100)
+- Kurumsal yönetim ilkelerine uyum ise işlem başladıktan sonraki **ilk genel kurul** tarihine kadar sağlanır (s. 93)
 - Sürdürülebilirlik uyum raporu: genel kuruldan **en az 3 hafta** önce KAP'ta (s. 96)
 ! Sürdürülebilirlik ilkelerini uygulamak **gönüllüdür**; uygulamıyorsan nedenini açıklamak gerekir (s. 95).
 @s
 D|Oy hakkı|Tek bir paya sahip olan ortağın da en az bir oy hakkı vardır.|Oy, payların itibari değeriyle orantılı kullanılır.|84
-Y|Temsil|Genel kurulda pay sahibini yalnızca başka bir pay sahibi temsil edebilir.|Pay sahibi olmayan kişi de temsilci olabilir.|84
+Y|Temsil|Genel kurulda temsilcinin de pay sahibi olması gerekir.|Pay sahibi olmayan kişi de temsilci olabilir.|84
 D|Yönetim kurulu|Yönetim kurulu üyeleri en çok üç yıl süreyle seçilir.|TTK madde 362 kuralıdır.|88
-Y|Yönetim kurulu|Gündemde madde yoksa yönetim kurulu üyesi hiçbir durumda görevden alınamaz.|Haklı sebep varsa genel kurul kararıyla görevden alınabilir.|89
+Y|Yönetim kurulu|Yönetim kurulu üyesinin görevden alınması için gündemde madde bulunması gerekir.|Haklı sebep varsa genel kurul kararıyla görevden alınabilir.|89
 D|Eşit işlem|Eşit işlem ilkesine aykırı yönetim kurulu kararı batıldır.|Pay sahipleri eşit şartlarda eşit işlem görür.|83
 Y|Genel kurul|Genel kurulda yanıtlanmayan sorular bir sonraki yılın toplantısında cevaplanır.|En geç 30 gün içinde internet sitesinde yanıtlanır.|103
 D|İnternet sitesi|Kurumsal internet sitesinde en az son beş yıllık bilgiler bulunur.|Kamuyu aydınlatma ilkesidir.|104
-Y|Sürdürülebilirlik|Sürdürülebilirlik ilkelerinin tamamını uygulamak bütün halka açık ortaklıklara zorunludur.|Uygulama gönüllüdür; uygulanmama gerekçesi açıklanır.|95
+Y|Sürdürülebilirlik|Sürdürülebilirlik ilkelerini uygulamak halka açık ortaklıklar için zorunludur.|Uygulama gönüllüdür; uygulanmama gerekçesi açıklanır.|95
 D|Risk komitesi|Payları borsada işlem gören şirket, riskin erken saptanması için uzman komite kurar.|Komite tehlikeleri erken teşhis eder.|89
-Y|Bağış|Bağış politikasını yalnız yönetim kurulu belirler, genel kurula sunulmaz.|Politika genel kurulun onayına sunulur.|103
+Y|Bağış|Bağış politikasını yönetim kurulu onaylar; genel kurula sunulmaz.|Politika genel kurulun onayına sunulur.|103
 @q senaryo|3|Genel kurul|84
 Yönetim kurulu üyeleri istifa etmiş, kurul toplanamıyor. Şirkette yalnız %1 payı olan Selin genel kurulu toplamak istiyor. Ne yapabilir?
 * Mahkeme izniyle çağırabilir ~ Bu durumda tek pay sahibi yeterlidir.
@@ -122,7 +123,7 @@ Payları 1 Şubat'ta borsada işlem görmeye başlayan şirket, 1 Eylül'de hâl
 - Bölüm kurmak yalnız bankalara zorunludur ~ Yükümlülük bu ortaklığı da kapsar.
 - İlk genel kurula kadar beklenebilir ~ Süre borsada işlem tarihinden başlar.
 - Süre üç yıldır ~ Kitaptaki süre altı aydır.
-= İlk kez borsaya gelen: 6 ayda uyum.
+= Yatırımcı ilişkileri bölümü: 6 ay. Kurumsal yönetim ilkeleri: ilk genel kurul.
 @q karsilastirma|3|Kurumsal yönetim süreleri|103
 Genel kurulda yanıtlanmayan soru, büyük ortak tablosu ve internet sitesindeki geçmiş bilgi için süreler sırasıyla nedir?
 * 30 gün – 6 ay – 5 yıl ~ Yanıt, güncelleme, arşiv.
@@ -168,9 +169,9 @@ D|Hediye|Bağımsızlığı tehdit edebilecek hediye teklifini reddetmek en doğ
 Y|Piyasa bozucu eylem|Bir davranışın piyasa bozucu eylem sayılması için içsel bilgi kullanılması şarttır.|İçsel bilgi kullanılmış olması önemli değildir.|152
 D|Piyasa bozucu eylem|Piyasa bozucu eylemler idari para cezasıyla cezalandırılır.|Suçtan ayrı düzenlenmiştir.|152
 Y|Yazılı izin|Müşteriden ek menfaat için alınan izin e-postayla verilirse geçersizdir.|E-posta yazılı iletişim sayılır.|163
-Y|Yönetici sorumluluğu|Yönetici elinden gelen bütün çabayı gösterse de her ihlalde kuralı çiğnemiş sayılır.|Gerekli çaba gösterildiyse ihlal onun kural ihlali anlamına gelmez.|164
+Y|Yönetici sorumluluğu|Yönetici gerekli çabayı gösterse de çalışanın ihlalinden kural ihlali işlemiş sayılır.|Gerekli çaba gösterildiyse ihlal onun kural ihlali anlamına gelmez.|164
 D|Gerçek dışı gösterim|Başkasının analizini kendi yapmış gibi sunmak gerçek dışı gösterimdir.|Analizin doğru olması bunu değiştirmez.|166
-Y|Koruma amaçlı fon|Koruma amaçlı fonda anaparanın alınacağı müşteriye kesin garanti olarak anlatılabilir.|Anaparanın tamamının alınacağı kesin değildir.|167
+Y|Koruma amaçlı fon|Koruma amaçlı fonda anaparanın geri alınacağı müşteriye taahhüt edilebilir.|Anaparanın tamamının alınacağı kesin değildir.|167
 D|Sadakat|Sadakat kuralı, önemli ailevi yükümlülüklerin ihmal edilmesini gerektirmez.|Her konuda işveren çıkarı öne konmaz.|161
 D|Çıkar çatışması|Portföyde bulunan senedin kişisel hesaba da alınması çıkar çatışması doğurabilir.|Tipik çatışma durumlarındandır.|170
 Y|Kamuya açık bilgi|Kamu kurumunun sitesindeki yeni veriyi yazılımla herkesten hızlı fark edip kullanmak etik ihlaldir.|Veri kamuya açık olduğundan etik dışı sayılmaz.|171
@@ -282,7 +283,10 @@ Aday, aynı şirkette son on yılın yedi yılında yönetim kurulu üyeliği ya
 
 Garantili ve koruma amaçlı fonların fiyatı **ayda en az 2 kez** ilan edilir; borsa dışı türevlerde karşı taraf riski **%20'yi** aşamaz (s. 132).
 # İzahname değişikliği ve birleşme|133
-Değişiklik duyurusu, izin yazısından sonra **6 iş günü** içinde yapılır; yürürlük yayımdan **en az 30 gün** sonradır.
+| Değişiklik | Duyuru | Yürürlük |
+| Yatırım kararını etkileyen izahname değişikliği (s. 121) | İzin yazısının tebliğini izleyen **iş günü** | En az **10 iş günü** sonra |
+| Fonun dönüştürülmesi, birleştirilmesi, şemsiye fon kurucusunun değişmesi (s. 133) | İzin yazısını izleyen **6 iş günü** içinde | Yayımdan en az **30 gün** sonra |
+! 10 iş günü genel kuraldır; 30 gün **dönüşüm, birleşme ve kurucu değişikliğine** özgüdür.
 Birleşmede **değiştirme oranı = devralan fonun birim değeri / sona eren fonun birim değeri**. Yeni pay sayısı = eski pay sayısı / oran (s. 134).
 > 1.000 payın var. Eski fon 2 TL, yeni fon 4 TL: oran 2, yeni pay sayın 500.
 # Gider ve TEFAS|135
@@ -293,4 +297,4 @@ Toplam gider sınırı aşılırsa fazla tutar, dönemi izleyen **5 iş günü**
 D|Fon sınırları|Türkiye'de kurulu tek bir borsa yatırım fonuna fonun en çok %20'si yatırılabilir.|Diğer tek fonlarda sınır %10'dur.|124
 Y|Garantili fon|Garantili fonların pay fiyatı yılda iki kez hesaplanır.|En az ayda iki kez hesaplanıp ilan edilir.|132
 D|Fon gideri|Gider sınırını aşan tutar dönemi izleyen beş iş günü içinde fona iade edilir.|Kurucu ve portföy saklayıcısı sorumludur.|135
-Y|İzahname değişikliği|İzahname değişikliği duyurulduğu gün yürürlüğe girer.|Yayımdan en az 30 gün sonra yürürlüğe girer.|133
+Y|Fon birleşmesi|Fonların birleştirilmesine ilişkin değişiklik, duyurudan en az 10 iş günü sonra yürürlüğe girer.|Birleşme ve dönüşümde süre yayımdan itibaren en az 30 gündür; 10 iş günü genel izahname değişikliğine aittir.|133

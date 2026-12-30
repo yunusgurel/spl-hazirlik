@@ -25,7 +25,7 @@ SPKn ve ikincil mevzuatta hüküm **yoksa** genel hükümler uygulanır (md. 2/2
 ? Kitabın kapağında metin tarihi 31 Aralık 2025, SPL sitesinde güncelleme tarihi 30.06.2026 yazar.
 @s
 D|İkincil piyasa|İkincil piyasa ihraççılara fon akışı sağlamaz.|Fon akışı birincil piyasada olur; ikincil piyasada araç yatırımcılar arasında el değiştirir.|1
-Y|İkincil piyasa|Sermaye piyasasının işlemesi için yalnızca birincil piyasanın bulunması yeterlidir.|Araçların el değiştireceği ikincil piyasaya da ihtiyaç vardır.|1
+Y|İkincil piyasa|Yatırımcıların araçları kendi aralarında alıp sattığı piyasa birincil piyasadır.|Bu ikincil piyasadır; birincil piyasada araç ihraççıdan alınır.|1
 Y|İhraççı|Donatma iştiraki sermaye piyasası aracı ihraç edebilir.|Yatırım fonları hariç, tüzel kişiliği olmayanlar ihraç yapamaz.|2
 D|İhraççı|Tüzel kişiliği bulunmasa da Kanun'a tabi yatırım fonları ihraççı tanımına girer.|Tanımın istisnası yatırım fonlarıdır.|2
 D|Kanun'un istisnaları|TCMB'ye SPKn hükümleri, teminat sözleşmelerine ilişkin 47. madde dışında uygulanmaz.|136/1 bu istisnayı düzenler.|7
@@ -99,10 +99,10 @@ Pay, tahvil ve varant sırasıyla hangi grupta yer alır?
 - Mülkiyet Merkezi Kayıt Kuruluşuna geçmiş sayılır ~ MKK yalnız kayıt tutar.
 = Kayden izlenen araç teminatsa md. 47; susma halinde mülkiyet verende.
 @topic m3|1|İhraç, halka arz ve kamuyu aydınlatma belgeleri|13-20
-@t ihrac|İhraç|Araçların ihraççılarca çıkarılıp halka arz edilerek veya edilmeksizin satışı|13
+@t ihrac|İhraç|Araçların çıkarılıp halka arz edilerek veya edilmeksizin satılması|13
 @t ihrac|Halka arz|Araçların satın alınması için her türlü yoldan yapılan genel çağrı ve devamındaki satış|14
 @t ihrac|İzahname|Halka arz veya borsada işlem görme için hazırlanan ve Kurulca onaylanan en geniş kapsamlı belge|16
-@t ihrac|İhraç belgesi|Halka arz edilmeksizin yapılan ihraçlarda düzenlenen daha dar kapsamlı belge|16
+@t ihrac|İhraç belgesi|Halka arz edilmeksizin yapılan satışlarda düzenlenen, izahnameye göre dar kapsamlı doküman|16
 @t ihrac|Halka arz eden|Sahip olduğu araçları halka arz etmek üzere Kurula başvuran gerçek veya tüzel kişi|22
 @t ihrac|Tam ve nakden ödeme ilkesi|İhraç olunan pay bedellerinin eksiksiz ve para olarak ödenmesi şartı|20
 @l
@@ -129,9 +129,9 @@ Y|İzahname onayı|Kurulun izahnameyi onaylaması, bilgilerin doğruluğunu gara
 D|İzahname değişikliği|Yatırımcı, izahname değişikliğinin yayımından itibaren iki iş günü içinde talebini geri alabilir.|Değişiklikten önce talepte bulunmuş yatırımcılar içindir.|19
 Y|İzahname değişikliği|İzahnamedeki değişiklikler bildirimden itibaren iki iş günü içinde onaylanır.|Süre yedi iş günüdür; iki iş günü yatırımcının geri alma süresidir.|19
 D|İhraç belgesi|Halka arz edilmeksizin yapılan ihraçlarda ihraç belgesi Kurulca onaylanır.|Md. 11/1 bunu zorunlu tutar.|16
-Y|İhraç|İhraç yalnızca halka arz yoluyla yapılabilir.|Halka arz edilmeksizin de satış yapılabilir.|14
+Y|İhraç|İhraç kavramı, halka arz edilmeden yapılan satışı kapsamaz.|Halka arz edilmeksizin de satış yapılabilir.|14
 D|Sorumluluk|İzahnameden doğan zararlardan öncelikle ihraççı sorumludur.|Md. 10 böyle düzenler.|17
-Y|Sorumluluk|Yalnızca izahname özetine dayanılarak her durumda tazminat istenebilir.|Özet, diğer kısımlarla birlikte okunduğunda yanıltıcı, hatalı veya tutarsızsa sorumluluk doğar.|18
+Y|Sorumluluk|İzahname özetindeki eksiklik için, özet diğer bölümlerle tutarlı olsa da tazminat istenebilir.|Özet, diğer kısımlarla birlikte okunduğunda yanıltıcı, hatalı veya tutarsızsa sorumluluk doğar.|18
 D|Pay ihracı|Kurul, payların nominal değerin altında ihraç edilmesine izin verebilir.|Piyasa fiyatı veya defter değeri nominalin altındaysa mümkündür.|20
 D|Kitle fonlaması|Kitle fonlamasında izahname veya ihraç belgesi hazırlama yükümlülüğü yoktur.|7061 sayılı Kanun'la getirilen düzenlemedir.|14
 @q senaryo|3|İzahname değişikliği|19
@@ -153,7 +153,7 @@ Bir aracı kurum tanıtımında "Halka arz SPK onaylıdır, bu nedenle güvenli 
 @topic m4|1|Halka açık ortaklıklar ve sermaye sistemi|21-26
 @t ortaklik|Halka açık ortaklık|Payları halka arz edilmiş veya arz edilmiş sayılan anonim ortaklık|22
 @t ortaklik|Kayıtlı sermaye|Yönetim kurulu kararıyla pay çıkarılabilecek azami miktarı gösteren, ticaret siciline tescilli tavan|23
-@t ortaklik|Çıkarılmış sermaye|Kayıtlı sermayeli ortaklıkta satışı yapılmış payları temsil eden sermaye|23
+@t ortaklik|Çıkarılmış sermaye|Kayıtlı tavan içinde satışı yapılmış payların toplam karşılığı|23
 @t ortaklik|Örtülü kazanç aktarımı|İlişkili kişilerle emsale aykırı işlem yaparak kârın veya malvarlığının azaltılması|25
 @t ortaklik|Borçlanma aracı sahipleri kurulu|Tedavüldeki borçlanma araçlarının sahiplerinden oluşan kurul|21
 @t ortaklik|İmtiyazlı pay sahipleri özel kurulu|İmtiyazlı pay varken esas sözleşme değişikliğine ilişkin genel kurul kararlarını ayrıca onaylayan kurul|23
@@ -172,7 +172,7 @@ Bağış yapmak ve pay sahibi dışındakilere kâr dağıtmak için **esas söz
 Emsaline uygun işlem yaptığını gösteren belgeler **en az 8 yıl** saklanır. Beklenen faaliyeti **yapmamak** da (pasif biçim) örtülü kazanç sayılabilir.
 @s
 D|Halka açık sayılma|Pay sahibi sayısı beş yüzü aşan anonim ortaklığın payları halka arz olunmuş sayılır.|Fiilen halka arz yapılmamış olsa da geçerlidir.|22
-Y|Halka açık sayılma|Beş yüz ortağı aşan şirket bir yıl içinde borsaya başvurmak zorundadır.|Süre, statünün kazanılmasından itibaren en geç iki yıldır.|22
+Y|Halka açık sayılma|Beş yüz ortağı aşan şirket en geç bir yıl içinde borsaya başvurur.|Süre, statünün kazanılmasından itibaren en geç iki yıldır.|22
 Y|Kayıtlı sermaye|Kayıtlı sermaye tavanı içindeki artırıma genel kurul karar verir.|Yetki yönetim kurulundadır; sistemin amacı budur.|23
 D|Kayıtlı sermaye|Çıkarılmış sermaye, satışı yapılmış payları temsil eder.|Kayıtlı sermaye ise azami miktarı gösterir.|23
 D|Kâr payı avansı|Kâr payı avansı, bir önceki yıl dönem kârının yarısını aşamaz.|Bir hesap döneminde verilecek toplam avans için geçerlidir.|24
@@ -197,11 +197,11 @@ Halka açık bir şirket, hâkim ortağına ait firmadan piyasa fiyatının iki 
 - Şirketin yalnızca kâr dağıtımını ertelemesi hukuka aykırılığı giderir ~ Aktarılan tutarın iadesi gerekir.
 = İlişkili tarafla iş: emsal fiyat ve belge.
 @topic m5|1|Pay alım teklifi, önemli işlemler ve genel kurul|27-31
-@t genelk|Zorunlu pay alım teklifi|Yönetim kontrolünü elde edenlerin diğer ortakların paylarını satın alma teklifi yapma yükümlülüğü|27
-@t genelk|Gönüllü pay alım teklifi|Yükümlülük doğmadan, isteğe bağlı olarak yapılan pay alma teklifi|27
+@t genelk|Zorunlu pay alım teklifi|Yönetim kontrolünü elde edenin, diğer ortakların hisselerini satın almayı önermekle yükümlü olması|27
+@t genelk|Gönüllü pay alım teklifi|Yükümlülük doğmadan, isteğe bağlı olarak diğer ortaklara yapılan satın alma çağrısı|27
 @t genelk|Ayrılma hakkı|Önemli nitelikteki işleme muhalif kalan pay sahibinin paylarını adil bedelle ortaklığa satabilmesi|28
 @t genelk|Satma hakkı|Hâkim ortağın oranı eşiğe ulaşınca azınlığın paylarını ona satabilmesi|29
-@t genelk|Ortaklıktan çıkarma hakkı|Eşiğe ulaşan hâkim ortağın azınlığı ortaklıktan çıkarabilmesi|29
+@t genelk|Ortaklıktan çıkarma hakkı|Eşiğe ulaşan hâkim pay sahibinin azınlığın paylarını satın alarak şirketten uzaklaştırabilmesi|29
 @t genelk|Önemli nitelikteki işlem|Birleşme, bölünme, tür değiştirme gibi yatırım kararını değiştirebilecek temel işlem|28
 @l
 # Yönetim kontrolü|27
@@ -222,7 +222,7 @@ Genel kurula katılmak, payların **depo edilmesi şartına bağlanamaz** (s. 30
 ? Kitapta ayrılma, satma ve çıkarma eşiklerinin oranı "Kurulca belirlenen oran" olarak geçer; ayrıntı tebliğlerdedir.
 @s
 D|Yönetim kontrolü|Oy haklarının yarısından fazlasına birlikte hareket edenlerle sahip olmak yönetim kontrolü sayılır.|Doğrudan veya dolaylı olabilir.|27
-Y|Pay alım teklifi|Pay alım teklifi yalnızca zorunlu hallerde yapılabilir.|Md. 25/1 gönüllü teklife de imkân tanır.|27
+Y|Pay alım teklifi|SPKn, yükümlülük doğmadan isteğe bağlı pay alım teklifi yapılmasına izin vermez.|Md. 25/1 gönüllü teklife de imkân tanır.|27
 D|Pay alım teklifi|Zorunlu teklif, kontrolün elde edildiğinin açıklandığı tarihte pay sahibi olan ortaklara yöneliktir.|Sonradan pay alanlar kapsamda değildir.|27
 Y|Ayrılma hakkı|Ayrılma hakkı, hâkim ortağın azınlığı şirketten çıkarmasıdır.|Bu ortaklıktan çıkarma hakkıdır; ayrılma muhalif pay sahibinindir.|28
 D|Genel kurul çağrısı|Halka açık ortaklıkta genel kurul çağrısı en az üç hafta önce yapılır.|İlan ve toplantı günleri sayılmaz.|29
@@ -248,7 +248,7 @@ Bir yatırımcı halka açık bir şirketin oylarının %58'ini devralıyor, sü
 @topic m6|1|Sermaye piyasası faaliyetleri ve kitle fonlaması|31-35
 @t faaliyet|İşlem aracılığı|Emirlerin müşteri adına ve hesabına veya kendi adına ve müşteri hesabına gerçekleştirilmesi|31
 @t faaliyet|Emir iletimine aracılık|Araçlarla ilgili emirlerin alınması ve iletilmesi|31
-@t faaliyet|Yan hizmet|Danışmanlık, belirli kredi/ödünç ve yatırım araştırması gibi asıl hizmete eklenen hizmetler|32
+@t faaliyet|Yan hizmet|Danışmanlık, belirli kredi/ödünç ve araştırma gibi asıl işe eklenen faaliyetler|32
 @t faaliyet|Kitle fonlaması|Proje veya girişimin fon ihtiyacı için platformlar aracılığıyla halktan para toplanması|32
 @t faaliyet|Kripto varlık|Dağıtık defter teknolojisiyle oluşturulup saklanabilen, değer veya hak ifade edebilen gayri maddi varlık|33
 @t faaliyet|Kripto varlık hizmet sağlayıcı|Kripto varlık alım satım, ilk satış, takas, transfer veya saklama yapan kuruluş|33
@@ -345,10 +345,10 @@ Bir portföy yönetim şirketinin genel müdürü aynı zamanda fonların saklay
 = Saklayan ile yöneten hem kurum hem kişi olarak ayrıdır.
 @topic m8|1|Yatırımcı tazmini, tedbirler ve suçlar|48-64
 @t yaptirim|Yatırımcı Tazmin Merkezi (YTM)|Kamu tüzel kişiliği olan, Kurulca idare ve temsil edilen, yatırımcıları tazmin eden merkez|48
-@t yaptirim|Tedrici tasfiye|Mali durumu bozulan kurumun, bankalar hariç, iflas yerine YTM eliyle tasfiyesi|50
-@t yaptirim|Bilgi suistimali|İçeriden öğrenilen bilgiyle işlem yaparak menfaat sağlama suçu|57
+@t yaptirim|Tedrici tasfiye|Mali durumu bozulan kurumun, bankalar hariç, iflas yerine YTM eliyle kademeli kapatılması|50
+@t yaptirim|Bilgi suistimali|İçeriden öğrenilen, kamuya açıklanmamış veriyle işlem yaparak menfaat sağlama suçu|57
 @t yaptirim|Piyasa dolandırıcılığı|Fiyat, arz ve talep hakkında yanıltıcı izlenim uyandırma suçu (manipülasyon)|58
-@t yaptirim|Piyasa bozucu eylem|Makul gerekçesi olmayan, piyasayı bozan ve idari para cezası gerektiren eylem|64
+@t yaptirim|Piyasa bozucu eylem|Makul gerekçesi olmayan, düzeni aksatan ve idari para cezası gerektiren fiil|64
 @t yaptirim|Etkin pişmanlık|Menfaatin iki katı Hazineye ödenerek cezanın kaldırılması veya indirilmesi imkânı|58
 @l
 # YTM|48
@@ -376,10 +376,10 @@ D|YTM|Yatırım kuruluşlarının YTM'ye katılması zorunludur.|Giriş aidatı,
 Y|YTM|Tazmin talebi, kararın ilanından itibaren üç yıl içinde yapılabilir.|Hak bir yıl sonra zamanaşımına uğrar.|50
 D|YTM|İdari para cezalarının yarısı YTM'nin gelirleri arasındadır.|Diğer gelirler aidatlar ve malvarlığı getirisidir.|48
 Y|Tedrici tasfiye|Tedrici tasfiyede önce kamu alacakları ödenir.|Önce müşteri alacakları ödenir.|50
-Y|Bilgi suistimali|Bilgi suistimalinde hapis ile adli para cezası birlikte verilmek zorundadır.|Kanun "hapis veya adli para cezası" diyerek seçimlik düzenlemiştir.|58
+Y|Bilgi suistimali|Bilgi suistimalinde hapis ile adli para cezası birlikte verilir.|Kanun "hapis veya adli para cezası" diyerek seçimlik düzenlemiştir.|58
 D|Piyasa dolandırıcılığı|Manipülasyon, Kanun'da piyasa dolandırıcılığı adıyla düzenlenmiştir.|Md. 107'dir.|58
 D|Soruşturma şartı|Kanun'daki suçlarda soruşturma, Kurulun yazılı başvurusuna bağlıdır.|Bu başvuru muhakeme şartıdır.|57
-Y|İdari para cezası|Kurul düzenlemelerine aykırılık yalnızca hapis cezası gerektirir.|Md. 103/1'e göre idari para cezası verilir.|62
+Y|İdari para cezası|Kurul düzenlemelerine aykırılığın yaptırımı hapis cezasıdır.|Md. 103/1'e göre idari para cezası verilir.|62
 Y|Denetim suçları|İstenen belgeyi vermemek ile denetimi engellemenin cezası aynıdır.|Vermeme 1-3 yıl, engelleme 6 ay-2 yıl hapistir.|62
 @q senaryo|4|Bilgi suistimali|58
 Bir şirketin mali işler müdürü, henüz açıklanmamış büyük ihale kazancını öğrenip açıklamadan önce şirket payı alıyor. Bir başkası ise fiyatı yükseltmek için kendi hesapları arasında işlem yapıyor. Fiiller sırasıyla nedir?

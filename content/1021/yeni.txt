@@ -1,0 +1,141 @@
+@in p15
+@t risk5|İş riski|Yeni sistemin kullanıcı ihtiyaç ve beklentilerini karşılayamama tehlikesi|170
+@t risk5|Proje riski|Faaliyetlerin plan dışına çıkıp süre, maliyet veya hedefi bozması tehlikesi|171
+@t risk5|Teknoloji riski|Yeni sistemin mevcut altyapıyla uyumsuz veya verimsiz kalması tehlikesi|173
+@l
+# Sistem geliştirmenin riskleri|170
+| Risk | Kısaca | Örnek |
+| **İş** | İhtiyaç karşılanmıyor (s. 170) | Yazılım kayıt sürecini eksik yapıyor |
+| **Proje** | Süre, bütçe, hedef sapıyor (s. 171) | Teslim gecikiyor |
+| **Tedarikçi** | Firma sözünü tutmuyor (s. 172) | Malzeme zamanında gelmiyor |
+| **Paydaş** | Bilgi, onay veya destek gelmiyor (s. 172) | Pazarlama onayı gecikiyor |
+| **Teknoloji** | Altyapıya uymuyor (s. 173) | Donanım yeni yazılımı kaldırmıyor |
+# Kritik başarı alanları|166
+İş verimliliği, ekonomik değer, müşteri hizmetleri ve kalite. SDLC'de başarı için: başlangıçta **belgeler hazır**, **karar vericiler** ve **yetkili personel** sürece katılıyor.
+@s
+D|Geliştirme riskleri|Teknik olarak doğru çalışan bir sistem, kullanıcı ihtiyacını karşılamazsa iş riski gerçekleşmiştir.|Kullanıcı sistemi işlevsiz bulabilir.|170
+Y|Geliştirme riskleri|Yeni yazılımın mevcut donanımın kapasitesini aşması iş riskine örnektir.|Bu teknoloji riskidir; iş riski ihtiyacın karşılanmamasıdır.|173
+Y|Geliştirme riskleri|Bütçe ve takvimin aşılması teknoloji riskinin tanımıdır.|Bu proje riskidir.|171
+Y|Geliştirme riskleri|Sözleşme sonrası teslimat ve kalitenin izlenmemesi teknoloji riskini artırır.|Bu tedarikçi riskidir.|172
+@q karsilastirma|4|Geliştirme riskleri|170
+I. Yeni ERP eski sunucuda çok yavaş çalışıyor. II. Sistem kusursuz çalışıyor ama personelin iş akışına uymadığı için kullanılmıyor. III. Takvim dört ay aşılıyor. Riskler nedir?
+* Teknoloji – iş – proje ~ Altyapı, ihtiyaç ve plan sapması.
+- İş – teknoloji – proje ~ I ve II yer değiştirmiştir.
+- Teknoloji – proje – iş ~ II ve III yer değiştirmiştir.
+- Proje – iş – teknoloji ~ I ve III yer değiştirmiştir.
+- Tedarikçi – iş – proje ~ I'de sorun altyapı uyumudur.
+= Altyapı: teknoloji. İhtiyaç: iş. Plan: proje.
+@q senaryo|3|Kritik başarı|166
+SDLC projesinde ekip hazır ve bütçe yeterli; ancak onaylar aylarca bekliyor, çünkü yöneticiler toplantılara gelmiyor. Hangi kritik başarı faktörü eksiktir?
+* Karar vericilerin katılımı ~ Kararların zamanında alınmasını sağlar.
+- İş için gerekli belgelerin temini ~ Soruda belge eksikliği yoktur.
+- Yetkili personelin katılımı ~ Ekip hazırdır; eksik olan karar verendir.
+- Tedarikçi performansının izlenmesi ~ Tedarikçiden söz edilmemiştir.
+- Veri dönüştürme planı ~ Onay gecikmesinin nedeni değildir.
+= Karar gecikiyorsa karar verici eksiktir.
+@in p17
+@t girdi5|İstisna raporu|Önceden belirlenen ölçütün dışında kalan yanlış işlem veya veriyi listeleyen sistem çıktısı|200
+@l
+# Limit, aralık, geçerlilik|199
+| Kontrol | Sorusu | Örnek |
+| Limit | Üst sınır aşıldı mı? | Maaş X TL'yi geçemez |
+| Aralık | İki sınır arasında mı? | En düşük–en yüksek maaş |
+| Geçerlilik | Kabul edilen değerlerden mi? | Medeni durum yalnız E veya B |
+| Makullük | Olağan mı? | Maaşa milyon yazılması |
+| Sıra | Numara eksik ya da tekrar mı? | Fatura numaraları |
+# Hatalı girdi gelince|197
+Seçenekler: yalnız hatalı işlemi **reddet**; işleme devam edip hatayı **işaretle**; partinin **tamamını** düzeltilmek üzere reddet; partiyi düzeltilene kadar **askıya al** (s. 196-197).
+! Askıya alınan parti **reddedilmiş sayılmaz**; düzeltilmeyi bekler.
+@s
+D|Hatalı girdi|Hatalı parti askıya alındığında reddedilmez, düzeltilene kadar bekletilir.|Şüpheli işlem olarak tutulur.|197
+Y|Girdi kontrolleri|Alana yalnız E veya B harfinin kabul edilmesi aralık kontrolüdür.|Bu geçerlilik kontrolüdür.|199
+Y|Girdi kontrolleri|Değerin hem en düşük hem en yüksek sınıra göre denetlenmesi limit kontrolüdür.|Limitte tek üst sınır vardır; iki sınır aralık kontrolüdür.|199
+Y|İşlem kontrolü|İstisna raporu, belirlenen ölçütlere uyan işlemleri listeler.|Ölçüt dışında kalan işlemleri gösterir.|200
+D|Manuel müdahale|Doğrulama prosedürüne yöneticinin yaptığı elle müdahalelerin kaydı tutulur ve gözden geçirilir.|Kayıtlar periyodik incelenir.|199
+@q karsilastirma|4|Girdi kontrolleri|199
+I. Maaş 200.000 TL'yi geçemez. II. Maaş 30.000 ile 200.000 TL arasında olmalıdır. III. Medeni durum alanına E veya B yazılır. Kontroller nedir?
+* Limit – aralık – geçerlilik ~ Tek sınır, iki sınır, izinli değer.
+- Aralık – limit – geçerlilik ~ I ve II yer değiştirmiştir.
+- Limit – geçerlilik – aralık ~ II ve III yer değiştirmiştir.
+- Makullük – aralık – sıra ~ I ve III yanlıştır.
+- Limit – makullük – geçerlilik ~ II kesin iki sınır koyar.
+= Bir sınır limit, iki sınır aralık.
+@q senaryo|3|Hatalı girdi|197
+500 faturalık partide 3 hatalı kayıt bulunuyor. Kurum, partinin tamamını düzeltme yapılana kadar şüpheli işlem kuyruğunda tutuyor. Uygulanan yöntem nedir?
+* Partinin askıya alınması ~ Reddetmeden düzeltme beklenir.
+- Hatalı işlemlerin reddedilmesi ~ O durumda diğer 497 fatura işlenirdi.
+- Hatayı işaretleyip işleme devam etme ~ Parti işlenmemiştir.
+- Dosya toplamı mutabakatı ~ Toplamların karşılaştırılmasıdır.
+- Çalıştırmadan çalıştırmaya toplam ~ İşlem sırasındaki verinin doğrulanmasıdır.
+= Bekletiyorsa askı, geri çeviriyorsa ret.
+@in p3
+@l
+# Denetçi fizibilitede neye bakar?|96
+Denetçi şunları inceler: ihtiyacın **kritikliği**, mevcut sistemle çözüm bulunup bulunmadığı, **belgelerin** doğruluğu, maliyet ve faydanın gerçekçiliği.
+İş olurluk analizi **her safhada** karar ölçütüdür; geçerliliğini yitirirse projenin devamını **sponsor veya yönlendirme komitesi** değerlendirir (s. 49).
+@s
+D|İş olurluk|İş olurluk analizi, projenin her safhasında karar ölçütü olarak kullanılır.|Koşullar değişince yeniden değerlendirilir.|49
+Y|İş olurluk|Gerekçesi ortadan kalkan projenin devamına bilgi sistemleri denetçisi karar verir.|Değerlendirme proje sponsoru veya yönlendirme komitesinindir.|49
+Y|Fizibilite|Fizibilitede mevcut sistemin küçük bir değişiklikle yeterli olup olmayacağına bakılmaz.|Küçük değişiklik veya geçici çözüm seçeneği de değerlendirilir.|96
+@q denetim|4|İş olurluk|49
+Proje yarıdayken mevzuat değişiyor ve sistemin sağlayacağı yarar ortadan kalkıyor. Ekip plana uygun ilerlediğini söylüyor. Doğru adım nedir?
+* Sponsor veya komite projenin sürüp sürmeyeceğini değerlendirir ~ İş olurluk analizi geçerliliğini yitirmiştir.
+- Bütçe aşılmadığı için proje tamamlanır ~ Yarar kalmadıysa bütçeye uymak yetmez.
+- Denetçi projeyi durdurur ~ Karar yetkisi denetçide değildir.
+- Proje yöneticisi kapsamı tek başına değiştirir ~ Değişiklik onay süreci gerektirir.
+- Karar, kapanış toplantısına bırakılır ~ Analiz her safhada kullanılır.
+= Gerekçe biterse proje yeniden sorgulanır.
+@in p1
+@q senaryo|3|Organizasyon yapısı|15
+Ayşe, haftanın üç günü bölümünün işlerini, iki günü projeyi yapıyor; hem bölüm müdürüne hem proje yöneticisine rapor veriyor. Yapı nedir?
+* Matris ~ İki yöneticiye karşı sorumluluk vardır.
+- Fonksiyonel ~ Yetki yalnız bölüm yöneticisinde olurdu.
+- Proje yapılı ~ Yalnız proje yöneticisine bağlı olurdu.
+- Portföy ~ Örgüt yapısı değil, projeler bütünüdür.
+- Program ~ İlişkili projelerin birlikte yönetimidir.
+= İki yönetici: matris.
+@in p4
+@q karsilastirma|3|Maliyet tahmini|29
+I. Benzer bir projenin toplam bütçesi esas alınıyor. II. Kod başına birim maliyet yeni büyüklükle çarpılıyor. III. Her faaliyetin maliyeti tek tek toplanıyor. Yöntemler nedir?
+* Benzer – parametrik – aşağıdan yukarı ~ Örnek proje, birim değer, tek tek toplam.
+- Parametrik – benzer – aşağıdan yukarı ~ I ve II yer değiştirmiştir.
+- Benzer – aşağıdan yukarı – parametrik ~ II ve III yer değiştirmiştir.
+- Gerçek maliyet – parametrik – benzer ~ I ve III yanlıştır.
+- Aşağıdan yukarı – parametrik – benzer ~ I ve III yer değiştirmiştir.
+= Tek tek toplama en doğru ama en yavaş yöntemdir.
+@in p5
+@q senaryo|4|Kritik yol|41
+Ağda iki yol var: A-B-D 15 gün, A-C-D 12 gün. C faaliyeti 2 gün gecikiyor. Proje ne kadar gecikir?
+* Gecikmez ~ A-C-D 14 güne çıkar, kritik yol 15 gündür.
+- 2 gün ~ C kritik yolda değildir.
+- 1 gün ~ 14 gün, 15 günü aşmaz.
+- 3 gün ~ Üç gün, C yolundaki bolluktur.
+- 5 gün ~ Gecikme bollukla toplanmaz.
+= Bolluk kadar gecikme projeyi uzatmaz.
+@in p9
+@q karsilastirma|3|Model seçimi|89
+I. Gereksinimler baştan net ve değişmiyor. II. Kullanıcı ne istediğini ancak çalışan parçayı görünce anlatabiliyor. Uygun modeller nedir?
+* Şelale – yinelemeli ~ Net gereksinimde sıralı, belirsizde döngülü model uygundur.
+- Yinelemeli – şelale ~ Modeller yer değiştirmiştir.
+- Şelale – V modeli ~ V modeli değişen gereksinime sınırlı esneklik verir.
+- V modeli – şelale ~ II'de şelale geç geri bildirim verir.
+- Şelale – şelale ~ II'de gereksinim belirsizdir.
+= Net ise şelale, belirsizse döngü.
+@in p14
+@q siralama|4|Test düzeyleri|149
+Bir yazılımın test düzeyleri küçükten büyüğe nasıl sıralanır?
+* Birim → entegrasyon → sistem → kabul ~ Parçadan bütüne, sonra kullanıcıya gidilir.
+- Entegrasyon → birim → sistem → kabul ~ Parçalar birleşmeden önce tek tek sınanır.
+- Birim → sistem → entegrasyon → kabul ~ Arayüzler sistem testinden önce sınanır.
+- Kabul → birim → entegrasyon → sistem ~ Kabul kullanıcı onayıdır, sona gelir.
+- Birim → entegrasyon → kabul → sistem ~ Sistem testi kabulden öncedir.
+= Parça, bağlantı, bütün, onay.
+@in p16
+@q senaryo|3|Değişiklik ve bakım|184
+Hangisi kitaptaki anlamıyla acil değişikliktir?
+* Canlıda veri kaybına yol açan hatanın hemen giderilmesi ~ Veri kaybı acil müdahale gerektirir.
+- Kullanıcının istediği yeni raporun eklenmesi ~ Olağan değişiklik sürecinde yürür.
+- Kod okunurluğunun iyileştirilmesi ~ Acil bir kesinti yoktur.
+- Gelecek yılki mevzuata hazırlık yapılması ~ Planlanabilir bir değişikliktir.
+- Ekran düzeninin sadeleştirilmesi ~ Olağan değişikliktir.
+= Kesinti, veri kaybı, güvenlik: acil. Gerisi olağan.

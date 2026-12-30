@@ -99,10 +99,10 @@ Müşteri ne istediğini tam bilmiyor; her ay çalışan bir parça görüp iste
 @q denetim|3|RFP|102
 Teklif talebinde yalnız ürün özellikleri ve fiyat soruluyor. Tedarikçinin iki yıl sonra iflas etme riskini görmek için ne eklenmeliydi?
 * Finansal istikrar bilgisi ~ Mali belgeler RFP unsurlarındandır.
-- Yazılım ekranının renk seçenekleri ~ İflas riskini göstermez.
+- Yazılımın eşzamanlı kullanıcı kapasitesi ~ Ürünün performansını gösterir, firmanın mali gücünü değil.
 - Kullanıcı sayısının üst sınırı ~ Ölçekle ilgilidir.
 - Kod yazım dilinin adı ~ Mali durumu göstermez.
-- Teslim edilecek kutu sayısı ~ İlgisi yoktur.
+- Ürünün mevcut kullanıcı listesi ~ Deneyimi gösterir, mali durumu göstermez.
 = Ürünü olduğu kadar firmayı da sor.
 @in p11
 @q karsilastirma|3|Hata ayıklama|109
@@ -123,14 +123,14 @@ Kullanıcı tasarım toplantıları (JAD) ve CASE araçlarıyla, birkaç ayda ç
 - Ani geçiş tekniğiyle kurulum ~ Canlıya alma tekniğidir.
 = JAD + CASE + hız = RAD.
 @in p13
-@q siralama|3|Altyapı edinimi|136
-Altyapı edinimindeki mantıklı sıra hangisidir?
-* Mevcut yapıyı incele → gereksinimi yaz → POC yap → tedarik et → kur ve test et ~ Önce ihtiyaç ve kanıt gelir.
-- Tedarik et → gereksinimi yaz → kur ve test et → mevcut yapıyı incele → POC yap ~ İhtiyaç bilinmeden alım yapılmıştır.
-- POC yap → kur ve test et → mevcut yapıyı incele → tedarik et → gereksinimi yaz ~ Gereksinim en sona kalmıştır.
-- Gereksinimi yaz → kur ve test et → tedarik et → POC yap → mevcut yapıyı incele ~ Kurulum tedarikten önce olamaz.
-- Mevcut yapıyı incele → tedarik et → kur ve test et → gereksinimi yaz → POC yap ~ POC büyük alımdan önce yapılmalıdır.
-= İncele, yaz, kanıtla, al, kur.
+@q karsilastirma|3|Altyapı edinimi|139
+Seçilen donanımın küçük bir örneği üzerinde beklentilerin karşılandığı gösteriliyor; ek maliyet en azda tutuluyor. Ardından ortaklarla sözleşme ve SLA imzalanıyor. İki adım hangisidir?
+* Kavram kanıtlama – tedarik aşaması ~ Önce uygulanabilirlik gösterilmiş, sonra anlaşma yapılmıştır.
+- Tedarik aşaması – kavram kanıtlama ~ Adımlar yer değiştirmiştir.
+- Kullanıcı kabul testi – üretime geçiş ~ Sistem henüz satın alınmamıştır.
+- Prototip – taslak fonksiyonel gereksinim ~ Sözleşme ve SLA gereksinim belgesi değildir.
+- Fizibilite çalışması – proje kapanışı ~ İkinci adımda alım başlamaktadır.
+= POC uygulanabilirliği kanıtlar; tedarikte sözleşme ve SLA imzalanır.
 @in p14
 @q karsilastirma|3|Entegrasyon yaklaşımı|158
 Ekip üst modülü önce test ediyor; alt modüller hazır olmadığından yerlerine geçici koçanlar yazıyor. Yaklaşım hangisidir?
@@ -150,14 +150,14 @@ I. Eski ve yeni sistem bir süre birlikte çalışıyor. II. Modüller sırayla 
 - Aşamalı – ani – paralel ~ Hiçbiri uyuşmaz.
 = Birlikte paralel, parça parça aşamalı, bir anda ani.
 @in p16
-@q senaryo|3|Hata önceliği|177
-Ödeme işlemleri tamamen durdu ve geçici çözüm yok. Hatanın önceliği ne olmalıdır?
-* Kritik ~ İş durmuştur ve geçici yol yoktur.
-- Orta ~ İşin yürüyebildiği durumlar içindir.
-- Düşük ~ Küçük etkiler içindir.
-- Önceliksiz ~ Her hataya öncelik verilir.
-- Kapatılabilir ~ Hata giderilmemiştir.
-= İş durduysa kritik.
+@q karsilastirma|3|Hata önceliği|177
+I. Ödeme sistemi hiç çalışmıyor. II. Sistem çalışıyor ancak raporlar belirgin biçimde yavaş üretiliyor. Kitaptaki tanımlara göre öncelikler nedir?
+* Kritik – yüksek ~ İlki işleyişi engeller, ikincisi durdurmadan çalışmayı etkiler.
+- Yüksek – kritik ~ Dereceler yer değiştirmiştir.
+- Kritik – düşük ~ Düşük öncelik, çalışmaya etkisi olmayan hatadır.
+- Yüksek – orta ~ İşleyişi engelleyen hata kritiktir.
+- Kritik – kritik ~ II sistemi durdurmamıştır.
+= Durduruyorsa kritik, durdurmadan etkiliyorsa yüksek.
 @in p17
 @q karsilastirma|3|Toplu işlem kontrolü|195
 100 belgelik partide belge sayısı ve toplam tutar giriş öncesi hesaplanıp giriş sonrası karşılaştırılıyor. Bu hangi kontroldür?

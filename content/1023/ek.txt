@@ -135,7 +135,7 @@ I. sistem şüpheli trafiği yalnız bildiriyor. II. sistem aynı trafiği kesiy
 Yetkili çalışan parmak izini doğru okuttuğu halde sık sık reddediliyor. Hangi oran yüksektir?
 * FRR (yanlış ret oranı) ~ Yetkili kişi reddediliyor.
 - FAR (yanlış kabul oranı) ~ Yetkisizin kabulüdür.
-- CER (kesişen hata oranı) ~ İki oranın eşitlendiği noktadır.
+- CER (çapraz hata oranı) ~ İki oranın eşitlendiği noktadır.
 - SSO (tek oturum açma) ~ Biyometrik hata oranı değildir.
 - DAC (isteğe bağlı erişim) ~ Erişim kontrol türüdür.
 = Doğru kişi reddedildi: FRR.

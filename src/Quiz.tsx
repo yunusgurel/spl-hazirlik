@@ -51,7 +51,7 @@ const Run = ({ s, update, live, setLive, close, openTopic, say }: Props) => {
     if (exam) update(st => {
       let n = st; const parts: Record<string, [number, number]> = {}; let ok = 0
       live.qs.forEach((x, i) => {
-        n = grade(n, x, live.picks[i], live.unsure[i])
+        if (live.picks[i] !== null) n = grade(n, x, live.picks[i], live.unsure[i]) // boş bırakılan soru puanı düşürür ama yanlış bilgi sayılmaz
         const g = live.picks[i] !== null && x.options[live.picks[i]!].ok, a = (parts[x.topic] ??= [0, 0]); a[1]++; if (g) { a[0]++; ok++ }
       })
       const r: ExamResult = { id: live.start, exam: topicOf[live.qs[0].topic].exam, title: live.title, score: Math.round(ok / live.qs.length * 100), ok, total: live.qs.length, secs: Math.round((Math.min(end, live.limit ?? end) - live.start) / 1000), parts }
@@ -108,7 +108,7 @@ const Run = ({ s, update, live, setLive, close, openTopic, say }: Props) => {
         : done ? <button className="btn" onClick={() => last ? finish() : go(live.i + 1)}>{last ? 'Sonucu gör' : 'Sonraki soru'}</button>
           : <button className="btn" disabled={live.picks[live.i] === null} onClick={submit}>Cevabı kontrol et</button>}
     </footer>
-    {ask && <div className="sheet" role="dialog" aria-label="Sınavı bitir"><div><h2>Sınavı bitirmek istiyor musun?</h2><p>{blank ? `${blank} soru boş. Yanlış cevap doğruyu götürmez, boş bırakma.` : 'Tüm soruları cevapladın.'}</p><button className="btn" onClick={() => { setAsk(false); finish() }}>Bitir ve puanı gör</button><button className="btn ghost" onClick={() => setAsk(false)}>Sınava dön</button><button className="btn text" onClick={() => { setLive(null); close() }}>Sınavı kaydetmeden sil</button></div></div>}
+    {ask && <div className="sheet" role="dialog" aria-label="Sınavı bitir"><div><h2>Sınavı bitirmek istiyor musun?</h2><p>{blank ? `${blank} soru boş. Yanlış cevap doğruyu götürmez, boş bırakma. Boşlar puanını düşürür ama yanlış defterine yazılmaz.` : 'Tüm soruları cevapladın.'}</p><button className="btn" onClick={() => { setAsk(false); finish() }}>Bitir ve puanı gör</button><button className="btn ghost" onClick={() => setAsk(false)}>Sınava dön</button><button className="btn text" onClick={() => { setLive(null); close() }}>Sınavı kaydetmeden sil</button></div></div>}
   </div>
 }
 
@@ -126,9 +126,9 @@ const Result = ({ s, update, live, setLive, close, openTopic, say }: Props) => {
       {live.mode === 'mini' && <p>{ok >= 2 ? 'Mini kontrol tamam. Şimdi konu sorularına geçebilirsin.' : 'Konuyu bir kez daha gözden geçir, sonra yeniden dene.'}</p>}</div>
     {live.duel && <DuelResult live={live} ok={ok} say={say} />}
     {exam && <section className="card"><h2>Bölüm başarısı</h2>{partNos(code).map(p => { const r = rows.filter(([t]) => topicOf[t].part === p), a = r.reduce((x, y) => x + y[1][0], 0), b = r.reduce((x, y) => x + y[1][1], 0); return b ? <div className="line" key={p}><span>{examBy[code].parts[p - 1]}</span><b>{a}/{b}</b><Bar v={a / b} tone={tone(a / b)} label={examBy[code].parts[p - 1]} /></div> : null })}</section>}
-    {rows.length > 1 && <section className="card"><h2>Konu konu sonuç</h2>{rows.map(([t, [a, b]]) => <button className="line tap" key={t} onClick={() => openTopic(t)}><span>{topicOf[t].title}</span><b>{a}/{b}</b><Bar v={a / b} tone={tone(a / b)} label={`${topicOf[t].title} ${pct(a / b)}`} /></button>)}</section>}
+    {rows.length > 1 && <details className="card fold"><summary><h2>Konu konu sonuç</h2><small>{rows.filter(([, [a, b]]) => a < b).length} konuda yanlış veya boş var</small></summary>{rows.map(([t, [a, b]]) => <button className="line tap" key={t} onClick={() => openTopic(t)}><span>{topicOf[t].title}</span><b>{a}/{b}</b><Bar v={a / b} tone={tone(a / b)} label={`${topicOf[t].title} ${pct(a / b)}`} /></button>)}</details>}
     <section><div className="row between"><h2>Soruların açıklaması</h2><button className="btn text" onClick={() => setOnly(!only)}>{only ? 'Hepsini göster' : 'Yalnız yanlışlar'}</button></div>
-      {live.qs.map((q, i) => (only && good[i]) || (!exam && !live.done[i]) ? null : <details className="card review" key={q.uid}><summary><Icon n={good[i] ? 'check' : 'x'} size={18} /><span>{i + 1}. {q.stem.split('\n')[0]}</span></summary><QuestionBody q={q} /><ul className="plain">{q.options.map((o, j) => <li key={j} className={o.ok ? 'ok' : j === live.picks[i] ? 'no' : ''}><b>{L[j]}</b> {o.t}</li>)}</ul><Explain q={q} choice={live.picks[i]} /><Tools q={q} s={s} update={update} say={say} /></details>)}
+      {live.qs.map((q, i) => (only && good[i]) || (!exam && !live.done[i]) ? null : <details className="card review" key={q.uid}><summary><Icon n={good[i] ? 'check' : 'x'} size={18} /><span>{i + 1}. {q.kind === 'static' || q.kind === 'calc' ? q.stem.split('\n')[0] : <><b>{q.concept}</b><small>{q.premises ? q.premises[0].t : TYPE_LABEL[q.type]}</small></>}</span></summary><QuestionBody q={q} /><ul className="plain">{q.options.map((o, j) => <li key={j} className={o.ok ? 'ok' : j === live.picks[i] ? 'no' : ''}><b>{L[j]}</b> {o.t}</li>)}</ul><Explain q={q} choice={live.picks[i]} /><Tools q={q} s={s} update={update} say={say} /></details>)}
       {only && good.every(Boolean) && <p className="empty">Hepsi doğru. Açıklanacak yanlış yok.</p>}</section>
     <div className="stickybtn"><button className="btn" onClick={bye}>Tamam</button></div>
   </div>

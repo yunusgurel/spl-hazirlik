@@ -1,0 +1,162 @@
+@in m17
+@t yaptirim|Kripto varlık hizmet sağlayıcıda zimmet|Kuruluş mensuplarının kendilerine emanet edilen para, mal veya kripto varlığı kendisinin ya da başkasının yararına geçirmesi|60
+@l
+# Kripto varlık hizmet sağlayıcıda zimmet|60
+| Fiil | Hapis | Adli para cezası |
+| Emanet edilen varlığı zimmete geçirme | **8-14 yıl** | 5.000 güne kadar |
+| Zimmeti **hileyle gizleme** | **14-20 yıl** | 20.000 güne kadar |
+| İzni kaldırılan kuruluşta, kontrolü elinde tutan ortağın kaynakları kullandırması (s. 61) | **12-22 yıl** | 20.000 güne kadar |
+Son iki durumda adli para cezası, uğranılan zararın **üç katından az olamaz**.
+Zimmete geçiren yönetici ve ortakların, zararla sınırlı olarak **şahsen iflasına** karar verilebilir (s. 61).
+# Örtülü kazançta etkin pişmanlık|60
+Aktarılan tutar iade edilir, ayrıca bunun **iki katı** Hazineye ödenir. Soruşturmadan önce: ceza verilmez. Soruşturma başladıktan sonra: ceza **yarısı** indirilir. Kovuşturmada hükümden önce: **üçte biri** indirilir.
+@s
+D|Kripto zimmet|Zimmetin hileyle gizlenmesi, kripto varlık hizmet sağlayıcıda hapis cezasını 14-20 yıla çıkarır.|Temel hal 8-14 yıldır.|60
+Y|Kripto zimmet|Kripto varlık hizmet sağlayıcıda zimmetin temel hali 3-5 yıl hapistir.|Temel hal 8-14 yıldır; 3-5 yıl izinsiz hizmet sağlayıcılığın cezasıdır.|60
+Y|Kripto zimmet|İzni kaldırılan kripto kuruluşunda kaynakları kullandıran ortağa verilen para cezası, zararın iki katından az olamaz.|Alt sınır zararın üç katıdır.|61
+D|Etkin pişmanlık|Örtülü kazanç aktaran kişi, soruşturmadan önce iade ve iki kat ödeme yaparsa ceza almaz.|Sonraki aşamalarda ceza yalnız indirilir.|60
+Y|Etkin pişmanlık|Örtülü kazançta soruşturma başladıktan sonra yapılan ödeme cezayı üçte bir oranında indirir.|Bu aşamada indirim yarıdır; üçte bir, kovuşturmada hükümden önceki ödemeye aittir.|60
+@q karsilastirma|4|Kripto zimmet|60
+I. Kripto platformunun çalışanı müşteri varlıklarını kendi cüzdanına geçiriyor. II. Aynı işi yapan başka bir çalışan, fark edilmesin diye sahte kayıt da düzenliyor. Hapis cezası aralıkları nedir?
+* 8-14 yıl; 14-20 yıl ~ Hileli gizleme cezayı ağırlaştırır.
+- 14-20 yıl; 8-14 yıl ~ Aralıklar yer değiştirmiştir.
+- 3-5 yıl; 8-14 yıl ~ 3-5 yıl izinsiz faaliyete ilişkindir.
+- 8-14 yıl; 12-22 yıl ~ 12-22 yıl, izni kaldırılan kuruluşun ortaklarına ilişkindir.
+- 12-22 yıl; 14-20 yıl ~ I çalışanın temel zimmet fiilidir.
+= Zimmet 8-14, hileyle 14-20, izni kaldırılanın ortağı 12-22.
+@q senaryo|4|Etkin pişmanlık|60
+Yönetici, halka açık şirketten 4 milyon TL örtülü kazanç aktarmış. Soruşturma başlamadan pişman olursa cezadan kurtulmak için toplam ne kadar öder?
+* 12 milyon TL ~ 4 milyon iade, 8 milyon Hazineye ödenir.
+- 8 milyon TL ~ Yalnız Hazineye ödenecek iki kattır; iade unutulmuştur.
+- 4 milyon TL ~ Yalnız iadedir.
+- 16 milyon TL ~ Hazineye üç kat ödenmez.
+- 6 milyon TL ~ Yarı oranı ödeme değil, sonraki aşamadaki ceza indirimidir.
+= İade + iki katı Hazineye.
+@in m9
+@l
+# Borsa mı ister, kendiliğinden mi?|69
+| Durum | Ne zaman açıklanır? |
+| Olağan dışı fiyat veya miktar hareketi | İlgili **borsanın talebi** üzerine |
+| Önemli haber veya söylenti | **Uyarı ya da talep beklenmeden** |
+| Kamuya açık bilgiye dayalı yorum, analiz, tahmin | Doğrulama yükümlülüğü **yoktur** |
+| Açık toplantıda yanlışlıkla duyurulan özel durum | **Derhal** KAP'ta |
+! Söylenti ertelenen bilgiye ilişkinse erteleme sebebi ortadan kalkmış sayılır; açıklama yapılır.
+@s
+D|Haber ve söylenti|İhraççı, fiyatı etkileyebilecek söylenti hakkında Kurulun uyarısını beklemeden açıklama yapar.|Yükümlülük talep beklenmeden yerine getirilir.|69
+Y|Haber ve söylenti|Kamuya açık verilere dayanan analist tahmini için de ihraççının doğrulama açıklaması gerekir.|Yorum, analiz ve tahminler bu yükümlülüğün dışındadır.|69
+Y|Olağan dışı hareket|Olağan dışı fiyat hareketinde ihraççı, talep gelmeden açıklama yapmakla yükümlüdür.|Açıklama ilgili borsanın talebi üzerine yapılır; talep beklenmeyen durum haber ve söylentidir.|69
+D|Erişenler listesi|İçsel bilgiye erişenlerin yükümlülüklerini bildiğini ispat etmek ihraççıya düşer.|İspat yükü ihraççıdadır.|69
+@q senaryo|4|Haber ve söylenti|69
+Şirket, büyük bir satın almaya ilişkin içsel bilginin açıklanmasını usulünce ertelemiştir. Bir gazete anlaşmayı ayrıntılarıyla yazıyor. Şirket ne yapar?
+* Kamuya açıklama yapar ~ Erteleme sebebi ortadan kalkmış kabul edilir.
+- Erteleme süresinin dolmasını bekler ~ Bilgi sızınca erteleme gerekçesi biter.
+- Borsadan talep gelirse açıklar ~ Söylentide uyarı veya talep beklenmez.
+- Haberin kaynağını Kurula bildirmekle yetinir ~ Kamuya açıklama zorunludur.
+- Haber doğruysa açıklama yapmaz ~ Doğru veya yeterli olup olmadığı açıklanır.
+= Sızan bilgi artık ertelenemez.
+@q karsilastirma|3|Olağan dışı hareket|69
+I. Hisse nedensiz üç gün üst üste tavan yapıyor. II. Bir haber sitesi şirketin iflas edeceğini yazıyor. Açıklama yükümlülüğü ne zaman doğar?
+* I borsanın talebiyle, II talep beklenmeden ~ Kitap iki durumu bu şekilde ayırır.
+- I talep beklenmeden, II borsanın talebiyle ~ Koşullar yer değiştirmiştir.
+- İkisi de borsanın talebiyle ~ Haber ve söylentide talep beklenmez.
+- İkisi de talep beklenmeden ~ Fiyat hareketinde borsanın talebi gerekir.
+- İkisi de Kurulun yazılı kararıyla ~ Böyle bir koşul yoktur.
+= Fiyat: borsa ister. Söylenti: kendin açıklarsın.
+@in m1
+@q senaryo|3|Birincil piyasa|1
+Elif, şirketin yeni çıkardığı payları halka arzda alıyor; altı ay sonra bunları borsada Kerem'e satıyor. Şirkete hangi işlemde para girer?
+* Yalnız ilk işlemde ~ Fon akışı ihraçta, yani birincil piyasada olur.
+- Yalnız ikinci işlemde ~ İkinci işlemin parası Elif'e gider.
+- Her iki işlemde ~ İkincil piyasa ihraççıya fon sağlamaz.
+- Hiçbirinde ~ İlk işlemde araç ihraççıdan alınır.
+- Kerem payı bir yıl tutarsa ikincisinde ~ Elde tutma süresi fon akışını değiştirmez.
+= Şirkete para birincil piyasada girer.
+@in m4
+@q senaryo|3|Kâr payı avansı|24
+Şirketin bir önceki yıl dönem kârı 60 milyon TL'dir. Yönetim kurulu en çok ne kadar kâr payı avansı dağıtabilir?
+* 30 milyon TL ~ Avans önceki yıl dönem kârının yarısını aşamaz.
+- 60 milyon TL ~ Kârın tamamı değil yarısı sınırdır.
+- 20 milyon TL ~ Üçte bir oranı bu sınırla ilgili değildir.
+- 15 milyon TL ~ Dörtte bir gibi bir sınır yoktur.
+- 45 milyon TL ~ Yarı sınırı aşılmıştır.
+= Avans sınırı: önceki yıl kârının yarısı.
+@in m5
+@q karsilastirma|3|Genel kurul çağrısı|29
+Halka açık bir ortaklık genel kurulunu 30 Mayıs'ta yapacak. Asgari süreye göre çağrı en geç hangi tarihte yapılmalıdır?
+* 8 Mayıs ~ İlan ve toplantı günleri sayılmadan en az üç hafta gerekir.
+- 16 Mayıs ~ İki hafta yetmez.
+- 23 Mayıs ~ Bir hafta yetmez.
+- 28 Mayıs ~ İki gün yetmez.
+- 9 Mayıs ~ İlan ve toplantı günleri sayılmaz; arada 20 gün kalır.
+= Halka açıkta çağrı: 3 hafta önce; ilan ve toplantı günü hariç.
+@in m7
+@q denetim|4|Kurum ilişkileri|42
+Bir portföy yönetim şirketi, maliyeti düşürmek için kurduğu fonun varlıklarını kendi saklamak istiyor. Uygun mudur?
+* Hayır; saklayıcı ile yönetici aynı tüzel kişi olamaz ~ Saklama ve yönetim ayrılmıştır.
+- Evet; fonu kuran kurum olduğu için saklayabilir ~ Kurucu olmak bu ayrımı kaldırmaz.
+- Evet; fon tüzel kişiliğe sahipse mümkündür ~ Yatırım fonunun tüzel kişiliği yoktur.
+- Hayır; fon varlıklarını YTM saklar ~ YTM yatırımcı tazminiyle görevlidir.
+- Evet; katılma payı sahiplerinin onayı yeterlidir ~ Kanuni ayrım onayla aşılmaz.
+= Yöneten ile saklayan ayrı olur.
+@in m8
+@q karsilastirma|3|Suç ve kabahat|58
+I. Bir grup, yanıltıcı emirlerle fiyatı yükseltiyor. II. Makul gerekçesi olmayan bir işlem piyasayı bozuyor ama suç oluşturmuyor. Karşılıkları nedir?
+* Piyasa dolandırıcılığı – piyasa bozucu eylem ~ İlki suç, ikincisi idari para cezası gerektirir.
+- Piyasa bozucu eylem – piyasa dolandırıcılığı ~ Kavramlar yer değiştirmiştir (s. 58, 64).
+- Bilgi suistimali – piyasa dolandırıcılığı ~ I'de içsel bilgi kullanımı yoktur.
+- Piyasa dolandırıcılığı – bilgi suistimali ~ II'de içsel bilgi yoktur.
+- Örtülü kazanç aktarımı – piyasa bozucu eylem ~ I ilişkili tarafa kazanç aktarmak değildir.
+= Manipülasyon = piyasa dolandırıcılığı (suç).
+@in m10
+@q senaryo|3|Azlık|82
+Sermayesi 80 milyon TL olan, halka açık olmayan anonim şirkette azlık haklarını kullanmak için en az ne kadar pay gerekir?
+* 8 milyon TL ~ Oran sermayenin onda biridir.
+- 4 milyon TL ~ Yirmide bir, halka açık şirketlerdeki orandır.
+- 16 milyon TL ~ Beşte bir aranmaz.
+- 20 milyon TL ~ Dörtte bir aranmaz.
+- 800 bin TL ~ Yüzde bir aranmaz.
+= Halka açık değilse onda bir.
+@in m11
+@q coklu|4|Komiteler|110
+Yönetim kurulunda 9 üye var. Aşağıdaki planlardan hangisi ilkelere uygundur?
+* 3 bağımsız üye; komitelerde genel müdür yok ~ Üçte bir sağlanır (s. 107), genel müdür komitede yer almaz (s. 110).
+- 2 bağımsız üye; komitelerde genel müdür yok ~ Üçte birin altında kalınmıştır.
+- 3 bağımsız üye; genel müdür denetim komitesinde ~ Genel müdür komitelerde görev alamaz.
+- 4 bağımsız üye; genel müdür riskin erken saptanması komitesinde ~ Genel müdür bu komitede de olamaz.
+- 2 bağımsız üye; genel müdür ücret komitesinde ~ İki koşul da sağlanmamıştır.
+= En az üçte bir bağımsız; genel müdür komitede olmaz.
+@in m13
+@q senaryo|3|Ödünç|125
+Fonun portföyünde piyasa değeri 40 milyon TL olan sermaye piyasası aracı var. Fon en çok ne kadarını ödünç verebilir?
+* 20 milyon TL ~ Sınır piyasa değerinin yarısıdır.
+- 40 milyon TL ~ Tamamı ödünç verilemez.
+- 10 milyon TL ~ Dörtte bir sınırı yoktur.
+- 8 milyon TL ~ %20, tek borsa yatırım fonuna yatırım sınırıdır.
+- 4 milyon TL ~ %10, tek fona yatırım sınırıdır.
+= Ödünç verme sınırı: %50.
+@q karsilastirma|4|İzahname değişikliği|133
+I. Fonun yatırım stratejisinde yatırımcı kararını etkileyecek bir izahname değişikliği yapılıyor. II. İki fon birleştiriliyor. Yürürlük için duyurudan sonra beklenecek asgari süre nedir?
+* 10 iş günü – 30 gün ~ İlki genel kural (s. 121), ikincisi birleşme hükmüdür (s. 133).
+- 30 gün – 10 iş günü ~ Süreler yer değiştirmiştir.
+- 6 iş günü – 30 gün ~ 6 iş günü, birleşme duyurusunun ilan süresidir.
+- 10 iş günü – 6 iş günü ~ Birleşmede yürürlük 30 günden az olamaz.
+- 30 gün – 30 gün ~ Genel değişiklikte süre 10 iş günüdür.
+= Genel değişiklik 10 iş günü, birleşme 30 gün.
+@in m18
+@q karsilastirma|4|Uyum tarihleri|93
+Payları yeni borsada işlem görmeye başlayan şirkette I. yatırımcı ilişkileri bölümünün kurulması, II. kurumsal yönetim ilkelerine uyum ne zamana kadar tamamlanır?
+* I altı ay içinde, II ilk genel kurula kadar ~ Bölüm için altı ay (s. 99-100), ilkeler için ilk genel kurul (s. 93).
+- I ilk genel kurula kadar, II altı ay içinde ~ Süreler yer değiştirmiştir.
+- İkisi de altı ay içinde ~ İlkeler için ilk genel kurul esas alınır.
+- İkisi de ilk genel kurula kadar ~ Bölüm için altı aylık süre vardır.
+- I üç hafta içinde, II bir yıl içinde ~ Üç hafta genel kurul çağrısına ilişkindir.
+= Bölüm: 6 ay. İlkeler: ilk genel kurul.
+@in m16
+@q senaryo|3|Savunma süresi|175
+Disiplin soruşturması açılan üyeye savunma yazısı pazartesi günü ulaşıyor. Savunma için tanınan süre ne kadardır?
+* On iş günü ~ Yönetmelikteki savunma süresidir.
+- Yedi takvim günü ~ Kitaptaki süre iş günüyle ifade edilir.
+- Beş iş günü ~ Süre daha uzundur.
+- Otuz gün ~ Bu süre savunma için yazılmamıştır.
+- Üç iş günü ~ Süre daha uzundur.
+= Savunma: 10 iş günü.

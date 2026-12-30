@@ -1,0 +1,165 @@
+@in y19
+@t etik3|ISACA etik kuralları|Üyelerin ve sertifika sahiplerinin mesleki davranışını yöneten yedi maddelik kural seti|194
+@l
+# ISACA etik kuralları|194
+Yedi madde özetle: uygun standartları **destekle** ve uyumu teşvik et; görevini **tarafsız ve özenle** yap; paydaşlara **yasal ve dürüst** hizmet et; bilgiyi **gizli tut**; **yetkin** olduğun işi üstlen; önemli sonuçları **uygun taraflara bildir**; paydaşların **eğitimini destekle**.
+Gizlilik, yalnız yasal merci açıklamayı **zorunlu** kıldığında kalkar. Kurallara uymamak soruşturmaya ve **disiplin cezasına** yol açabilir.
+! KGK etik ilkeleri beş tanedir; ISACA kuralları yedi maddedir.
+@s
+D|ISACA etik|ISACA üyesi, yalnız mesleki yeterliliğiyle tamamlayabileceği işleri üstlenir.|Yetkinliğini de sürdürür.|194
+Y|ISACA etik|ISACA etik kuralları beş temel ilkeden oluşur.|Yedi maddedir; beş ilke, KGK etik kurallarının temel ilkeleridir.|194
+Y|ISACA etik|ISACA kurallarına uymamak, sertifika sahibi için uyarı niteliğindedir; disiplin sonucu doğurmaz.|Soruşturma ve disiplin cezasına yol açabilir.|194
+Y|ISACA etik|Denetçi, sonuçların yanlış anlaşılmasına yol açacak bir hususu müşteri istemezse rapor dışında bırakabilir.|Açıklanmaması sonuçları farklı anlaşılır kılan önemli hususlar uygun taraflara bildirilir.|194
+@q senaryo|3|ISACA etik|194
+CISA sahibi Deniz'den, hiç deneyimi olmayan bir alanda bulut sızma testi yapması isteniyor. Etik kurallara en uygun davranış nedir?
+* Yetkinliği olmadığını bildirip işi üstlenmemek ~ Makul olarak tamamlayabileceği işleri kabul eder.
+- İşi alıp testi yaparken öğrenmek ~ Yetkinlik işe başlamadan gerekir.
+- Müşteri bilgilendirilmeden bir arkadaşına yaptırmak ~ Gizlilik ve özen ihlal edilir.
+- Raporda sınırlı deneyimini küçük bir dipnotla belirtmek ~ Dipnot yetkinlik eksikliğini gidermez.
+- Ücreti düşürerek işi kabul etmek ~ Düşük ücret yetkinlik sorununu çözmez.
+= Yapabileceğin işi üstlen.
+@q karsilastirma|4|Ara verme|194
+Kamu yararı bulunan şirkette yedi yılını dolduran sorumlu denetçi, kaliteyi gözden geçiren denetçi ve diğer kilit denetçi kaçar yıl ara verir?
+* 5 – 3 – 2 ~ Sorumluluk azaldıkça ara kısalır.
+- 5 – 2 – 3 ~ Son ikisi yer değiştirmiştir.
+- 3 – 5 – 2 ~ İlk ikisi yer değiştirmiştir.
+- 2 – 3 – 5 ~ Sıra terstir.
+- 7 – 5 – 3 ~ 7 yıl ara değil, azami görev süresidir.
+= 7 yıl görev; ara 5, 3, 2.
+@in y12
+@t surekli3|BDDT|Büyük ve karmaşık veriyi otomatik toplayıp çözümlemeye yarayan bilgisayar destekli denetim teknikleri|89
+@l
+# Bilgisayar destekli denetim teknikleri|89
+Kapsamı: genelleştirilmiş denetim yazılımı (**GAS**), test veri üreteçleri, bilgisayarlı denetim programları, özel denetim araçları.
+Yararı: tutarlı yöntem, daha az insan gücü, maliyet ve zaman. BDDT'nin **sürekli** kullanılması sürekli denetim yaklaşımını doğurur.
+! **Sürekli denetim ≠ sürekli izleme.** İzlemeyi işletme kendisi yapar; denetim ondan bağımsızdır. İkisi birlikte süreklilik güvencesi sağlar.
+@s
+D|BDDT|Kaynak kodun güvenlik analizi, bilgisayar destekli denetim tekniklerinin kullanım alanlarındandır.|Veri analizi ve kontrol uygunluğunda da kullanılır.|89
+Y|Sürekli denetim|Sürekli denetim, işletmenin kendi sistem performansını izlemesiyle aynı süreçtir.|Bu sürekli izlemedir; sürekli denetim ondan bağımsızdır.|89
+Y|BDDT|Doğrudan kaynağından toplanan kanıt, işletmenin hazırladığı özetten daha az güvenilir kabul edilir.|Doğrudan kaynaktan toplanan kanıt daha güvenilirdir.|89
+D|İyi rapor|Denetim raporunda suçlayıcı ifadelerden kaçınılması, objektif olmanın gereğidir.|Savunucu ifadelerden de kaçınılır.|91
+@q karsilastirma|4|Sürekli denetim teknikleri|90
+I. Belirli limitin üzerindeki işlemler, yerleşik modülle sonradan incelenmek üzere kaydediliyor. II. Şüpheli işlemler anında işaretleniyor. III. İşlemler paralel bir programda yeniden hesaplanıp sonuçlar karşılaştırılıyor. Teknikler nedir?
+* SCARF – denetim kancası – CIS ~ Kayıt, işaretleme ve paralel simülasyon.
+- Denetim kancası – SCARF – CIS ~ I ve II yer değiştirmiştir.
+- CIS – denetim kancası – SCARF ~ I ve III yer değiştirmiştir.
+- SCARF – anlık görüntü – ITF ~ II ve III yanlıştır.
+- ITF – denetim kancası – anlık görüntü ~ I ve III yanlıştır.
+= SCARF kaydeder, kanca uyarır, CIS yeniden hesaplar.
+@q senaryo|3|Anlık görüntü|90
+Denetçi, seçilen bir kredi işleminin her adımdan önceki ve sonraki halini görerek denetim izi oluşturmak istiyor. Hangi teknik uygundur?
+* Anlık görüntü (snapshot) ~ İşlemin öncesi ve sonrası kaydedilir.
+- Entegre test tesisi (ITF) ~ Gerçek veriyle birlikte sahte kayıt işlenir.
+- Denetim kancası ~ Şüpheli işlemi işaretler.
+- Yeniden hesaplama ~ Yalnız sonucu tekrar hesaplar.
+- Sorgulama ~ Kişiden bilgi almaktır.
+= Önce–sonra fotoğrafı: snapshot.
+@in y11
+@l
+# Güven katsayısı ve kesinlik|82
+| Değişince | Örneklem büyüklüğü |
+| Güven katsayısı artar | **Artar** |
+| Kontroller daha etkin | **Azalır** |
+| Örneklem büyür | Kesinlik **artar** |
+**Güven katsayısı + risk seviyesi = %100.** %95 güven, %5 risk demektir.
+@s
+D|Güven katsayısı|Güven katsayısı yüzde 90 ise risk seviyesi yüzde 10'dur.|İkisinin toplamı yüzde 100'dür.|82
+Y|Güven katsayısı|İç kontroller güçlendikçe daha büyük örneklem gerekir.|Kontroller etkinse güven katsayısı ve örneklem düşürülür.|82
+Y|Kesinlik|Örnek sayısı azaldıkça kesinlik artar.|Kesinlik, örnek sayısı arttıkça artar.|82
+@q senaryo|3|Güven katsayısı|82
+Denetçi güven katsayısını %90'dan %95'e çıkarıyor. Risk seviyesi ve örneklem büyüklüğü nasıl değişir?
+* Risk %5'e iner, örneklem büyür ~ Toplam %100'dür; güven ile örneklem doğru orantılıdır.
+- Risk %5'e iner, örneklem küçülür ~ Güven arttıkça örneklem büyür.
+- Risk %15'e çıkar, örneklem büyür ~ Risk, güvenin %100'e tamamlayanıdır.
+- Risk %10'da kalır, örneklem büyür ~ Güven değişince risk de değişir.
+- Risk %15'e çıkar, örneklem küçülür ~ İki sonuç da yanlıştır.
+= Güven + risk = 100.
+@in y5
+@s
+D|Risk yönetimi|Bir riski azaltan kontrol, başka bir riski artırabilir.|Bu nedenle risk yönetimi tek çatı altında koordine edilmelidir.|43
+Y|Risk yönetimi|Uluslararası bir güvenlik standardına uyum, işletmeyi risklerin tamamından korur.|Hiçbir ürün veya standart tüm risklerden koruyamaz.|43
+@in y14
+@s
+D|Süreç envanteri|Süreç envanterinde sürecin girdi ve çıktıları da kayıt altına alınır.|Tanım, sahip ve bağımlılıklar da yazılır.|120
+Y|Politika|Bilgi güvenliği politikası, bilgi güvenliği sorumlusunun onayıyla yürürlüğe girer.|Üst yönetim hazırlar, yönetim kurulu onaylar.|117
+@in y2
+@q senaryo|3|Yönetişim ve yönetim|13
+I. Yönetim kurulu, bilgi sistemlerinin üç yıllık yönünü belirleyip sonuçları gözetiyor. II. BS müdürü aylık bakım planını uyguluyor. Bunlar nedir?
+* Yönetişim – yönetim ~ İlki yön verir ve gözetir, ikincisi yürütür.
+- Yönetim – yönetişim ~ Kavramlar yer değiştirmiştir.
+- Yönetişim – yönetişim ~ II günlük yürütmedir.
+- Yönetim – yönetim ~ I yön verme ve gözetimdir.
+- Yönetişim – kontrol ortamı ~ II COSO bileşenini anlatmaz.
+= Yön veren yönetişim, yürüten yönetim.
+@in y6
+@q denetim|4|Dış kaynak sözleşmesi|52
+Dış hizmet sözleşmesinde hizmet düzeyi ve ücret yazılı; düzenleyici kurumun sağlayıcıdaki belgelere erişimi hiç geçmiyor. En önemli bulgu nedir?
+* Düzenleyicinin erişim hakkının yazılmamış olması ~ Kitaba göre sözleşmede mutlaka bulunur.
+- Ücretin yıllık belirlenmiş olması ~ Ücret dönemi eksiklik oluşturmaz.
+- Hizmet düzeyinin ölçülebilir yazılması ~ Bu istenen bir durumdur.
+- İşin bir sağlayıcıya verilmiş olması ~ Bağımlılık riskidir ama soruda eksik bırakılan husus değildir.
+- Sözleşmenin üst yönetimce imzalanması ~ Bu bir eksiklik değildir.
+= Düzenleyicinin erişimi sözleşmede yazar.
+@in y8
+@q karsilastirma|4|Kontrolün iki yüzü|67
+Yangın söndürücü, amacına ve işlevine göre hangi kontroldür?
+* Düzeltici – fiziksel ~ Olaydan sonra etkisini azaltır; fiziksel bir araçtır.
+- Önleyici – fiziksel ~ Yangının çıkmasını engellemez.
+- Tespit edici – teknik ~ Yangını haber veren dedektördür.
+- Düzeltici – idari ~ Politika veya prosedür değildir.
+- Önleyici – teknik ~ İki sınıf da yanlıştır.
+= Söndürücü: düzeltici ve fiziksel.
+@in y9
+@q senaryo|4|Tespit riski|73
+Denetçi, işletmenin doğal ve kontrol riskini yüksek buluyor. Denetim riskini kabul edilebilir düzeyde tutmak için ne yapar?
+* Daha çok test yaparak tespit riskini düşürür ~ Denetçinin etkileyebildiği risk budur.
+- Doğal riski düşürmek için işletmenin faaliyetini değiştirir ~ Doğal risk denetçinin elinde değildir.
+- Kontrol riskini düşürmek için kontrolleri kendisi kurar ~ Bağımsızlığını zedeler.
+- Tespit riskinin yükselmesine izin verir ~ Denetim riski daha da artar.
+- Önemlilik düzeyini en sona bırakır ~ Riskin düzeyini değiştirmez.
+= Diğer ikisi yüksekse tespit riskini düşür.
+@in y10
+@q siralama|4|Kanıt güvenilirliği|77
+Banka bakiyesi için kanıtlar: I. Bankanın denetçiye doğrudan gönderdiği yazı, II. şirketin verdiği ekstre fotokopisi, III. muhasebecinin sözlü beyanı. En güvenilirden en aza sıra nedir?
+* I – II – III ~ Bağımsız dış kaynak, belge, sözlü beyan.
+- II – I – III ~ Şirketten geçen fotokopi dış teyitten zayıftır.
+- I – III – II ~ Sözlü beyan belgeden zayıftır.
+- III – I – II ~ Sözlü beyan en zayıf kanıttır.
+- II – III – I ~ Dış teyit en sona konmuştur.
+= Dış kaynak > belge > söz.
+@in y16
+@q coklu|4|Rotasyon|151
+Bir kuruluş aynı işletmenin bilgi sistemleri denetimini 2018-2024 arasında yedi yıl üst üste yapmıştır. 2025 için ne söylenir?
+* Yapamaz; üç yıl ara vermesi gerekir ~ On yılda en çok yedi yıl hizmet verilebilir.
+- Yapabilir; sınır on yıldır ~ On yıl, sayımın yapıldığı dönemdir.
+- Yapamaz; beş yıl ara vermesi gerekir ~ Beş yıl, KGK etik kurallarında sorumlu denetçi içindir.
+- Yapabilir; ekibi değiştirmesi yeterlidir ~ Sınır kuruluş için konmuştur.
+- Yapamaz; bir daha bu işletmeyi denetleyemez ~ Yasak süreklidir denmemiştir.
+= Kuruluş: 10 yılda 7 yıl, sonra 3 yıl ara.
+@in y17
+@q karsilastirma|4|Denetim aralığı|161
+Bilgi sistemleri denetimi için banka, faktoring şirketi ve elektronik para kuruluşunun aralıkları sırasıyla nedir?
+* 2 – 3 – 2 yıl ~ Banka iki (s. 161), faktoring üç (s. 169), e-para iki yılda birdir (s. 172).
+- 2 – 2 – 3 yıl ~ Son ikisi yer değiştirmiştir.
+- 3 – 2 – 2 yıl ~ İlk ikisi yer değiştirmiştir.
+- 1 – 3 – 2 yıl ~ Bankada her yıl denetlenen iş süreçleridir.
+- 1 – 2 – 3 yıl ~ Üç aralık da yanlıştır.
+= Faktoring 3, banka ve e-para 2.
+@in y18
+@q karsilastirma|3|Çerçeveler|174
+"Beş bileşen ve 17 ilke", "beş bileşen ve 20 ilke", "altı ilke" ifadeleri sırasıyla hangilerine aittir?
+* COSO iç kontrol – COSO kurumsal risk – COBIT ~ Sırasıyla s. 178, 180 ve 174.
+- COSO kurumsal risk – COSO iç kontrol – COBIT ~ İlk ikisi yer değiştirmiştir.
+- COBIT – COSO iç kontrol – ITIL ~ COBIT altı ilkelidir.
+- COSO iç kontrol – COBIT – ISO 27001 ~ Son ikisi yanlıştır.
+- ITAF – COSO kurumsal risk – COBIT ~ İlki COSO iç kontroldür.
+= COSO 17, ERM 20, COBIT 6.
+@in y21
+@q senaryo|4|Bulgu kodu|157
+Kodu 2024.S.BSY-1.012.KD.ÖK olan bulgu için hangisi doğrudur?
+* İlk tespitte kayda değerdi, cari dönemde önemli oldu ~ İlk alan ilk dereceyi, ikincisi yeni dereceyi gösterir.
+- İlk tespitte önemliydi, cari dönemde kayda değer oldu ~ Alanların sırası tersine okunmuştur.
+- Aynı bulguda iki ayrı zayıflık bulunmuştur ~ İki alan aynı bulgunun derecesindeki değişimi gösterir.
+- Derecesi değişmediği için iki kez yazılmıştır ~ Değişmeseydi ikinci alan boş kalırdı.
+- Bulgu 12 ayrı ortaklıkta saptanmıştır ~ 012 sıra numarasıdır.
+= Birinci derece sabit, ikinci derece güncel.

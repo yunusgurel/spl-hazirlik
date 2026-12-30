@@ -26,7 +26,7 @@ Y|Sorumluluk|Bilgi güvenliğinden nihai olarak bilgi sistemleri birimi sorumlud
 D|Eğitim|Bilgi güvenliği eğitiminin içeriği eğitim verilecek gruba göre düzenlenir.|Güncel gelişmeleri de içermelidir.|3
 D|Politika|Bilgi güvenliği politikası üst yönetimce onaylanmalıdır.|Periyodik gözden geçirilip yeniden duyurulur.|4
 Y|Politika|Politika gizli olduğundan tedarikçilere duyurulmaz.|Dış paydaşlara uygun yöntemlerle duyurulmalıdır.|4
-Y|Politika|Kurumun tek bir politika yerine her birim için ayrı politika yapması zorunludur.|Tek politika da destek politikaları da mümkündür.|4
+Y|Politika|Destek politikaları kullanmak, tek ana politika bulunmasına engeldir.|Tek politika da destek politikaları da mümkündür.|4
 D|Ekip|Bilgi güvenliği ekibinde her birimden en az bir temsilci bulunması önemlidir.|Konu tüm kurumu ilgilendirir.|3
 @q senaryo|2|Temel özellikler|1
 Bir çalışan, maaş tablosunda kendi tutarını yetkisiz biçimde değiştiriyor. En doğrudan ihlal edilen özellik hangisidir?
@@ -72,7 +72,7 @@ Denetimde ihlalden kimin haberdar edildiğine ve **kök sebebe** bakılır (s. 7
 D|Risk işleme|Sigorta yaptırmak, riskin gerçekleşme olasılığını değiştirmez.|Yalnızca etkisi paylaşılır.|5
 Y|Risk işleme|Risk yönetiminin hedefi tüm riskleri sıfırlamaktır.|Risk, kabul edilebilir seviyeye indirilir.|5
 D|Kontrol maliyeti|Mevzuatın zorunlu tuttuğu kontrol, maliyeti riskten yüksek olsa da uygulanır.|Maliyet ilkesinin istisnasıdır.|5
-Y|Sızma testi|Beyaz kutu testinde testçiye sistemler hakkında hiç bilgi verilmez.|Hiç bilgi verilmeyen siyah kutudur.|6
+Y|Sızma testi|Beyaz kutu testinde testçi, sistemler hakkında bilgi almadan başlar.|Hiç bilgi verilmeyen siyah kutudur.|6
 D|Sızma testi|BSY Tebliği'ne tabi olup muaf olmayanlar yılda en az bir kez sızma testi yaptırır.|Asgari sıklıktır.|5
 Y|İhlal|Zarar gerçekleşmemişse olay ihlal sayılmaz.|Zarar verme ihtimali çok yüksek olaylar da ihlaldir.|6
 D|Risk belirleme|Zafiyetler, varlıklar belirlendikten sonra tespit edilir.|Ardından tehditler belirlenir.|4
@@ -118,7 +118,7 @@ Y|Varlık sahibi|Günlük işi başkasına devreden varlık sahibinin sorumlulu�
 D|Sınıflandırma|Varlık, işlediği bilginin en yüksek hassasiyet derecesine göre sınıflandırılır.|Koruma düzeyi en kritik veriye göre belirlenir.|12
 Y|Yaşam döngüsü|Bilgisayarın başka çalışana verilmesi imha sürecinin parçasıdır.|Yer veya kullanıcı değişikliği imha değildir.|10
 D|Etiketleme|Varlıklar sınıflandırıldıktan sonra etiketlenir.|Etiket sınıfı görünür kılar.|13
-Y|USB|USB risklerini yalnızca teknik bir çözüm tamamen giderir.|Politika, prosedür, standart ve eğitim de gerekir.|14
+Y|USB|USB riskine karşı teknik çözüm varsa politika ve eğitime ihtiyaç kalmaz.|Politika, prosedür, standart ve eğitim de gerekir.|14
 D|USB|İdeal şifreleme, anahtarı olmayan için USB'deki veriyi işe yaramaz kılar.|Veri USB'ye yine kopyalanabilir.|14
 Y|Varlık kapsamı|Kurumda geliştirilen yazılımlar varlık envanterine alınmaz.|Kodlarıyla birlikte varlık sayılırlar.|9
 D|Yetkilendirme|Hiçbir çalışan yetkilendirilmeden varlığı kullanmamalıdır.|Varlık kullanımının yetkilendirilmesi gerekir.|13
@@ -163,12 +163,12 @@ Başarılı **ve başarısız** denemeler kaydedilir. Kontrollü **tek** (ya da 
 Fiziksel erişim kısıtlaması ile **can güvenliği** (kolay tahliye) çelişebilir (s. 20).
 @s
 D|Fiziksel erişim|Fiziksel erişim ele geçirilirse mantıksal kontroller devre dışı bırakılabilir.|Cihaza dokunabilen saldırgan yazılım kontrollerini aşabilir.|18
-Y|Elektronik kilit|Elektronik kart çalınırsa kilidin tamamen değiştirilmesi gerekir.|Kart kolayca devre dışı bırakılabilir.|21
-Y|Kayıt|Yalnızca başarılı girişlerin kaydedilmesi yeterlidir.|Başarısız denemeler de kaydedilmelidir.|21
+Y|Elektronik kilit|Elektronik kart çalınırsa kapının kilidi değiştirilir.|Kart kolayca devre dışı bırakılabilir.|21
+Y|Kayıt|Güvenli alanda başarılı girişlerin kaydı yeterlidir.|Başarısız denemeler de kaydedilmelidir.|21
 D|Tesis|Bilgi sistemleri tesisi dışarıdan tanınabilir olmamalıdır.|Hedef haline gelmesini önler.|22
 Y|Sistem türü|Aracın içine kurulan sistem taşınabilir sistemdir.|Sabit olmayan araçta çalışan sistem mobil sistemdir.|17
 D|Bakım personeli|Bakım için gelen üçüncü taraf personeline refakat edilmelidir.|Güvenli alanda yalnız bırakılmaz.|20
-Y|Giriş noktası|Güvenlik için mümkün olduğunca çok giriş noktası açılmalıdır.|Kontrollü tek veya en az sayıda giriş kullanılmalıdır.|21
+Y|Giriş noktası|Güvenlik için tesise birden çok eş değer giriş noktası önerilir.|Kontrollü tek veya en az sayıda giriş kullanılmalıdır.|21
 D|Can güvenliği|Fiziksel erişim kısıtlaması, acil durumda kolay çıkış ihtiyacıyla çelişebilir.|Tahliye engellenmemelidir.|20
 @q senaryo|3|Emniyet kapısı|21
 Bir saldırgan, kartıyla kapıyı açan çalışanın hemen arkasından veri merkezine giriyor. Bunu en doğrudan önleyecek kontrol hangisidir?
@@ -187,8 +187,8 @@ Denetçi veri merkezinde şunları görüyor: kapıda "VERİ MERKEZİ" tabelası
 - Sıfır: üç uygulama da kitapta önerilmektedir ~ İkisi uygunsuzdur.
 = Gizle, her denemeyi kaydet, yalnız bırakma.
 @topic g5|3|Çevresel güvenlik ve sistem odası|22-26
-@t cevresel|Islak borulu yağmurlama|Borularda sürekli su bulunan, sızıntı riski olan yangın sistemi|24
-@t cevresel|Kuru borulu yağmurlama|Alarmla birlikte borulara su basılan, sızıntı riski olmayan yangın sistemi|24
+@t cevresel|Islak borulu yağmurlama|Hattında sürekli su bulunan, sızıntı riski olan yangın sistemi|24
+@t cevresel|Kuru borulu yağmurlama|Alarmla birlikte hattına su basılan, sızıntı riski olmayan yangın sistemi|24
 @t cevresel|FM-200|Isıyı gidererek söndüren, halona alternatif temiz gaz|24
 @t cevresel|Halon|Ozona zarar verdiği için Montreal Protokolü ile yasaklanan gaz|24
 @t cevresel|Karbondioksit|Oksijeni gidererek söndüren, insan bulunan yerde kullanılmaması gereken gaz|24
@@ -217,7 +217,7 @@ D|Gazlı söndürme|Karbondioksit, insan bulunan ortamda uygulanmamalıdır.|Ort
 Y|İklim|Sistem odası için uygun nem oranı %20'dir.|%50 (±5) kabul edilir.|23
 D|Kablolama|Güç kabloları haberleşme kablolarından ayrılmalıdır.|Girişim ve yangın riskini azaltır.|25
 D|Duvar|Sistem odası duvarları en az iki saat yangına dayanmalıdır.|Açık alan kalmayacak şekilde odayı çevreler.|25
-Y|Enerji|Tek enerji hattı olan sistem odasında UPS varsa yedek hat gerekmez.|Sistemler en az iki farklı enerji kaynağına bağlanmalıdır.|25
+Y|Enerji|UPS bulunan sistem odasında ikinci enerji kaynağı aranmaz.|Sistemler en az iki farklı enerji kaynağına bağlanmalıdır.|25
 @q senaryo|3|Gazlı söndürme|24
 İçinde sürekli operatör bulunan bir sistem odasına gazlı söndürme kurulacak. En uygun seçim hangisidir?
 * Sesli ve ışıklı uyarıyla FM-200 ~ Isıyı giderir; uyarı tahliyeyi sağlar.

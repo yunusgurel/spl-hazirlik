@@ -1,0 +1,146 @@
+@in g13
+@l
+# Fiziksel mi, davranışsal mı?|92
+| Fiziksel | Davranışsal |
+| Parmak izi, yüz, kulak, retina, iris, el geometrisi, damar yapısı, koku | **Ses**, el yazısı, tuş vuruşu, dudak hareketi, yürüyüş tarzı, yazım ritmi |
+! Şaşırtan iki örnek: **ses davranışsal**, **koku fizikseldir**.
+@s
+D|Biyometri|Kitaba göre ses, davranışsal biyometrik özellikler arasındadır.|Fiziksel gruba girmez.|92
+Y|Biyometri|Damar yapısı, davranışsal biyometrik özelliktir.|Fiziksel özelliktir.|92
+Y|Biyometri|FAR ve FRR'nin en yüksek olduğu nokta CER'i verir.|CER, iki oranın eşit olduğu değerdir.|92
+Y|Tek kullanımlık parola|Kullanıcı adı ve parolanın birlikte istenmesi iki faktörlü doğrulamadır.|Bilinen bir şey tek faktördür; ikinci faktör için örneğin tek kullanımlık parola gerekir.|91
+@q karsilastirma|4|Biyometrik özellikler|92
+Hangi grup yalnız davranışsal biyometrik özelliklerden oluşur?
+* Ses, el yazısı, yürüyüş tarzı ~ Üçü de davranışsaldır.
+- Ses, retina, tuş vuruşu ~ Retina fizikseldir.
+- Koku, yürüyüş tarzı, dudak hareketi ~ Koku fizikseldir.
+- Yüz, iris, damar yapısı ~ Üçü de fizikseldir.
+- El geometrisi, el yazısı, ses ~ El geometrisi fizikseldir.
+= Ses davranışsal, koku fiziksel.
+@q senaryo|4|Biyometri|92
+A cihazının CER değeri %2, B cihazının %6'dır. Yetkisiz girişi en aza indirmek isteyen kurum hangi cihazı ve hangi göstergeyi izlemelidir?
+* A; FAR ~ Düşük CER daha başarılıdır, FAR yetkisiz kabulü gösterir.
+- B; FAR ~ Yüksek CER daha başarısız cihazdır.
+- A; FRR ~ FRR yetkili kişinin reddidir.
+- B; FRR ~ İki seçim de yanlıştır.
+- A; SSO ~ SSO biyometrik oran değildir.
+= Düşük CER iyi cihaz; FAR yetkisiz giriş.
+@in g17
+@l
+# Yedi renk|111
+| Takım | Rol |
+| Kırmızı / mavi | Saldırır / savunur |
+| Mor | İkisinin **iş birliği**; çoğu kez ayrı ekip değil, yöntemdir |
+| Beyaz | Hakem |
+| Sarı | Uygulama geliştirici |
+| Turuncu | Bilinçlendirme |
+| Yeşil | Eğitim |
+! Klasik çalışmada mavi takım saldırıdan **habersizdir**; mor yaklaşımda **önceden haberdar** edilir.
+@s
+D|Renkli takımlar|Mor takım yaklaşımında mavi takım, saldırı yöntemlerinden önceden haberdar edilir.|Savunmasını buna göre özelleştirir.|111
+Y|Renkli takımlar|Sarı takım, siber güvenlikte saldırıları gerçek zamanlı durduran savunuculardan oluşur.|Savunucu mavi takımdır; sarı takım uygulama geliştiricilerdir.|111
+Y|Renkli takımlar|Klasik kırmızı-mavi çalışmasında mavi takıma saldırı planı önceden verilir.|Mavi takım habersizdir; önceden bilgi mor takım yaklaşımındadır.|111
+@q senaryo|4|Renkli takımlar|111
+Tatbikatta saldıran ekip yöntemini önce savunan ekibe anlatıyor; savunan ekip buna özel alarm kuruyor, sonra sonuçlar birlikte inceleniyor. Bu nedir?
+* Mor takım yaklaşımı ~ Saldırı ve savunma iş birliği yapar.
+- Klasik kırmızı-mavi çalışması ~ Mavi takım saldırıdan habersiz olurdu.
+- Beyaz takım değerlendirmesi ~ Beyaz takım hakemdir.
+- Turuncu takım çalışması ~ Bilinçlendirmeyle ilgilidir.
+- Siyah kutu sızma testi ~ Testçiye bilgi verilip verilmediğini anlatır.
+= Birlikte çalışıyorlarsa mor.
+@in g15
+@l
+# İz kaydında en az ne bulunur?|99
+BSY Tebliği'ne göre: işlemin **türü ve niteliği**, işlemi yapan **uygulama veya kişi**, **tarih ve saat**. Bütün sistemlerin saati **NTP** ile aynı merkezden alınır.
+@s
+D|İz kaydı|Sistemlerin zaman damgalarının eşleşmesi için saat NTP ile merkezi kaynaktan alınır.|Olayların sırası ancak böyle kurulabilir.|99
+Y|İz kaydı|BSY Tebliği'ne göre iz kaydında işlemin türü ile saatinin bulunması yeterlidir.|İşlemi gerçekleştiren uygulama veya kişi de yazılır.|99
+@q denetim|4|İz kaydı|99
+Olay incelemesinde güvenlik duvarı 14.05'te, sunucu 13.41'de aynı bağlantıyı kaydetmiş. İki kayıt da eksiksiz. En olası kontrol eksikliği nedir?
+* Saatlerin ortak kaynaktan alınmaması ~ NTP ile zaman damgaları eşleşirdi.
+- Kayıtların şifrelenmemesi ~ Şifreleme saat farkını açıklamaz.
+- Kayıt saklama süresinin kısa olması ~ Kayıtlar hâlâ mevcuttur.
+- Kullanıcı bilgisinin yazılmaması ~ Kayıtların eksiksiz olduğu söylenmiştir.
+- SIEM'in çok fazla uyarı üretmesi ~ Uyarı sayısı saat farkı oluşturmaz.
+= Saat tutmuyorsa NTP'ye bak.
+@in g2
+@q senaryo|3|Risk işleme|5
+Kurum, 50.000 TL zarar doğurabilecek bir risk için 200.000 TL'lik kontrol düşünüyor. Kontrol mevzuatta zorunlu değildir. Uygun yaklaşım nedir?
+* Kontrol yerine başka bir risk işleme seçeneği değerlendirilir ~ Maliyet riskin maliyetini aşmamalıdır.
+- Riskin sıfırlanması için kontrol kurulur ~ Hedef sıfır risk değildir.
+- Kontrol kurulur, risk sahibine bildirilmez ~ Maliyet sorunu sürer.
+- Risk kayıtlardan çıkarılır ~ İşlenmeyen risk de izlenmelidir.
+- Varlık envanterden silinir ~ Riski işleme yöntemi değildir.
+= Kontrol, riskten pahalı olmamalı; mevzuat zorunluluğu ayrı.
+@in g5
+@q karsilastirma|3|Enerji|25
+I. Elektrik iki saniye dalgalanıyor. II. Bölgede iki gün süren kesinti oluyor. Öncelikle hangi çözümler devreye girer?
+* UPS – jeneratör ~ UPS kısa, jeneratör uzun kesinti içindir.
+- Jeneratör – UPS ~ Görevler yer değiştirmiştir.
+- UPS – UPS ~ Günlerce süren kesinti için jeneratör gerekir.
+- Jeneratör – jeneratör ~ Anlık dalgalanmayı UPS karşılar.
+- Acil kapatma – UPS ~ Acil kapatma anahtarı enerji sağlamaz.
+= Kısa: UPS. Uzun: jeneratör.
+@in g8
+@q karsilastirma|4|Ağ cihazları|56
+Aynı switch'e bağlı muhasebe ve yazılım bölümlerinin broadcast trafiği yeni cihaz alınmadan ayrılacak. Çözüm nedir?
+* VLAN tanımlamak ~ Switch üzerinde yayın alanını böler.
+- Hub eklemek ~ Broadcast'i geçirir, ayrıca yeni cihazdır.
+- SSID adını değiştirmek ~ Kablosuz ağın adıdır.
+- Köprü kurmak ~ Aynı yayın alanını sürdürür.
+- WPA2'ye geçmek ~ Kablosuz şifrelemedir.
+= Switch'te ayırma: VLAN.
+@in g9
+@q siralama|3|Siber ölüm zinciri|64
+Saldırgan zararlı dosyayı hazırlamış, hedefe e-postayla ulaştırmış ve kullanıcı açığı tetiklemiştir. Zincirde bundan sonraki aşama nedir?
+* Yükleme ~ Keşif, silahlanma, iletme ve sömürmeden sonra gelir.
+- Komuta kontrol ~ Yüklemeden sonra gelir.
+- Silahlanma ~ Dosyanın hazırlanmasıdır, tamamlanmıştır.
+- Keşif ~ İlk aşamadır.
+- Eylem ~ Zincirin son aşamasıdır.
+= Sömürme → yükleme → komuta kontrol → eylem.
+@in g10
+@q karsilastirma|4|Zararlı yazılım|70
+I. Bir programa bulaşıp o çalışınca çoğalıyor. II. Kendi başına ağda yayılıyor. III. Yararlı araç gibi görünüp arka kapı açıyor. Bunlar nedir?
+* Virüs – solucan – Truva atı ~ Ana program, bağımsız yayılma, yanıltma.
+- Solucan – virüs – Truva atı ~ I ve II yer değiştirmiştir.
+- Virüs – Truva atı – solucan ~ II ve III yer değiştirmiştir.
+- Truva atı – solucan – virüs ~ I ve III yer değiştirmiştir.
+- Solucan – Truva atı – virüs ~ Hiçbiri uyuşmaz.
+= Virüs taşıyıcı ister, solucan istemez.
+@in g12
+@q senaryo|3|Güvenlik duvarı kuralı|80
+Yeni kurulan güvenlik duvarında hiçbir kurala uymayan bir bağlantı geliyor. Kitabın önerdiği davranış nedir?
+* Bağlantıyı reddetmek ~ Varsayılan reddet yaklaşımıdır.
+- Bağlantıya izin verip kaydetmek ~ Varsayılan izin yaklaşımıdır.
+- Kaynağı iç ağsa izin vermek ~ Sıfır güvende konum güven sağlamaz.
+- Yöneticiye sorana kadar açık tutmak ~ Karar verilene kadar kapalı olmalıdır.
+- Trafiği ikinci duvara yönlendirmek ~ Kuralsız trafik yine reddedilmelidir.
+= Kural yoksa ret.
+@in g14
+@q karsilastirma|3|Erişim kontrol türleri|93
+I. Dosyanın sahibi, kimlerin okuyacağını kendisi seçiyor. II. Yetki etiketlere göre merkezden belirleniyor, kullanıcı devredemiyor. Türler nedir?
+* DAC – MAC ~ İlki isteğe bağlı, ikincisi zorunlu erişim kontrolüdür.
+- MAC – DAC ~ Türler yer değiştirmiştir.
+- DAC – NAC ~ NAC ağa giren cihazı denetler.
+- MAC – SSO ~ SSO tek oturum açmadır.
+- DAC – DAC ~ II'de kullanıcı yetki veremez.
+= Sahibi karar veriyorsa DAC.
+@in g16
+@q senaryo|4|Asimetrik şifreleme|103
+Mert, Selin'e yalnız onun okuyabileceği bir dosya gönderecek. Asimetrik şifrelemede hangi anahtarla şifreler?
+* Selin'in açık anahtarıyla ~ Yalnız Selin'in gizli anahtarı çözer.
+- Selin'in gizli anahtarıyla ~ Gizli anahtar yalnız Selin'dedir.
+- Mert'in gizli anahtarıyla ~ Herkes Mert'in açık anahtarıyla çözebilir.
+- Mert'in açık anahtarıyla ~ Dosyayı yalnız Mert çözebilir.
+- Ortak kullanılan simetrik anahtarla ~ Soruda asimetrik yöntem istenmiştir.
+= Gizlilik için alıcının açık anahtarı.
+@in g3
+@q senaryo|3|Sınıflandırma|12
+Bir sunucuda hem "halka açık" duyurular hem "gizli" müşteri sözleşmeleri tutuluyor. Sunucunun sınıfı ne olmalıdır?
+* Gizli ~ En yüksek hassasiyet derecesi esas alınır.
+- Halka açık ~ En düşük derece alınmaz.
+- İkisinin ortası ~ Ortalama hesaplanmaz.
+- Sınıfsız ~ Varlık mutlaka sınıflandırılır.
+- Dosya sayısı fazla olanın sınıfı ~ Ölçüt sayı değil hassasiyettir.
+= En hassas bilgi, varlığın sınıfını belirler.

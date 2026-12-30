@@ -25,10 +25,10 @@ export interface Question {
   credit?: string
 }
 /** Bir bilgi parçasının tekrar durumu */
-export interface Mem { n: number; ok: number; box: number; due: number; last: number; streak: number; unsure?: 1; open?: 1 }
-export interface TopicState { read?: 1; mini?: 1; hist: string; fmts: string[] }
+export interface Mem { n: number; ok: number; box: number; due: number; last: number; streak: number; unsure?: 1; open?: 1; /** açık yanlışın ilk doğru cevaplandığı gün */ okDay?: string }
+export interface TopicState { read?: 1; mini?: 1; hist: string; fmts: string[]; /** yalnız sınav tipi sorular (tanım ve tek ifade hariç) */ hard?: string; /** doğru cevap verilen ilk iki farklı gün */ okDays?: string[] }
 export interface ExamResult { id: number; /** yoksa 1022 (ilk sürüm kaydı) */ exam?: string; title: string; score: number; ok: number; total: number; secs: number; parts: Record<string, [number, number]> }
-export interface Settings { goal: number; /** ilk sürümün tek sınav tarihi (1022) */ examDate: string; exam?: string; dates?: Record<string, string>; theme: 'auto' | 'light' | 'dark' }
+export interface Settings { goal: number; /** ilk sürümün tek sınav tarihi (1022) */ examDate: string; exam?: string; dates?: Record<string, string>; /** girilecek sınavlar; boşsa hepsi */ mine?: string[]; welcomed?: 1; theme: 'auto' | 'light' | 'dark' }
 export interface State {
   v: 1; updated: number
   items: Record<string, Mem>

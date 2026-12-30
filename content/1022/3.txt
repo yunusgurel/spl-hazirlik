@@ -78,9 +78,9 @@ Y|FK ve İS|Felaket kurtarma planı insan gücü, ortaklar ve tedarikçiler dâh
 Y|Felaket türleri|Hacker saldırıları ve virüsler doğal afet kategorisindedir.|İnsan kaynaklı afetlerdir.|107
 D|Felaket türleri|Baraj arızaları ve endüstriyel kirlilik teknolojik afet örnekleridir.|Havacılık ve demiryolu kazaları da öyledir.|107
 D|Pandemi|Pandeminin etkisini belirlemek, ölçek ve süre farkı nedeniyle diğer felaketlerden zordur.|Planlamada ayrıca ele alınmalıdır.|108
-Y|İtibar|Felakette en maliyetli sonuç her zaman fiziki hasardır.|Olumsuz söylentiler ve itibar kaybı daha maliyetli olabilir.|108
+Y|İtibar|Felakette en maliyetli sonuç fiziki hasardır; itibar kaybı ikincildir.|Olumsuz söylentiler ve itibar kaybı daha maliyetli olabilir.|108
 D|İtibar|Toplumu etkileyebilecek işletmelerin halkla ilişkiler protokolü olmalıdır.|Bankacılık ve finans açıkça sayılır.|108
-Y|FK ve İS|İş sürekliliği yalnızca sistemlerin tekrar çevrimiçi yapılmasına odaklanır.|Bu dar odak felaket kurtarmaya aittir.|108
+Y|FK ve İS|İş sürekliliğinin odağı, sistemleri tekrar çevrimiçi yapmaktır.|Bu dar odak felaket kurtarmaya aittir.|108
 @q karsilastirma|3|FK ve İS|108
 Bir banka; (1) çöken sunucularını ikincil merkezde açacak adımları ve (2) bu sırada müşterilere hizmetin alternatif yollarla nasıl süreceğini yazıyor. Bu belgeler sırasıyla nedir?
 * Felaket kurtarma planı – iş sürekliliği planı ~ Birincisi sistemlere müdahale, ikincisi faaliyetin sürmesidir.
@@ -143,11 +143,11 @@ Yöntemler: anket (ucuz), çalıştay (fikir birliği), kişisel görüşme (der
 Raporda süreçler **MTPoD'ye göre** gruplanır (s. 120).
 @s
 D|RTO, RPO, WRT|MTPoD, RTO ile WRT'nin toplamıdır.|RPO bu toplama girmez; veri kaybını ölçer.|109
-Y|RTO, RPO, WRT|RTO sona erdiğinde işletmenin süreçleri tamamen normale dönmüş olur.|Sistemler çalışır ama WRT boyunca doğrulama ve biriken işler tamamlanır.|110
+Y|RTO, RPO, WRT|RTO sona erdiğinde işletmenin süreçleri normale dönmüş olur.|Sistemler çalışır ama WRT boyunca doğrulama ve biriken işler tamamlanır.|110
 D|RTO ve maliyet|RTO kısaldıkça kurtarma maliyeti artar.|Aralarında ters ilişki vardır.|110
 Y|RTO, RPO, WRT|RPO, sistemlerin ne kadar sürede yeniden çalışacağını gösterir.|Bu RTO'dur; RPO kabul edilebilir veri kaybını gösterir.|110
 D|Kritiklik|Sürecin kritikliği arttıkça tahammül edilebilir kesinti süresinin kısalması beklenir.|Ödeme sistemi ile işe alım süreci karşılaştırılır.|109
-Y|İEA yürütme|İş etki analizinde süreçleri önceliklendirme işini işletme yöneticileri tek başına yapmalıdır.|Tüm düzeylerin katılımıyla iş sürekliliği sorumlusu yapar.|119
+Y|İEA yürütme|İş etki analizinde süreçleri işletme yöneticileri önceliklendirir.|Tüm düzeylerin katılımıyla iş sürekliliği sorumlusu yapar.|119
 D|İEA yürütme|İş etki analizinin sonuçları üst yönetim tarafından onaylanmalıdır.|Analiz üst yönetim desteğiyle başlatılır.|108
 Y|İEA yöntemleri|Çalıştay, zaman ve kaynak açısından en düşük maliyetli veri toplama yöntemidir.|Uygun maliyetli olan ankettir; çalıştay maliyeti artırabilir.|119
 D|RPO ve teknoloji|RPO, verileri yedeklemek ve kurtarmak için kullanılan teknolojiyi doğrudan etkiler.|RPO düşükse veri yansıtma gerekir.|125
@@ -276,7 +276,7 @@ Kaynaktaki risk irdeleme tablosuna göre etkisi "küçük", olasılığı "çok 
 @t rol|İş birimleri|Kritik süreçlerin tanımlanmasına ve müdahale stratejilerinin testine katılan taraf|117
 @t rol|Denetim komitesi|Bağımsız denetimde süreklilik belge ve süreçlerinin gözden geçirilmesi için görevlendirilen yapı|116
 @t politika|Politika bildirimi|Sürekliliğin işletme için anlamını, önemini ve beklentileri anlatan bölüm|117
-@t politika|Kapsam bölümü|Hangi birim, yan kuruluş veya şubelerin dâhil olduğunu belirten bölüm|117
+@t politika|Kapsam bölümü|Hangi birim, yan kuruluş veya şubelerin plana dâhil olduğunu belirten kısım|117
 @t politika|Planlama parametreleri|Programın varsayım, sınırlama ve limitlerini belirten bölüm|117
 @t politika|Gereksinimler bölümü|İEA, risk değerlendirmesi, test gibi yapılması gerekenleri belirten bölüm|117
 @t politika|Politika yönetişimi|Belgenin gözetiminden kimin sorumlu olduğunu ve uyumun nasıl izleneceğini belirleyen bölüm|118
@@ -305,7 +305,7 @@ Türleri: önleme, azaltma, hazırlık, müdahale, süreklilik, kurtarma, ileti�
 D|Roller|İşletmenin yönetim kurulu, iş sürekliliği stratejisinin stratejik hedeflerini onaylar.|Denetim komitesini de görevlendirir.|116
 Y|Politika|İş sürekliliği politikası, her proje için ayrıntılı görev adımlarını içerir.|Ayrıntılı faaliyet ve görevlerden bahsetmez.|117
 D|Politika|İş sürekliliği politikası neyin başarılacağını belirtir, nasıl yapılacağını belirtmez.|Komiteye ve yönetime direktif verir.|117
-Y|Roller|İş birimlerinin iş etki analizine katılmasına gerek yoktur; bu BS biriminin görevidir.|Kendi alanlarındaki kritik süreçlerin analizine katılmalıdır.|117
+Y|Roller|İş etki analizini iş birimleri değil BS birimi yapar.|İş birimleri, kendi alanlarındaki kritik süreçlerin analizine katılmalıdır.|117
 D|Strateji|Tamamlanmış risk değerlendirmesi ve iş etki analizi, stratejilerin girdisidir.|Strateji bunlardan sonra seçilir.|123
 Y|Strateji|İş sürekliliği stratejileri için nihai otorite dış denetçidir.|Nihai otorite işletmenin yönetim ekibidir.|123
 D|Roller|Planın yılda en az bir kez gözden geçirilmesi için yönetim kurulu aksiyon almalıdır.|Kurulun liderlik rolünün parçasıdır.|116
@@ -375,7 +375,7 @@ Y|Kurtarma siteleri|Soğuk sitelerde bilgisayar donanımı kullanıma hazır bul
 D|Kurtarma siteleri|İkiz siteler, yedeklemenin yanında trafik yükünü dengelemek için de tasarlanır.|Asıl merkezle aynı bilgileri içerir.|126
 Y|Planın etkinleştirilmesi|İş süreçlerindeki her küçük aksaklıkta iş sürekliliği planı etkinleştirilmelidir.|Etkinleştirme ölçütleri ve tetikleyiciler tanımlanmalıdır.|123
 D|Kümeleme|Aktif-aktif kümelemede uygulama kümenin her düğümünde çalışır.|Aktif-pasifte ise yalnız bir düğümde çalışır.|127
-Y|İletişim ağları|Merkezi iletişim sağlayıcıları, işletmenin ağ esnekliğini sağlamak zorundadır.|Zorunda değildir; işletme kendi politikasını oluşturmalıdır.|127
+Y|İletişim ağları|İşletmenin ağ esnekliğini merkezi iletişim sağlayıcıları üstlenir.|Zorunda değildir; işletme kendi politikasını oluşturmalıdır.|127
 D|İletişim bilgileri|Felaket iletişim bilgileri hem elektronik hem basılı olarak saklanmalıdır.|Tesis dışından da erişilebilmelidir.|124
 Y|Kurtarma siteleri|Alternatif site, hızlı erişim için ana merkezle aynı coğrafi alanda seçilmelidir.|Felaketten etkilenecek alanın ötesinde olmalıdır.|126
 D|Ek parametreler|SDO, normal süreçler dönene kadar alternatif modda ulaşılacak minimum hizmet düzeyidir.|MAO ise bu modda kalınabilecek azami süredir.|126
@@ -436,7 +436,7 @@ Planın **etkinliğini doğrulamanın yolu test sonuçlarını incelemektir** (s
 D|Plan bakımı|İş sürekliliği planını en çok etkileyebilecek değişiklik, bilgi sistemleri altyapısındaki ve süreçlerindeki değişikliktir.|En yaygın değişiklik de budur.|129
 Y|Plan bakımı|Plana ilişkin tüm değişiklik talepleri doğrudan uygulanmalıdır.|Önce maliyet, fizibilite ve risk gibi faktörler değerlendirilir.|129
 D|Plan testi|Kaynakların yeterliliği kriz anında değil, test aşamasında doğrulanmalıdır.|Eksikler için eylem planı oluşturulur.|128
-Y|Süreklilik denetimi|Planın etkinliği, yalnızca plan belgesinin okunmasıyla doğrulanır.|Test sonuçları incelenerek doğrulanır.|130
+Y|Süreklilik denetimi|Planın etkinliği, plan belgesinin incelenmesiyle doğrulanır.|Test sonuçları incelenerek doğrulanır.|130
 D|Eğitim|Süreklilik eğitimi hem fiziksel tepkiyi hem de planı uygulama becerisini kapsar.|Eğitimin iki ayrı yönü vardır.|129
 Y|Süreklilik denetimi|Tesis dışındaki ikincil sistemler denetim kapsamına girmez.|Fiziksel ve çevresel erişim kontrolleri değerlendirilmelidir.|130
 D|Süreklilik denetimi|Denetçi, kurtarma için ihtiyaç duyulan kilit personelle görüşmelidir.|Personelin müdahale yetkinliğini de değerlendirir.|130

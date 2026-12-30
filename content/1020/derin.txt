@@ -99,8 +99,9 @@ Yarı zamanlı ders vermek **tam zamanlılığa engel değildir**.
 # Raporun kesinleşmesi|110
 Rapor, **sorumlu ortak başdenetçi imzalayınca** kesinleşir. En geç **izleyen ilk iş günü** mesai bitimine kadar müşterinin yönetim kurulu başkanlığına teslim edilir.
 Denetimden sorumlu komite **3 ayda en az bir, yılda en az 4 kez** toplanır.
-# Bulgu numarası|157
-Bulgular her yıl **1'den başlar** ve üç haneli yazılır: 001, 002… Kod: **KZ** zayıflık, **KD** kayda değer, **ÖK** önemli. Sonraki dönemde numara **değişmez**.
+# Bulgu numarası ve kodu|157
+Bulgular her yıl **1'den başlar** ve üç haneli yazılır: 001, 002… Kod: **KZ** zayıflık, **KD** kayda değer, **ÖK** önemli. İlk tespitteki önemlilik derecesi sonraki dönemlerde **değiştirilmez**; derece değişirse yenisi "Önemlilik derecesi 2" alanına yazılır.
+> 2020.S.BSY-1.003.ÖK.KD: 2020'de önemli (ÖK) bulunan 3 numaralı bulgu, artık kayda değer (KD) derecesindedir.
 ! Yetki koşullarındaki değişiklik **6 iş günü** içinde Kurula bildirilir (s. 149).
 @s
 D|Rapor|Bağımsız denetim raporu sorumlu ortak başdenetçi imzalayınca kesinleşir.|Teslim ayrı bir adımdır.|110
@@ -110,7 +111,8 @@ Y|Tam zamanlılık|Tam zamanlı denetçi yarı zamanlı ders veremez.|Yarı zama
 D|Komite|Denetimden sorumlu komite yılda en az dört kez toplanır.|En az üç ayda bir toplanması gerekir.|110
 Y|Sınırlı denetim|Sınırlı bağımsız denetimde denetçi görüş bildirir.|Görüş değil, sonuç bildirir.|97
 D|Özel denetim|Özel bağımsız denetim, güvence düzeyi bakımından bağımsız denetimle aynıdır.|İkisinde de görüş bildirilir.|97
-Y|Bulgu numarası|Bulgu numarası sonraki yıl aynı bulgu sürse bile yeniden verilir.|Numara sonraki dönemlerde değiştirilmez.|157
+Y|Önemlilik derecesi|Bulgunun derecesi değişirse ilk tespitteki önemlilik derecesi silinip yenisi yazılır.|İlk derece değiştirilmez; yeni derece "Önemlilik derecesi 2" alanına girilir.|157
+D|Bulgu numarası|Bulgular, süreç ve denetim alanından bağımsız olarak her yıl 1'den başlayarak numaralandırılır.|Numara üç haneli yazılır.|157
 D|Bulgu kodları|ÖK kısaltması önemli kontrol eksikliğini gösterir.|KZ kontrol zayıflığı, KD kayda değer eksikliktir.|157
 Y|Staj|Denetçi yardımcısının stajı fiilen en az altı ay sürer.|Fiilen en az iki yıl sürer.|105
 @q karsilastirma|4|Denetim türleri|97
@@ -205,7 +207,7 @@ Y|Hile|Hileyi önlemenin esas sorumlusu bağımsız denetçidir.|Esas sorumluluk
 Kamu yararını ilgilendiren müşteriden alınan ücret, **iki yıl üst üste** denetim şirketinin toplam ücretinin **%15'ini** aşarsa durum üst yönetime açıklanır ve önlem değerlendirilir.
 @s
 D|Ücret bağımlılığı|Tek müşteriden iki yıl üst üste toplam ücretin %15'inden fazlası alınırsa tehdit değerlendirilir.|Kamu yararını ilgilendiren müşteriler içindir.|193
-Y|Bağımsızlık|Denetçinin yalnızca zihnen bağımsız olması yeterlidir, dış görünüş önemsizdir.|Hem esasta hem şekilde bağımsızlık gerekir.|193
+Y|Bağımsızlık|Bağımsızlık için denetçinin zihnen bağımsız olması yeterlidir, dış görünüş aranmaz.|Hem esasta hem şekilde bağımsızlık gerekir.|193
 @q senaryo|4|Ücret bağımlılığı|193
 Kamu yararını ilgilendiren bir müşterinin payı, denetim şirketinin gelirinde iki yıldır %18 ve %17'dir. Ne yapılmalıdır?
 * Üst yönetime açıklanıp önlem değerlendirilmelidir ~ %15 iki yıl üst üste aşılmıştır.

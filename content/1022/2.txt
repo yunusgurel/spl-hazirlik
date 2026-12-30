@@ -36,7 +36,7 @@ D|Hizmet masası|Yardım masası günümüzde hizmet masasının alt kümesi ola
 Y|Operasyon yönetimi|Hizmet yönetimi, operasyon yönetiminden daha geniş bir perspektife sahiptir.|Daha geniş olan operasyon yönetimidir.|68
 D|Hizmet masası|İşlemlerin kayda alınmaması, sorunların kök sebebinin belirlenmesini engeller.|Önceliklendirme ve bilgi havuzu da oluşamaz.|70
 D|Talep yönetimi|Proje kategorisine alınan istekler proje yönetim süreçleriyle takip edilir.|Talep kategorisindekiler hizmet masası üzerinden yönetilir.|71
-Y|Hizmet yönetimi|Hizmet yönetimi yalnızca donanım tabanlı hizmetleri kapsar.|Kullanıcıya sunulan her yazılım ve uygulama da hizmettir.|69
+Y|Hizmet yönetimi|Hizmet yönetimi yazılım ve uygulamaları kapsam dışında tutar.|Kullanıcıya sunulan her yazılım ve uygulama da hizmettir.|69
 Y|Katalog ve portföy|Hizmet portföyü oluşturmak, hizmet sunan her işletme için zorunludur.|Zorunlu değildir; belli olgunluğa gelmiş işletmeler için gereklidir. Elzem olan katalogdur.|69
 @q karsilastirma|3|Katalog ve portföy|69
 Bir BS yöneticisi; kaldırılmış faks hizmetini, kullanımdaki e-postayı ve gelecek yıl açılacak sohbet robotunu tek listede görmek istiyor. Hangi envantere bakmalıdır?
@@ -99,7 +99,7 @@ Y|Olay rolleri|Anahtar performans göstergelerini tanımlamak olay yöneticisini
 D|Olay rolleri|Katman 2, bir olay sorun olduğunda olay kaydını sorun kaydına dönüştürür.|Çözüm adımlarını da bilgi tabanına ekler.|73
 Y|Görevler ayrılığı|Hata kaydını açan personelin aynı kaydı kapatması beklenir.|Görevler ayrılığı gereği farklı kişiler olmalıdır.|74
 D|Olay önceliği|Olayın önceliği aciliyet ve etki parametrelerine göre belirlenir.|Kategorileştirme ve önceliklendirme yaşam döngüsü adımlarıdır.|71
-Y|Olay adımları|Olay kapatma adımı yalnızca kaydın kapatılmasından ibarettir.|Değerlendirme, raporlama ve kurumsal hafıza oluşturma da bu adımdadır.|72
+Y|Olay adımları|Olay kapatma adımı, kaydın kapatılmasından ibarettir.|Değerlendirme, raporlama ve kurumsal hafıza oluşturma da bu adımdadır.|72
 D|Olay rolleri|Katman 1 hizmet masası, çözümü son kullanıcıyla doğrular ve geri bildirim toplar.|İlk başvuru noktasıdır.|73
 Y|Eskalasyon|Süresiz çözümsüz kalan problemler, düşük öncelikliyse kabul edilebilir.|Kabul edilebilir değildir; iş kesintisi riski taşır.|74
 @q siralama|2|Olay adımları|72
@@ -129,7 +129,7 @@ Hata kayıtlarını inceleyen denetçi; kayıtların aynı operatörce açılıp
 @topic b3|2|Problem yönetimi|75-76
 @t surec|Problem yönetimi|Olayların kök nedenini bulup kalıcı olarak ortadan kaldırmayı hedefleyen, gerçek zamanlı olmayan süreç|75
 @t surec|Bilinen arıza (known error)|Kök nedeni ve geçici çözümü saptanmış problem|75
-@t surec|Geçici çözüm (workaround)|Kalıcı çözüm bulunana kadar etkiyi gideren veya hafifleten, önceden tanımlı önlem|75
+@t surec|Geçici çözüm (workaround)|Kalıcı düzeltme bulunana kadar etkiyi gideren veya hafifleten, önceden tanımlı önlem|75
 @t surec|Balık kılçığı (Ishikawa)|Ana başlık ve alt sebepleri omurga üzerinde gösteren sebep-sonuç diyagramı|75
 @t surec|5 Neden analizi|Aynı soruyu tekrar tekrar sorarak temel sebebe geriye dönük ulaşma yöntemi|76
 @l
@@ -206,10 +206,10 @@ Beklenen kazanım elde edilemez, veri/gizlilik kaybı olur, eski duruma dönüle
 @s
 Y|Değişiklik türleri|Acil değişiklikler herhangi bir onay alınmadan uygulanabilir.|Onay süreci kaldırılmaz, hızlandırılır.|78
 D|Değişiklik türleri|Standart değişiklik ilk uygulandığında risk değerlendirmesi ve izin gerektirir.|Değişiklik aynı kaldığı sürece sonrakilerde bu adımlar atlanır.|78
-Y|Değişiklik türleri|Normal değişikliklerde onay yalnızca ilk uygulamada alınır.|Risk değerlendirmesi ve onay her defasında işletilir.|78
+Y|Değişiklik türleri|Normal değişikliklerde onay ilk uygulamada alınır, sonrakilerde aranmaz.|Risk değerlendirmesi ve onay her defasında işletilir.|78
 D|Değişiklik yetkisi|Her değişiklik türü için değişiklik yetkisi atanmalıdır.|Tek bir yetkinin her türe bakması gerekmez.|87
 D|Geri dönüş|Başarısız değişiklikte eski duruma dönebilmek için geri dönüş planı kayıt altına alınmalıdır.|Değişim kaydında bulunması gereken bilgilerdendir.|79
-Y|Değişiklik kaynağı|Değişiklik ihtiyacı yalnızca kullanıcı taleplerinden doğar.|Hatalar, mevzuat ve BS'nin kendi gözetimi de değişiklik doğurabilir.|77
+Y|Değişiklik kaynağı|Değişiklik ihtiyacı kullanıcı taleplerinden doğar; mevzuat değişikliği bu kapsamda değildir.|Hatalar, mevzuat ve BS'nin kendi gözetimi de değişiklik doğurabilir.|77
 D|Değişiklik adımları|Değişiklik kaydı kapatılmadan önce tüm sorunların düzeltildiğinden emin olunmalıdır.|Bu kontrol gözden geçirme adımında yapılır.|77
 Y|Değişiklik riski|İyi planlanmış bir değişikliğin riski yoktur.|Her değişiklik belirli bir risk barındırır; amaç riski en aza indirmektir.|77
 @q senaryo|3|Değişiklik türleri|78
@@ -279,7 +279,7 @@ Yamadan önce: **yedek al, benzer sistemde test et, mesai dışı planla, kesint
 > 800 bilgisayarlı bankada merkezi dağıtım, hangi cihazın yamasız kaldığını tek ekrandan gösterir.
 @s
 D|Yama yönetimi|Merkezi dağıtımda hangi cihazlara yama yapıldığı izlenebilir.|Yamalar tek makineye çekilir ve oradan dağıtılır.|81
-Y|Yama yönetimi|Yama canlı ortama alındıktan sonra test yapılmasına gerek yoktur.|Gerçek ortamda da test ve izleme sürmelidir.|81
+Y|Yama yönetimi|Yama testi, canlı ortama alınmadan önce tamamlanıp sona erer.|Gerçek ortamda da test ve izleme sürmelidir.|81
 D|Test türleri|Regresyon testi, yeni kodun mevcut işlevleri bozup bozmadığını kontrol eder.|Yük testi ise yük altındaki performansı ölçer.|80
 Y|Test türleri|Kullanıcı kabul testi, proje ekibinin kendi testlerinden önce yapılır.|Ekip testleri başarıyla sonuçlandıktan sonra yapılır.|80
 D|Sürüm kavramları|Sürüm adayı, test edilip onaylandıktan sonra sürüme dönüşür.|Geliştirme sırasında oluşan paketlere snapshot denir.|79
@@ -336,7 +336,7 @@ Cihaz bulma, konfigürasyon yedekleme, konfigürasyon değişikliği takibi, kar
 ! CMDB basit bir envanter değildir; ayırt edici yönü **ilişkileri** tutmasıdır.
 @s
 D|CMDB|CMDB, bileşenler arasındaki ilişkiler hakkında da bilgi sağlar.|Kesintide kimin etkileneceği bu ilişkilerden anlaşılır.|82
-Y|CMDB|CMDB yalnızca donanım bileşenlerini kapsar, yazılımlar ayrı tutulur.|Hem donanım hem yazılım bileşenlerini içerir.|82
+Y|CMDB|CMDB donanım bileşenlerini kapsar, yazılımlar ayrı tutulur.|Hem donanım hem yazılım bileşenlerini içerir.|82
 D|Konfigürasyon denetimi|Konfigürasyon yönetimi denetim raporu, kayıtlar ile gerçekte kurulu öğeler arasındaki farkı gösterir.|Kaydın güvenilirliği böyle anlaşılır.|82
 Y|Konfigürasyon süreci|Konfigürasyon yönetimi, değişiklik yönetiminden bağımsız planlanmalıdır.|Değişiklik ve sürüm yönetimiyle birlikte planlanmalıdır.|81
 Y|CMDB görevleri|ITIL'a göre "discovery", verilerin doğruluğunun sürekli denetlenmesidir.|Bu "audit" görevidir; discovery öğelerin tanımlanmasıdır.|82
@@ -396,12 +396,12 @@ Kaynaklar: insan, zaman, finansman, teknoloji. Eksik kaynak dışarıdan sağlan
 D|SLA ve OLA|OLA, kurumun iç destek grupları arasında yapılan anlaşmadır.|Amacı SLA'da verilen sözün tutulmasına yardımcı olmaktır.|84
 Y|SLA ve OLA|SLA, teknik bakım ayrıntılarına; OLA ise müşteriye verilen hizmete odaklanır.|Tersi doğrudur.|84
 D|Hizmet izleme araçları|İstisna raporları, başarıyla tamamlanmayan uygulamaları tanımlar.|Çok istisna, kötü tasarım veya yetersiz teste işaret edebilir.|83
-Y|Hizmet izleme araçları|Operatör problem raporları sistem tarafından otomatik üretilir.|Bu raporlar manueldir.|83
+Y|Hizmet izleme araçları|Operatör problem raporlarını sistem üretir.|Bu raporlar manueldir.|83
 Y|Dış kaynak|Hizmette dış kaynak kullanımı, hizmet seviyelerini izleme ihtiyacını azaltır.|İzleme çok daha kritik hale gelir.|84
 D|Yığın işler|Yığın işlemler çoğunlukla kullanıcı etkileşimi gerektirmez.|İş başına düşen sistem giderini azaltmayı amaçlar.|84
 D|SLA içeriği|SLA, sözleşme fesih şartlarını ve felaket kurtarma prosedürlerini içerebilir.|Kapsam, garanti ve sorumluluklar da yer alır.|83
 Y|Yığın işler|Unix sistemlerde belirli zamanda çalışacak iş tanımlanamaz.|"at" komutuyla tanımlanabilir.|85
-Y|Kaynak yönetimi|Kaynak yönetimi yalnızca insan kaynağının planlanmasını kapsar.|Zaman, finansman ve teknoloji de kaynaktır.|84
+Y|Kaynak yönetimi|Kaynak yönetimi, insan kaynağının planlanmasıyla sınırlıdır.|Zaman, finansman ve teknoloji de kaynaktır.|84
 @q karsilastirma|3|SLA ve OLA|84
 Bir aracı kurumun müşteriye verdiği hizmet düzeyi sözü sık sık aşılıyor. İnceleme, ağ ve veri tabanı ekiplerinin birbirine ne sürede destek vereceğinin hiç yazılmadığını gösteriyor. Hangi belge eksiktir?
 * OLA ~ İç destek gruplarının birbirine karşı sorumluluğunu tanımlar.
@@ -585,7 +585,7 @@ Bir ekip (1) yedekleme hatalarının neden çıktığını sorup sorumluları be
 - Planla – Uygula – Önlem al ~ Standartlara uyum incelemesi kontrol aşamasıdır.
 = P: tanımla, U: yap, K: incele, Ö: düzelt ve sürdür.
 @topic b10|2|Kullanılabilirlik yönetimi|99-101
-@t analiz|Bileşen başarısızlık etki analizi (CFIA)|Önemli bileşenleri ve her hizmetteki rollerini tespit eden yöntem|100
+@t analiz|Bileşen başarısızlık etki analizi (CFIA)|Önemli yapı taşlarını ve her hizmetteki rollerini tespit eden yöntem|100
 @t analiz|Hata ağaç analizi (FTA)|Başarısızlığa neden olan olaylar zincirini tespit eden yöntem|100
 @t analiz|CRAMM|Hizmetleri performans ve güvenlik ihlallerine karşı korumak için karşı önlemleri belirleyen risk yöntemi|100
 @t analiz|Hizmet kesintisi analizi (SOA)|Hataların nedenlerini, BS verimliliğini ve iyileştirme önerilerini (RFC) ortaya koyan teknik|100
@@ -619,11 +619,11 @@ Bir ekip (1) yedekleme hatalarının neden çıktığını sorup sorumluları be
 Tedarikçi ilişkileri **mutlaka SLA** içermelidir (s. 100). Optimizasyon ancak hizmet seviyesi yönetimiyle entegrasyonla mümkündür.
 @s
 D|Sistem ve hizmet|Sistemlerin kullanılabilirlik seviyesi ile hizmetlerin kullanılabilirlik seviyesi farklı olabilir.|En yaygın algı sorunu budur.|101
-Y|Sistem ve hizmet|İşletmeye yalnızca ham BS kullanılabilirlik verilerinin sunulması yeterlidir.|Uygun, hizmet odaklı ölçümler sunulmalıdır.|101
+Y|Sistem ve hizmet|İşletmeye ham BS kullanılabilirlik verisinin sunulması yeterlidir.|Uygun, hizmet odaklı ölçümler sunulmalıdır.|101
 D|Analiz yöntemleri|Hata ağaç analizi, başarısızlığa neden olan olaylar zincirini tespit eder.|CFIA ise bileşenlere ve rollerine bakar.|100
 Y|Analiz yöntemleri|CFIA, hizmet kesintilerinden sonra iyileştirme önerisi (RFC) üretir.|RFC üreten teknik SOA'dır.|100
 D|Tedarikçi ve SLA|Tedarikçi ilişkileri hizmet seviyesi anlaşması içermelidir.|Aksi halde kullanılamamanın etkisi anlaşılamaz.|100
-Y|Kullanılabilirlik ölçüleri|Kaynağa göre kullanışlılık, yalnız iç sistemlerin izlenmesini kapsar.|Harici sistemlerin izlenmesini de kapsar.|99
+Y|Kullanılabilirlik ölçüleri|Kaynağa göre kullanışlılık harici sistemlerin izlenmesini kapsamaz.|Harici sistemlerin izlenmesini de kapsar.|99
 D|Kullanılabilirlik süreci|Kullanılabilirlik yönetimi, hizmetin o anki durumunu izleyerek başlar.|Sonra etki hesaplama ve analiz gelir.|99
 Y|Kullanılabilirlik süreci|Kullanılabilirlik yönetimi, maliyetten bağımsız olarak kesintisiz hizmet sağlamayı hedefler.|Maliyet açısından verimli ve tanımlı seviyede kullanılabilirlik hedefler.|99
 @q senaryo|4|Sistem ve hizmet|101

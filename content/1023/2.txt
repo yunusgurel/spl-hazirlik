@@ -150,7 +150,7 @@ D|Router|Yönlendirici, portları arasında broadcast trafiğini engeller.|Kenar
 Y|Hub|Hub, katman 3'te çalışan bir cihazdır.|Hub ve tekrarlayıcı katman 1'dedir.|55
 Y|WPA|WPA, AES şifreleme kullanır.|WPA RC4, WPA2 AES kullanır.|57
 D|SSID|Aynı ağdaki erişim noktalarının SSID'leri aynı olabilir.|Kesintisiz bağlantı için BSSID farklı, SSID aynıdır.|57
-Y|IBSS|IBSS'de istasyonlar yalnız erişim noktası üzerinden haberleşir.|Erişim noktası olmadan doğrudan haberleşirler.|58
+Y|IBSS|IBSS'de istasyonlar erişim noktası üzerinden haberleşir.|Erişim noktası olmadan doğrudan haberleşirler.|58
 D|VLAN|Sık iletişim kuran cihazlar aynı VLAN'da konumlandırılabilir.|Gereksiz yayın trafiğini azaltır.|56
 Y|Standart|Bluetooth gibi kişisel alan ağları 802.11 standardına dayanır.|WPAN 802.15 standardına dayanır.|58
 D|Kablosuz zafiyet|Kablosuz istemcinin yetkisiz erişim noktasına bağlanması bir zafiyettir.|Trafik dinlenebilir.|58
@@ -178,7 +178,7 @@ Denetçi şubelerde WEP, WPA, WPA2 ve WPA3 kullanan dört ağ buluyor. RC4 kulla
 @t zincir|Yükleme|Zararlı yazılımın hedefte kurulması ve kalıcı hale gelmesi|64
 @t zincir|Komuta kontrol|Ele geçirilen sistemin uzaktan yönetildiği iletişim kanalı|64
 @t zincir|Eylem|Veri çalma, silme veya başka noktaya sıçrama|65
-@t aktor|Tehdit aktörü|İç ve dış tehditleri kapsayan, teknik beceri gerektirmeyen en geniş terim|63
+@t aktor|Tehdit aktörü|İç ve dış tehlike kaynaklarını kapsayan, teknik beceri gerektirmeyen en geniş terim|63
 @t aktor|Bilgisayar korsanı|Güvenlik açıklarını ve istismarları kullanarak sisteme giren kişi|63
 @t aktor|Saldırgan|Kaynaklara zarar vermek için herhangi bir yöntemi kullanan kişi, kuruluş veya yazılım|62
 @l
@@ -289,7 +289,7 @@ A yazılımı ağda kendiliğinden yayılıyor. B yazılımı ücretsiz oyun gib
 - Fidye yazılımı – Truva atı – solucan ~ A'da fidye yoktur, C dosyaya bağımlıdır.
 = Solucan yalnız gezer, virüs taşıyıcı ister, Truva atı kılık değiştirir.
 @topic g11|4|Sıfır güven, savunma stratejileri ve ağ bölgeleri|71-78
-@t savunma|Sıfır güven|Ağ konumuna güvenmeyen, her kaynak için doğrulama ve yetki isteyen yaklaşım|71
+@t savunma|Sıfır güven|Ağ konumuna bakmadan, her kaynak için doğrulama ve yetki isteyen yaklaşım|71
 @t savunma|Derinliğine savunma|Saldırganın önüne birden çok katman koyan strateji|72
 @t savunma|Genişliğine savunma|Sistem yaşam döngüsünün her aşamasındaki zafiyetleri yöneten disiplinler arası strateji|72
 @t savunma|Savunma çeşitliliği|Katmanlarda farklı üretici veya ürün kullanma|79
@@ -394,7 +394,7 @@ Evden getirilen, antivirüsü aylardır güncellenmemiş bir dizüstü bilgisaya
 = VPN + ikinci faktör.
 @topic g13|5|Kimlik doğrulama, SSO ve biyometri|88-92
 @t kimlik|Kimlik tanımlama|Kullanıcının kim olduğunu iddia etmesi|88
-@t kimlik|Kimlik doğrulama|İddia edilen kimliğin kanıtlanması|88
+@t kimlik|Kimlik doğrulama|İddia edilen kişinin gerçekten o kişi olduğunun kanıtlanması|88
 @t kimlik|Yetkilendirme|Erişim haklarının belirlenmesi|88
 @t kimlik|Çok faktörlü doğrulama|En az iki ayrı kategoriden kanıtın birlikte kullanılması|89
 @t kimlik|SSO|Tek oturumla birden çok sisteme yeniden giriş yapmadan erişim|90
@@ -447,7 +447,7 @@ Veri merkezi girişinde yetkisiz birinin kabul edilmesi kesinlikle istenmiyor, �
 @topic g14|5|Erişim kontrol türleri ve prensipleri|92-95
 @t erisim|MAC|Merkezi yönetilen, kullanıcı ve veri sahibinin değiştiremediği zorunlu erişim kontrolü|92
 @t erisim|DAC|Nesne sahibinin hakları belirleyip devredebildiği isteğe bağlı erişim kontrolü|93
-@t erisim|Bilmesi gereken prensibi|Yetkinin görev için gerekenle sınırlandırılması|94
+@t erisim|Bilmesi gereken prensibi|Yetkinin görev için zorunlu bilgiyle sınırlandırılması|94
 @t erisim|Görevler ayrılığı|Bir işin tek kişide toplanmasını önleyen ilke|94
 @t erisim|Hesap verme sorumluluğu|Bir faaliyeti yapan kişiyle ilişkilendirebilme|94
 @l
@@ -475,7 +475,7 @@ Y|Varsayılan hesap|Administrator hesabı adı değiştirilmeden kullanılmalıd
 D|Hesap verme|Ortak kullanıcı hesabı, hesap verme sorumluluğunu zayıflatır.|İşlem kişiyle ilişkilendirilemez.|94
 Y|Bilmesi gereken|Kullanıcıya ileride gerekebilecek tüm yetkiler baştan verilir.|Yalnız görev için yeterli yetki verilir.|94
 D|Uygulama adımları|Erişim kontrol listesi, kaynaklar sınıflandırılıp gruplandırıldıktan sonra oluşturulur.|Süreç envanterle başlar.|93
-Y|Görevler ayrılığı|Görevler ayrılığında işin tamamını tek uzman yapar.|İş, hatayı ortaya çıkaracak biçimde bölünür.|94
+Y|Görevler ayrılığı|Görevler ayrılığında kritik iş, en deneyimli çalışana bütünüyle verilir.|İş, hatayı ortaya çıkaracak biçimde bölünür.|94
 @q senaryo|3|DAC|93
 Bir proje lideri, kendi oluşturduğu dosyaya kimin erişeceğini sistem yöneticisine sormadan belirleyebiliyor. Hangi model uygulanıyor?
 * İsteğe bağlı erişim kontrolü (DAC) ~ Nesne sahibi karar verir.

@@ -1,7 +1,7 @@
 @topic y13|3|Seri:X No:22: bağımsız denetim ilkeleri|96-111
 @t bdilke|Mesleki şüphecilik|Hata ve hile işaretlerine karşı sorgulayıcı yaklaşım|99
 @t bdilke|Mesleki muhakeme|Bilgi ve deneyimle karar verme|100
-@t bdilke|Makul güvence|Yüksek ama mutlak olmayan güvence|100
+@t bdilke|Makul güvence|Yüksek ama mutlak olmayan inandırıcılık düzeyi|100
 @t bdilke|Esasta bağımsızlık|Denetçinin gerçekten etkilenmeden karar vermesi|106
 @t bdilke|Şekilde bağımsızlık|Üçüncü kişide bağımsız olmadığı izlenimi bırakmama|106
 @t bdilke|Sınırlı bağımsız denetim|Ağırlıkla bilgi toplama ve analitik teknikle yapılan inceleme|96
@@ -21,7 +21,7 @@ Denetçi ile **3. dereceye kadar** hısımlarının müşteriyle menfaat veya or
 - Kuruluş değişiklikleri ve sözleşme bildirimi: **6 iş günü** (s. 111)
 - Denetimden sorumlu komite: yılda **en az 4** toplantı (s. 110)
 @s
-Y|Makul güvence|Makul güvence, finansal tablolarda hiç hata olmadığını garanti eder.|Yüksek fakat mutlak olmayan güvencedir.|100
+Y|Makul güvence|Makul güvence, tablolarda hata bulunmadığını kesinleştirir.|Yüksek fakat mutlak olmayan güvencedir.|100
 D|Mesleki şüphecilik|Denetçi hata ve hile işaretlerine karşı sorgulayıcı davranır.|Yönetimi peşinen suçlu saymaz.|99
 Y|Bağımsızlık|Denetçinin müşterisinin müdürü olabilmesi için altı ay beklemesi yeterlidir.|Son rapordan sonra iki yıl geçmelidir.|107
 D|Şekilde bağımsızlık|Tarafsızlığın üçüncü kişilerce de makul görülebilmesi şekilde bağımsızlıktır.|Gerçek tarafsızlık esasta bağımsızlıktır.|106
@@ -46,11 +46,11 @@ Denetçi örnekleme kullanıyor, bütün kayıtları incelemiyor. Bu nedenle ver
 - Uygunluk belgesi ~ Denetim görüşünün kendisi değildir.
 = Makul = yüksek, kesin değil.
 @topic y14|3|BSYUE Tebliği (VII-128.10): yönetim|112-120
-@t bsyue|Kurumsal SOME|Kurumdaki siber olaylara müdahale ekibi|116
+@t bsyue|Kurumsal SOME|Tek bir kuruluşta siber olaylara müdahale eden ekip|116
 @t bsyue|Bilgi güvenliği sorumlusu|En az 5 yıl deneyimli, üst yönetime rapor veren kontrol sorumlusu|118
 @t bsyue|Varlık envanteri|Bilgi varlıklarının tanımı, sahibi, yeri ve güvenlik sınıfının kaydı|119
 @t bsyue|Hassas veri|Üçüncü kişinin eline geçerse müşteriye zarar verebilecek bilgi|115
-@t bsyue|Çok faktörlü doğrulama|Bilinen, sahip olunan ve biyometrik faktörlerden en az ikisini kullanma|115
+@t bsyue|Çok faktörlü doğrulama|Bilinen, sahip olunan ve biyometrik unsurlardan en az ikisini birlikte kullanma|115
 @l
 # Yürürlük ve kapsam|112
 VII-128.10, **13.03.2025** tarihli Resmî Gazete'de yayımlandı, **30.06.2025**'te yürürlüğe girdi ve VII-128.9'u kaldırdı. Borsalar, Takasbank, MKK, aracı kurumlar, portföy yönetim şirketleri ve **kripto varlık hizmet sağlayıcıları** gibi kuruluşlar kapsamdadır (s. 116-117). Büyüklüğe göre **muafiyetler** vardır.
@@ -64,17 +64,19 @@ VII-128.10, **13.03.2025** tarihli Resmî Gazete'de yayımlandı, **30.06.2025**
 | Görevler ayrılığı ve yetkilerin incelenmesi | 120-123 |
 | Altyapı bakımı | 120 |
 # Sorumluluklar|118
-**Üst yönetim** politikayı onaylar ve gözetir. **Bilgi güvenliği sorumlusu** en az **5 yıl** deneyimlidir ve üst yönetime rapor verir.
+Bilgi güvenliği politikasını **üst yönetim hazırlar**, **yönetim kurulu onaylar** (s. 117); uygulanmasını üst yönetim gözetir (s. 114).
+! 1023 kitabı genel ilke olarak "üst yönetimce onaylanmalı" der (1023, s. 4). 1020'de Tebliğ kuralını işaretle: onay **yönetim kurulunundur**.
+ **Bilgi güvenliği sorumlusu** en az **5 yıl** deneyimlidir ve üst yönetime rapor verir.
 Sızma testi raporu, tamamlanmasından sonra **1 ay** içinde ve **en geç ertesi yıl 31 Ocak'ta** Kurula gönderilir (s. 119).
 @s
 D|Risk analizi|BSYUE Tebliği'ne göre risk analizi yılda en az bir kez yapılır.|Önemli değişiklikte de tekrarlanır.|118
 Y|Sızma testi|Sızma testi raporu en geç üç yıl içinde Kurula iletilir.|Tamamlanınca bir ay içinde, en geç izleyen yıl 31 Ocak'ta gönderilir.|119
 D|Bilgi güvenliği sorumlusu|Bilgi güvenliği sorumlusu en az beş yıl deneyim taşır.|Üst yönetime rapor verir.|118
 Y|Yürürlük|VII-128.9, VII-128.10'un yerine getirilmiştir.|Tersi olmuştur; VII-128.10 genel olarak VII-128.9'un yerini aldı.|112
-Y|Politika|Bilgi güvenliği politikasını yalnızca teknik ekip onaylar.|Yönetim kurulu veya üst yönetim onaylar.|117
+Y|Politika|Bilgi güvenliği politikasını üst yönetim onaylar, yönetim kurulu hazırlar.|Tersidir: üst yönetim hazırlar, yönetim kurulu onaylar.|117
 D|Kapsam|Kripto varlık hizmet sağlayıcıları Tebliğ kapsamındadır.|Geçiş hükümleri farklı olabilir.|117
 D|Yetki|Tüm yetkiler yılda en az bir kez gözden geçirilir.|Gerekmeyen yetkiler iptal edilir.|123
-Y|Muafiyet|Bütün kurumlar tüm hükümlere aynen uymak zorundadır.|Kurumların farklı yapısı nedeniyle muafiyetler vardır.|114
+Y|Muafiyet|BSYUE Tebliği hükümleri, kapsamdaki kurumlara muafiyet olmadan uygulanır.|Kurumların farklı yapısı nedeniyle muafiyetler vardır.|114
 @q denetim|4|Sızma testi|119
 Şirket sızma testini 1 Kasım 2025'te tamamlıyor, raporu 20 Ocak 2026'da Kurula gönderiyor. Doğru değerlendirme hangisidir?
 * Süre aşılmıştır; rapor 1 Aralık 2025'e kadar gönderilmeliydi ~ Tamamlanmasından sonra bir aylık süre önce dolar.
@@ -255,9 +257,9 @@ Yaşam döngüsü: strateji, tasarım, geçiş, operasyon, sürekli iyileştirme
 D|COBIT|COBIT yönetişimi yönetimden ayrı görür.|Altı ilkesinden biridir.|174
 Y|COBIT|COBIT her teknik işlemin tek tek nasıl yapılacağını dikte eder.|Ne yapılacağına odaklanır.|173
 D|COSO|COSO iç kontrol çerçevesi beş bileşen ve 17 ilkeden oluşur.|Kurumsal risk yönetimi çerçevesinde 20 ilke vardır.|178
-Y|ITIL|ITIL yalnızca finansal raporların bağımsız denetim standardıdır.|Bilgi teknolojileri hizmet yönetimi yaklaşımıdır.|182
+Y|ITIL|ITIL, bilgi sistemleri denetim ve güvence standartlarının çerçevesidir.|Bu ITAF'tır; ITIL hizmet yönetimi yaklaşımıdır.|182
 D|ISO 27001|ISO 27001 farklı büyüklükteki kuruluşlara uygulanabilir.|Belirli bir teknoloji markası şart koşmaz.|176
-Y|ITAF|ITAF, ağ trafiğini durduran yazılımdır.|Bilgi sistemleri denetim ve güvence çerçevesidir.|177
+Y|ITAF|ITAF, bilgi güvenliği yönetim sistemi kurmak için kullanılan standarttır.|Bu ISO 27001'dir; ITAF denetim ve güvence çerçevesidir.|177
 D|COSO|Yönetim kültürü COSO kontrol ortamına ilişkindir.|Diğer bileşenlerin temelidir.|179
 Y|ITIL|ITIL yaşam döngüsünde sürekli iyileştirme yoktur.|Beşinci aşamadır.|183
 @q karsilastirma|3|Çerçeve seçimi|173
@@ -281,9 +283,9 @@ Yönetim kurulu bilgi teknolojileri için yön belirliyor, icra ekibi günlük u
 @t etik|Tarafsızlık|Önyargı, çıkar ve baskının yargıyı etkilemesine izin vermeme|188
 @t etik|Mesleki yeterlilik ve özen|Güncel standartlara uygun bilgi ve dikkat gösterme|188
 @t etik|Sır saklama|Edinilen gizli bilgiyi yetkisiz açıklamama veya çıkar için kullanmama|189
-@t etik|Mesleğe uygun davranış|Mevzuata uyup mesleğin itibarını zedelememe|190
-@t tehdit|Kişisel çıkar tehdidi|Mali veya başka çıkarın yargıyı etkilemesi|190
-@t tehdit|Kendi kendini denetleme tehdidi|Denetçinin kendi yaptığı işi sonra değerlendirmesi|191
+@t etik|Mesleğe uygun davranış|Mevzuata uyma ve itibarı zedelememe ilkesi|190
+@t tehdit|Kişisel çıkar tehdidi|Mali veya başka bir menfaatin yargıyı etkilemesi|190
+@t tehdit|Kendi kendini denetleme tehdidi|Kişinin daha önce yaptığı işi sonradan değerlendirmesi|191
 @t tehdit|Taraf tutma tehdidi|Denetçinin müşterinin savunucusuna dönüşmesi|191
 @t tehdit|Yakınlık tehdidi|Uzun veya kişisel ilişkinin tarafsızlığı azaltması|191
 @t tehdit|Yıldırma tehdidi|Denetçinin baskıyla görüşünü değiştirmesi|191
@@ -311,7 +313,7 @@ Y|Yakınlık|Müşterinin üst yöneticisinin yakın akrabası olmak yakınlık 
 D|Yıldırma|Müşterinin "bulguyu çıkar, yoksa sözleşmeyi bitiririz" baskısı yıldırma tehdididir.|Tarafsızlığı etkileyebilir.|192
 Y|Azami görev|Sorumlu denetçi yedi yılın ardından ertesi gün yeniden aynı kamu yararı işletmesinde görev alabilir.|Beş yıl ara vermelidir.|194
 D|Ücret|Düşük teklifin denetimi uygun standartta yapmayı engellemesi kişisel çıkar tehdididir.|Düşük ücret tek başına yasak değildir.|192
-Y|Gizlilik|Mevzuat açıkça gerektirse bile gizli bilgi hiçbir zaman açıklanamaz.|Yasal zorunluluk halinde açıklama yapılabilir.|195
+Y|Gizlilik|Mevzuat açıklamayı zorunlu tutsa da denetçi müşteri bilgisini açıklayamaz.|Yasal zorunluluk halinde açıklama yapılabilir.|189
 @q denetim|4|Kendi kendini denetleme|191
 Denetçi, iki ay önce bizzat kurduğu erişim kontrol sisteminin yeterliliği hakkında bağımsız güvence raporu verecek. En doğrudan tehdit nedir?
 * Kendi kendini denetleme ~ Önceki kendi işini değerlendirecektir.

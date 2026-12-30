@@ -1,6 +1,6 @@
 @topic m9|2|Özel Durumlar Tebliği (II-15.1)|65-76
 @t kap|İçsel bilgi|Araç değerini, fiyatını veya yatırım kararını etkileyebilecek, henüz kamuya açıklanmamış bilgi, olay ve gelişme|65
-@t kap|Sürekli bilgi|İçsel bilgi tanımı dışında kalan tüm bilgi, olay ve gelişmeler|70
+@t kap|Sürekli bilgi|İçsel nitelikte olmayan diğer bütün olay ve gelişmeler|70
 @t kap|Kamuyu Aydınlatma Platformu (KAP)|Özel durum açıklamalarının elektronik olarak yapıldığı ortam|69
 @t kap|İdari sorumluluğu bulunan kişi|İçsel bilgilere erişimi olduğu kabul edilen, işlemleri açıklamaya tabi yönetici|68
 @t kap|Geleceğe yönelik değerlendirme|Yapılması zorunlu olmayan, yılda en fazla dört kez açıklanabilen tahmin ve planlar|66
@@ -76,11 +76,11 @@ Zorunlu olmayan ilkelerde **"uygula ya da açıkla"** geçerlidir. Raporlar KAP'
 %10'u aşan işlemde değerlemeye ek olarak **bağımsız üyelerin çoğunluğunun onayı** aranır. Onay yoksa konu KAP'ta açıklanır ve **genel kurula** gider; ilişkili taraflar oy kullanamaz.
 @s
 D|Kurumsal yönetim ilkeleri|Adillik, bütün hak sahiplerine eşit davranılmasını ifade eder.|Azınlık ve yabancı ortaklar da kapsamdadır.|79
-Y|Hesap verebilirlik|Hesap verebilirlik ilkesi yalnızca faaliyet öncesini kapsar.|Yalnızca faaliyet sonrasını kapsar.|79
+Y|Hesap verebilirlik|Hesap verebilirlik ilkesi, faaliyetten önceki dönemi kapsar.|Yalnızca faaliyet sonrasını kapsar.|79
 Y|Azlık|Halka açık şirkette azlık, sermayenin en az %10'una sahip pay sahipleridir.|Halka açıkta oran %5, diğer anonim şirketlerde %10'dur.|82
 D|Azlık|Halka açık olmayan anonim şirkette azlık oranı sermayenin en az onda biridir.|TTK'daki orandır.|82
 D|Oyda imtiyaz|Bir paya en çok on beş oy hakkı tanınabilir.|TTK md. 479'dur.|85
-Y|İlişkili taraf|Bağımsız üyeler onaylamazsa ilişkili taraf işlemi kesin olarak yapılamaz.|Açıklama yapılarak genel kurul onayına sunulur.|97
+Y|İlişkili taraf|Bağımsız üyelerin onaylamadığı ilişkili taraf işlemi yapılamaz.|Açıklama yapılarak genel kurul onayına sunulur.|97
 D|Uyum raporu|Zorunlu olmayan ilkeye uyulmuyorsa gerekçesi kamuya açıklanır.|"Uygula ya da açıkla" yaklaşımıdır.|94
 Y|Gruplandırma|Ortaklıklar, çalışan sayısına göre üç gruba ayrılır.|Piyasa değeri ve fiili dolaşımdaki payların değeri esas alınır.|92
 @q karsilastirma|3|Hesap verebilirlik|79
@@ -152,7 +152,7 @@ Denetçi bir şirkette şunları görüyor: denetimden sorumlu komitede genel m�
 @t fon|Fon sepeti fonu|En az %80'i diğer fonların ve borsa yatırım fonlarının paylarından oluşan fon|130
 @t fon|Serbest fon|Nitelikli yatırımcıya satılan, portföy sınırlamaları esnek fon|129
 @t fon|İçtüzük|Fonun kuruluşunu sağlayan, Kurulca onaylanıp ticaret siciline tescil edilen belge|118
-@t fon|Yatırımcı bilgi formu|En çok iki sayfa, 12 puntoyla hazırlanan kısa bilgilendirme formu|120
+@t fon|Yatırımcı bilgi formu|En çok iki sayfa, 12 puntoyla hazırlanan kısa tanıtım belgesi|120
 @l
 # Fonun hukuki yapısı|113
 Tüzel kişiliği **yoktur**. **İnançlı mülkiyet** ve **malvarlığının ayrılığı** esastır. Şemsiye fondaki her fonun varlık ve yükümlülüğü **ayrıdır** ama şemsiye tasfiye olursa bağlı fonlar da olur (s. 114).
@@ -176,7 +176,7 @@ Y|Katılma payı|Katılma payının itibari değeri bir liradır.|İtibari değe
 D|Şemsiye fon|Şemsiye fon tasfiye edilirse ona bağlı fonların da tasfiye edilmesi gerekir.|Devir halinde de aynı kural geçerlidir.|114
 Y|İzahname|Fon izahnamesi ticaret siciline tescil edilir.|KAP'ta ve kurucunun sitesinde yayımlanır; tescil edilen içtüzüktür.|120
 D|Yatırımcı bilgi formu|Yatırımcı bilgi formu en çok iki sayfa olabilir.|12 puntoyla hazırlanır.|120
-Y|Fon unvanı|Unvanında yabancı ibaresi olmayan hisse fonu hiç yabancı varlık alamaz.|Fon toplam değerinin en fazla %20'si oranında alabilir.|116
+Y|Fon unvanı|Unvanında yabancı ibaresi olmayan hisse fonu yabancı varlık alamaz.|Fon toplam değerinin en fazla %20'si oranında alabilir.|116
 D|Kuruluş|Şemsiye fon kuruluş başvurusu iki ay içinde karara bağlanır.|Belgelerin eksiksiz sunulmasından itibaren işler.|119
 @q senaryo|3|Fon unvanı|117
 Bir fonun portföyü devamlı olarak %45 altın, %42 gümüş, %13 ters repodan oluşuyor. Unvanı için uygun olan hangisidir?
@@ -199,9 +199,9 @@ Hangileri doğrudur?
 - I, II ve III ~ II yanlıştır.
 = Tescil içtüzüğün işidir.
 @topic m13|2|Yatırım fonları: portföy sınırlamaları|122-136
-@t sinir|Garantili fon|Yatırımın belirli kısmının veya tamamının garantör tarafından taahhüt edildiği fon|115
-@t sinir|Koruma amaçlı fon|Yatırımın geri ödenmesinin en iyi gayretle amaçlandığı, kesin taahhüt içermeyen fon|115
-@t sinir|Endeks fon|Endeksi izleyen ve korelasyonu en az %90 olması gereken fon|128
+@t sinir|Garantili fon|Yatırımın belirli kısmının veya tamamının üçüncü bir kurumca taahhüt edildiği yatırım aracı|115
+@t sinir|Koruma amaçlı fon|Yatırımın geri ödenmesinin en iyi gayretle hedeflendiği, kesin taahhüt içermeyen yatırım aracı|115
+@t sinir|Endeks fon|Bir göstergeyi izleyen ve onunla korelasyonu en az %90 olması gereken yatırım aracı|128
 @t sinir|Ödünç işlemi|Fondaki araçların sözleşmeyle ve teminat karşılığında geçici olarak verilmesi|125
 @t sinir|Ters repo|Geri satma vaadiyle alım işlemi|125
 @l
@@ -225,7 +225,7 @@ Tek fona en çok **%20**; **diğer fon sepeti fonlarına yatırım yapılamaz**.
 Garanti **koşula bağlanamaz, geri alınamaz** (s. 131). Vade en az **6 ay**. Serbest fon fiyatı ayda en az bir kez hesaplanır (s. 129).
 ? Tablodaki oranlar genel kuraldır; Tebliğde fon türüne göre istisnalar vardır.
 @s
-Y|Serbest fon|Bütün yatırım fonları sermaye piyasası aracı ödünç alabilir.|Ödünç alma yalnızca serbest fonlara tanınmıştır.|126
+Y|Serbest fon|Para piyasası fonları sermaye piyasası aracı ödünç alabilir.|Ödünç alma yalnızca serbest fonlara tanınmıştır.|126
 D|Ödünç verme|Fon, araçlarının piyasa değerinin en fazla yarısını ödünç verebilir.|En az %100 karşılığında teminat aranır.|125
 D|Fon sepeti|Fon sepeti fonu başka bir fon sepeti fonuna yatırım yapamaz.|Tek bir fona yatırım da %20 ile sınırlıdır.|130
 Y|Mevduat|Fon, toplam değerinin %10'unu tek bir bankada mevduatta tutabilir.|Tek bankada sınır %3'tür; %10 toplam sınırdır.|123
@@ -253,7 +253,7 @@ Bir yatırımcı "vade sonunda anaparam kesin olarak taahhüt edilsin" diyor. Ga
 @t mkural|Dürüst ve adil davranma|Müşteri çıkarını ve piyasa bütünlüğünü gözetme ilkesi|139
 @t mkural|Mesleki özen ve titizlik|Faaliyetlerin dikkatli ve basiretli yürütülmesi ilkesi|139
 @t mkural|Saydamlık|İlgili tarafların ve kamunun tam, doğru, hızlı ve eşit bilgilendirilmesi ilkesi|139
-@t mkural|Kaynakları etkin kullanma|İşgücü, sermaye ve sistemlerin verimli kullanılması ilkesi|139
+@t mkural|Kaynakları etkin kullanma|İşgücü, sermaye ve sistemlerden israfsız yararlanma ilkesi|139
 @t mkural|Müşteriyi tanıma kuralı|İşe başlamadan kimlik alınması, mali durum ve risk tercihlerinin öğrenilmesi|139
 @l
 # Hukuki dayanak|138
@@ -273,7 +273,7 @@ Y|Uygunluk|Müşteri bilgi vermezse aracı kurum ona hizmet veremez.|Uygun ürü
 D|Çıkar çatışması|Önlenemeyen çıkar çatışmasında önce müşterinin menfaati gözetilir.|Durum müşteriye bildirilir.|141
 Y|Personel transferi|Üye, rakibinden ekip halinde personel alabilir.|Rakibin faaliyetini kesintiye uğratacak ekip transferi yasaktır.|142
 D|Personel transferi|Yeni personelin eski kurumunun müşterilerine ulaşması en az bir ay engellenir.|Haksız rekabeti önlemeye yöneliktir.|142
-Y|Müşterek hesap|Çalışan, üyenin bilgisi dahilinde de olsa hiçbir akrabasıyla müşterek hesap açamaz.|Birinci derece akrabalar istisnadır.|143
+Y|Müşterek hesap|Çalışan, üyenin bilgisi olsa bile annesiyle müşterek hesap açamaz.|Birinci derece akrabalar istisnadır.|143
 D|Sır saklama|Müşteri bilgileri yalnız kanunen açıkça yetkili mercilere açıklanabilir.|Kendi menfaatine kullanmak da yasaktır.|141
 Y|Müşteriyi tanıma|Müşteri kimlik bilgileri iş ilişkisi kurulduktan sonra bir ay içinde alınır.|İş ilişkisi kurulmadan önce alınır.|139
 @q senaryo|3|Saydamlık|139
@@ -320,7 +320,7 @@ Y|Gizlilik|Bağış toplamak için müşteri listesi paylaşmak iyi niyetli oldu
 D|İçsel bilgi|Küçük bir yatırımcı grubuna yapılan kapalı sunumdaki bilgi içsel kalmaya devam edebilir.|Kamuya yayıldığı kabul edilmeyebilir.|150
 Y|Sadakat|İşverene sadakat, her durumda sermaye piyasasına güvenden önce gelir.|Piyasaya güven, işverene borcun önündedir.|162
 D|Sadakat|Eski işverenin sırlarını korumak, iş ilişkisi bittikten sonra da sürer.|Kural hizmet ilişkisi sonrasında da geçerlidir.|160
-Y|Uygunluk testi|Uygunluk testi bir kez yapılır, yenilenmesi gerekmez.|Müşterinin durumu değiştikçe güncellenmelidir.|157
+Y|Uygunluk testi|Uygunluk testi hesap açılışında yapılır, sonradan güncellenmez.|Müşterinin durumu değiştikçe güncellenmelidir.|157
 D|Performans sunumu|Geçmiş getiri, gelecek performansın ölçütü gibi sunulamaz.|Geleceğe dönük getiri taahhüdü de verilemez.|158
 @q senaryo|3|Performans sunumu|158
 Danışman, müşteriye "Bu pay geçen yıl %40 kazandırdı, bu yıl da kazandıracak." diyor ve yıl içindeki dalgalanmadan söz etmiyor. Sorun nedir?

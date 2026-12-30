@@ -56,9 +56,13 @@ export const daysLeft = (s: State, e: string) => {
   const now = new Date(); now.setHours(0, 0, 0, 0)
   return Math.round((new Date(y, m - 1, d).getTime() - now.getTime()) / DAY)
 }
-/** Önce görülmemiş, sonra tekrar zamanı gelmiş, sonra en az bilinen */
+/** Denemede ölçüm temiz kalsın diye önce hiç görülmemişler, sonra en eski görülenler gelir. */
+let fresh = false
+const freshly = <T,>(f: () => T): T => { fresh = true; try { return f() } finally { fresh = false } }
+/** Çalışmada önce açık yanlış, sonra görülmemiş, tekrar zamanı gelmiş ve en az bilinen */
 const need = (s: State, id: string) => {
   const m = s.items[id]
+  if (fresh) return m ? -m.last / 1e13 : 2 + R()
   if (!m) return 2 + R()
   if (m.open) return 3 + R()
   if (m.due <= Date.now()) return 1.5 + R()
@@ -75,7 +79,7 @@ export const fromItem = (it: Item): Question => ({
 /** Öncüllü soru: birbirinden bağımsız üç ifade; 1, 2 veya 3 doğru olabilir. */
 export const makePremise = (s: State, pool: Stmt[], focus?: Stmt, used?: Set<string>): Question | null => {
   const free = pool.filter(x => !used?.has(x.id) && x.id !== focus?.id)
-  const want = [1, 2, 2, 3, 1, 2, 3][rnd(7)]
+  const want = [1, 1, 2, 2, 2, 2, 3][rnd(7)]
   const askFalse = R() < 0.22
   const chosen: Stmt[] = focus ? [focus] : []
   const list = ranked(s, free)
@@ -275,6 +279,10 @@ export const buildSet = (s: State, o: { topics: string[]; n: number; format?: Fo
   return shuffle(out)
 }
 
+/** Bu tür ve kapsamda gerçekten sorusu olan zorluklar. */
+export const levelsOf = (ids: string[], f: Format) => f === 'senaryo' || f === 'ayirt' ? [1, 2, 3, 4].filter(l => own.filter(i => ids.includes(i.topic) && i.level === l && STATIC_OF[f]!.includes(i.type)).length >= 3) : [1, 2, 3, 4]
+/** Hiç karşılaşılmamış, elle yazılmış soru sayısı. */
+export const unseen = (s: State, e: string) => bankOf.own[e].filter(i => !s.items[i.id]).length
 /** Deneme soru dağılımı: bölümlerin konu sayısıyla (veya tanımlı ağırlıkla) orantılı, her bölümden en az bir soru. */
 export const shares = (e: string, n: number) => {
   const w = examBy[e].weights ?? partNos(e).map(p => topicsOf[e].filter(t => t.part === p).length), sum = w.reduce((a, b) => a + b, 0)
@@ -287,7 +295,7 @@ export const shares = (e: string, n: number) => {
 /** Deneme: konulara dağıtılmış, önce görülmemiş sorular. */
 export const buildExam = (s: State, n: number, e: string): Question[] => {
   const share = shares(e, n)
-  return shuffle(partNos(e).flatMap((p, i) => buildSet(s, { topics: topicsOf[e].filter(t => t.part === p).map(t => t.id), n: share[i], exam: true })))
+  return freshly(() => shuffle(partNos(e).flatMap((p, i) => buildSet(s, { topics: topicsOf[e].filter(t => t.part === p).map(t => t.id), n: share[i], exam: true }))))
 }
 /** Mini kontrol: bir tanım, bir seçim, bir öncüllü. */
 export const buildMini = (s: State, t: string): Question[] => {
@@ -332,8 +340,8 @@ export const grade = (s: State, qn: Question, choice: number | null, unsure: boo
     if (good) {
       m.ok++
       if (unsure) { m.unsure = 1; m.due = now + DAY / 12 }
-      else { delete m.unsure; m.streak++; m.box = Math.min(5, m.box + 1); m.due = now + Math.min(cap, STEPS[m.box]) * DAY; if (m.open && m.streak >= 2) delete m.open }
-    } else { m.streak = 0; m.box = 0; m.open = 1; m.due = now + STEPS[0] * DAY; if (unsure) m.unsure = 1 }
+      else { delete m.unsure; m.streak++; m.box = Math.min(5, m.box + 1); m.due = now + Math.min(cap, STEPS[m.box]) * DAY; if (m.open) { const d = dayKey(now); if (!m.okDay) m.okDay = d; else if (m.okDay !== d) { delete m.open; delete m.okDay } } }
+    } else { m.streak = 0; m.box = 0; m.open = 1; delete m.okDay; m.due = now + STEPS[0] * DAY; if (unsure) m.unsure = 1 }
     n.items[id] = m
   }
   if (qn.kind === 'premise') {
@@ -349,6 +357,9 @@ export const grade = (s: State, qn: Question, choice: number | null, unsure: boo
   const ts: TopicState = { ...(n.topics[qn.topic] ?? { hist: '', fmts: [] }) }
   ts.hist = (ts.hist + (ok ? '1' : '0')).slice(-60)
   if (ok && !ts.fmts.includes(qn.type)) ts.fmts = [...ts.fmts, qn.type]
+  // sınavda tanım ezberi değil bu türler çıkar; puan tahmini yalnız bunlara bakar
+  if (['static', 'premise', 'calc', 'match'].includes(qn.kind)) ts.hard = ((ts.hard ?? '') + (ok ? '1' : '0')).slice(-60)
+  if (ok && (ts.okDays?.length ?? 0) < 2 && !ts.okDays?.includes(dayKey(now))) ts.okDays = [...(ts.okDays ?? []), dayKey(now)]
   n.topics[qn.topic] = ts
   const d = dayKey(now), [a, b] = n.days[d] ?? [0, 0]; n.days[d] = [a + 1, b + (ok ? 1 : 0)]
   const ck = qn.topic + '|' + qn.concept, [w, tot] = n.concepts[ck] ?? [0, 0]; n.concepts[ck] = [w + (ok ? 0 : 1), tot + 1]
@@ -369,9 +380,12 @@ export const status = (s: State, t: string) => {
   const checks = {
     read: !!ts?.read, mini: !!ts?.mini, right: right >= NEED.right,
     acc: (ts?.hist.length ?? 0) >= 10 && (acc ?? 0) >= NEED.acc, fmts: (ts?.fmts.length ?? 0) >= NEED.fmts,
+    // aynı gün çözülenler kısa süreli bellektedir; ikinci bir gün de doğru cevap aranır
+    day: (ts?.okDays?.length ?? 0) >= 2 || new Set(topicIdsOf[t].map(i => s.items[i]).filter(m => m?.ok).map(m => dayKey(m.last))).size >= 2,
   }
-  const pct = (checks.read ? 20 : 0) + (checks.mini ? 10 : 0) + Math.min(1, right / NEED.right) * 40 + ((ts?.hist.length ?? 0) >= 3 ? Math.min(1, (acc ?? 0) / NEED.acc) * Math.min(1, ts!.hist.length / 10) * 20 : 0) + Math.min(1, (ts?.fmts.length ?? 0) / NEED.fmts) * 10
-  return { checks, right, acc, pct: Math.round(pct), done: Object.values(checks).every(Boolean) }
+  const pct = (checks.read ? 20 : 0) + (checks.mini ? 10 : 0) + Math.min(1, right / NEED.right) * 30 + (checks.day ? 10 : 0) + ((ts?.hist.length ?? 0) >= 3 ? Math.min(1, (acc ?? 0) / NEED.acc) * Math.min(1, ts!.hist.length / 10) * 20 : 0) + Math.min(1, (ts?.fmts.length ?? 0) / NEED.fmts) * 10
+  const { day, ...rest } = checks, ready = Object.values(rest).every(Boolean)
+  return { checks, right, acc, pct: Math.round(pct), done: ready && day, /** yalnız ikinci gün eksik */ wait: ready && !day }
 }
 const rate = (h: string) => h.length ? { v: [...h].filter(c => c === '1').length / h.length, n: h.length } : null
 export const examAccuracy = (s: State, e: string) => rate(topicsOf[e].map(t => s.topics[t.id]?.hist ?? '').join(''))
@@ -392,18 +406,21 @@ export const sectionFor = (t: string, page: number) => {
   return L.reduce((b, x) => Math.abs(x.page - page) < Math.abs(b.page - page) ? x : b, L[0])
 }
 export const weakTopics = (s: State, e: string) => topicsOf[e].filter(t => (s.topics[t.id]?.hist.length ?? 0) >= 3).sort((a, b) => accuracy(s.topics[a.id])! - accuracy(s.topics[b.id])!)
-export const nextTopic = (s: State, e: string) => { const l = topicsOf[e]; return l.find(t => t.id === s.lastTopic && !status(s, t.id).done) ?? l.find(t => !status(s, t.id).done) ?? l[0] }
+export const nextTopic = (s: State, e: string) => { const l = topicsOf[e]; const need = (t: Topic) => { const x = status(s, t.id); return !x.done && !x.wait }; return l.find(t => t.id === s.lastTopic && need(t)) ?? l.find(need) ?? l.find(t => !status(s, t.id).done) ?? l[0] }
 export type { Kind }
 
 // ---- günlük karma, kartlar, tahmin, özet -----------------------------
 const EMPTY: State = { v: 1, updated: 0, items: {}, topics: {}, days: {}, concepts: {}, mix: {}, exams: [], settings: { goal: 30, examDate: '', theme: 'auto' } }
 /** Tekrar + yanlış + sıradaki konu + zayıf konu karışımı. */
 export const buildDaily = (s: State, e: string, n = 15): Question[] => {
-  const out = buildReview(s, [...new Set([...dueIds(s, e), ...wrongIds(s, e)])], Math.round(n * 0.4)), used = new Set(out.flatMap(q => q.ids))
+  const today = dayKey(), out = buildReview(s, [...new Set([...dueIds(s, e), ...wrongIds(s, e)])].filter(i => s.items[i].okDay !== today), Math.round(n * 0.4)), used = new Set(out.flatMap(q => q.ids))
   const add = (qs: Question[], k: number) => { for (const q of qs) { if (k <= 0 || out.length >= n) break; if (q.ids.some(i => used.has(i))) continue; q.ids.forEach(i => used.add(i)); out.push(q); k-- } }
   const nx = nextTopic(s, e), weak = weakTopics(s, e).slice(0, 4).map(t => t.id)
   if (s.topics[nx.id]?.read) add(buildSet(s, { topics: [nx.id], n: 6 }), 4)
   if (weak.length) add(buildSet(s, { topics: weak, n: 6, adaptive: true }), 3)
+  // hiç okunmamış konudan soru, ancak okunanlar yetmezse gelir
+  const known = topicsOf[e].filter(t => s.topics[t.id]?.read || s.topics[t.id]?.hist).map(t => t.id)
+  if (known.length) add(buildSet(s, { topics: known, n: n + 8 }), n)
   add(buildSet(s, { topics: topicsOf[e].map(t => t.id), n: n + 8 }), n)
   return shuffle(out)
 }
@@ -420,7 +437,7 @@ export const gradeCard = (s: State, id: string, good: boolean): State => {
 /** Kaba puan tahmini: konu başarıları bölüm ağırlığıyla birleşir; çalışılmayan konu düşük sayılır. */
 export const estimate = (s: State, e: string) => {
   const sh = shares(e, 100); let v = 0, n = 0, seen = 0
-  partNos(e).forEach((p, i) => { const ts = topicsOf[e].filter(t => t.part === p); for (const t of ts) { const h = (s.topics[t.id]?.hist ?? '').slice(-30), k = [...h].filter(c => c === '1').length; n += h.length; if (h.length) seen++; v += sh[i] / ts.length * (k + 1.2) / (h.length + 4) } })
+  partNos(e).forEach((p, i) => { const ts = topicsOf[e].filter(t => t.part === p); for (const t of ts) { const x = s.topics[t.id], h = (x?.hard ?? '').slice(-30), k = [...h].filter(c => c === '1').length; n += h.length; if (h.length) seen++; v += sh[i] / ts.length * (k + 1.2) / (h.length + 4) } })
   const d = 100 * Math.sqrt(Math.max(0.04, v / 100 * (1 - v / 100)) / 25)
   return { v: Math.round(v), lo: Math.max(0, Math.round(v - d)), hi: Math.min(100, Math.round(v + d)), n, seen, all: topicsOf[e].length }
 }

@@ -25,11 +25,11 @@ Operasyonel = **iç kontrol**, uyum = **kural**, bütünleşik = **üçü birlik
 D|Denetim ilkeleri|Risk temelli yaklaşım, ISO 19011'deki yedi ilkeden biridir.|Kanıta dayalı yaklaşım da listededir.|55
 Y|3. taraf denetim|Şirketin kendi tedarikçisini denetlemesi 3. taraf denetimidir.|Bu 2. taraf denetimidir.|56
 D|Bütünleşik denetim|Bütünleşik denetim finansal, operasyonel ve bilgi sistemleri denetimini birleştirir.|Riskler birlikte ele alınır.|57
-Y|Fonksiyonel denetim|Fonksiyonel denetim yazılım teslim edildikten yıllar sonra yapılır.|Teslimden önce gerçekleştirilir.|59
+Y|Fonksiyonel denetim|Fonksiyonel denetim, yazılım canlıya alındıktan sonra yapılır.|Teslimden önce gerçekleştirilir.|59
 D|Adli bilişim|Adli bilişim denetimi dijital kanıtın yasal olarak kabul edilebilir biçimde korunmasına odaklanır.|Tanımlama, koruma, analiz ve sunma sürecidir.|58
 Y|Uyum denetimi|Uyum denetiminin temel amacı operasyonel verimliliği artırmaktır.|Amaç yasa, düzenleme ve politikaya uygunluktur.|57
 D|Kriter|Denetimde konuyla karşılaştırılacak bir ölçüt bulunmalıdır.|Standart, kriter veya ilke olabilir.|55
-Y|BS denetimi|Bilgi sistemleri denetimi yalnızca dış denetçiler tarafından yapılır.|İç veya dış denetim olarak yapılabilir.|56
+Y|BS denetimi|Bilgi sistemleri denetimini iç denetim birimi yapamaz, dış denetçi yapar.|İç veya dış denetim olarak yapılabilir.|56
 @q senaryo|3|Denetim türleri|56
 Bir banka, bulut hizmeti aldığı firmayı kendi ekibiyle yerinde inceliyor. ISO 19011'e göre bu nedir?
 * 2. taraf denetimi ~ Müşteri, tedarikçisini inceliyor.
@@ -74,7 +74,7 @@ Y|İşleve göre|Güvenlik politikası teknik kontroldür.|İdari kontroldür.|6
 Y|Uygulama kontrolleri|Güvenlik duvarı ve UPS, uygulama kontrolüdür.|Uygulama kontrolleri girdi, transfer, işlem ve çıktı kontrolleridir.|64
 D|Otomatik kontrol|Otomatik kontrol insan hatasını azaltır fakat teknoloji riskini artırabilir.|Karmaşıklık da artar.|64
 D|Fiziksel kontrol|Biyometrik giriş sistemi fiziksel kontrol örneğidir.|Somut giriş engelidir.|67
-Y|Sınıflandırma|Bir kontrol yalnızca tek bir sınıfa girebilir.|Birden fazla sınıflandırmaya uyabilir.|68
+Y|Sınıflandırma|Bir kontrol, ilk atandığı sınıfın dışında ikinci bir sınıfa girmez.|Birden fazla sınıflandırmaya uyabilir.|68
 D|İdari kontrol|Zorunlu izin kullandırma idari kontroldür.|İş rotasyonu gibi hileyi ortaya çıkarabilir.|67
 Y|Tespit edici|Antivirüsün bulaşmayı engellemesi tespit edici kontroldür.|Engelleme önleyicidir; yalnız bulduğunu bildirme tespit edicidir.|65
 @q karsilastirma|3|Amaca göre|65
@@ -95,9 +95,9 @@ Kartlı giriş sistemi arızalandığında kapı açık kalıyor. Şirket bu dur
 = Asıl kontrol düştü, kamera boşluğu izliyor.
 @topic y9|2|Önemlilik ve denetim riski|69-75
 @t drisk|Doğal (yapısal) risk|Hiç kontrol yokken önemli hata bulunma olasılığı|72
-@t drisk|Kontrol riski|İç kontrolün önemli hatayı önleyememesi veya bulamaması|72
+@t drisk|Kontrol riski|İşletmenin iç düzeninin önemli hatayı önleyememesi veya bulamaması|72
 @t drisk|Tespit riski|Denetçinin var olan önemli hatayı bulamaması|73
-@t drisk|Denetim riski|Denetçinin yanlış görüş verme olasılığı|74
+@t drisk|Denetim riski|Yanlış görüş verme olasılığı|74
 @t drisk|Artık risk|Kontroller uygulandıktan sonra kalan risk|73
 @t drisk|Önemlilik|Hata veya kontrol eksikliğinin denetlenene etkisinin ağırlığı|75
 @l
@@ -117,12 +117,12 @@ Kontrol **öncesi** artık risk doğal riske eşittir; kontroller uygulanınca a
 @s
 D|Tespit riski|Tespit riski denetçinin çalışmasıyla etkilenebilen risktir.|Diğer bileşenler işletmeye bağlıdır.|73
 Y|Doğal risk|Doğal risk, kontroller uygulandıktan sonra kalan risktir.|Bu artık risktir; doğal risk kontrollerden öncedir.|73
-Y|Risk formülü|Risk = tehdit × zafiyet kesin bir matematik işlemidir.|Riski anlamaya yarayan modeldir.|71
+Y|Risk formülü|Risk = tehdit × zafiyet formülü riskin parasal tutarını verir.|Riski anlamaya yarayan modeldir.|71
 D|Kontrol riski|Güncellenmeyen antivirüs kontrol riskini gösterir.|Kontrol vardır ama etkili çalışmaz.|73
 D|Önemlilik|Önemlilik mesleki bilgi ve deneyime dayanan bir değerlendirmedir.|Bilgi sistemlerinde finansal veri ve süreklilik etkisi dikkate alınır.|75
 Y|Tehdit|Yama eksikliği bir tehdittir.|Bu bir zafiyettir; onu kullanan unsur tehdittir.|72
 D|Artık risk|Hiç kontrol yokken artık risk doğal riske eşittir.|Kontrol eklenince artık risk düşer.|74
-Y|Denetim riski|Denetçi denetim riskini sıfıra indirmek zorundadır.|Denetim riski sıfıra indirilemez; kabul edilebilir düzeye çekilir.|102
+Y|Denetim riski|Denetçi, yeterli çalışmayla denetim riskini sıfıra indirebilir.|Denetim riski sıfıra indirilemez; kabul edilebilir düzeye çekilir.|102
 @q senaryo|4|Denetim riski|73
 Denetlenen firmanın kontrolleri zayıf ve faaliyet alanı çok riskli. Denetçi denetim riskini kabul edilebilir tutmak için ne yapmalıdır?
 * Test kapsamını genişleterek tespit riskini düşürmeli ~ Doğal ve kontrol riskini kendisi değiştiremez.
@@ -147,7 +147,7 @@ Denetlenen firmanın kontrolleri zayıf ve faaliyet alanı çok riskli. Denetçi
 @t teknik|Sorgulama|Bilgili kişilerden sözlü veya yazılı bilgi alma|78
 @t teknik|Dış teyit|Üçüncü taraftan doğrudan yazılı doğrulama alma|78
 @t teknik|Analitik prosedür|Veriler arasındaki mantıklı ilişkilerle beklenmeyen durumu bulma|78
-@t knitelik|Kanıtın yeterliliği|Toplanan kanıtın miktarı|76
+@t knitelik|Kanıtın yeterliliği|Toplanan delilin miktarı|76
 @t knitelik|Uygunluk|Elde edilen kanıtın ilgisi ve güvenilirliği|76
 @l
 # Yeterli ve uygun kanıt|76
@@ -160,11 +160,11 @@ Tetkik, gözlem, dış teyit, yeniden hesaplama, yeniden uygulama, analitik pros
 ! Yalnız **sorgulama** (bilgi alma) kontrolün etkinliği hakkında görüş için **yetmez** (s. 154).
 @s
 D|Kanıt|Kanıtın uygunluğu, ilgisini ve güvenilirliğini ifade eder.|Yeterlilik ise miktardır.|76
-Y|Kanıt güvenilirliği|Şirketin içinden alınan kanıt her zaman dış kanıttan daha güvenilirdir.|Bağımsız dış kaynak daha güvenilirdir.|77
+Y|Kanıt güvenilirliği|Şirketin kendi hazırladığı kanıt, dış kaynaktan gelen kanıttan daha güvenilirdir.|Bağımsız dış kaynak daha güvenilirdir.|77
 D|Yeniden uygulama|Denetçinin parola sıfırlama kontrolünü kendisi yapması yeniden uygulamadır.|Kontrol bağımsız olarak çalıştırılır.|78
 Y|Yeniden hesaplama|Personeli çalışırken izlemek yeniden hesaplamadır.|Bu gözlemdir.|78
 D|Sorgulama|Sorgulama, bilgili kişiden sözlü veya yazılı bilgi almaktır.|Tek başına yetmez.|78
-Y|Sorgulama|Yalnızca müdürün sözlü açıklamasıyla kontrol etkin kabul edilebilir.|Başka denetim teknikleriyle desteklenmelidir.|154
+Y|Sorgulama|Yöneticinin sözlü açıklaması, kontrolün etkin sayılması için yeterli kanıttır.|Başka denetim teknikleriyle desteklenmelidir.|154
 D|Analitik prosedür|Bir ayda işlem sayısındaki alışılmadık artışı incelemek analitik prosedürdür.|Veriler arasındaki ilişki değerlendirilir.|78
 Y|Yeterlilik|Kanıtın yeterliliğini denetlenen müdür belirler.|Denetçinin mesleki muhakemesidir.|76
 @q karsilastirma|3|Denetim teknikleri|78
@@ -192,7 +192,7 @@ Bir yedeğin çalıştığı hakkında hangi kanıt en güvenilirdir?
 @t orisk|Alfa riski|Etkin kontrolün yanlışlıkla güvenilmez sayılması|81
 @t orisk|Beta riski|Etkisiz kontrolün yanlışlıkla güvenilir sayılması|81
 @t test|Uyumluluk testi|Kontrolün var olup olmadığını ve işleyişini inceleme|83
-@t test|Önemli doğruluk testi|İşlem veya bilginin doğruluğunu inceleme|83
+@t test|Önemli doğruluk testi|İşlem veya bilginin gerçeğe uygunluğunu ayrıntılı inceleme|83
 @l
 # İstatistiksel mi?|79
 Popülasyonun **tamamı** hakkında sonuç çıkarılacaksa **istatistiksel** örnekleme gerekir. İstatistiksel olmayan örnekleme muhakemeye dayanır.
@@ -214,12 +214,12 @@ Adımlar: amaç ve popülasyon → büyüklük ve seçim → test ve değerlendi
 @s
 D|Uyumluluk testi|Envanter kayıt prosedürünün varlığını incelemek uyumluluk testidir.|Kontrole odaklanır.|83
 Y|Önemli doğruluk testi|Varlıkları tek tek saymak uyumluluk testidir.|Bilginin doğruluğunu sınayan önemli doğruluk testidir.|83
-Y|Test sırası|Önemli doğruluk testi her zaman uyumluluk testinden önce yapılır.|Uyumluluk testi önce yapılır.|83
+Y|Test sırası|Önemli doğruluk testi, uyumluluk testinden önce yapılır.|Uyumluluk testi önce yapılır.|83
 D|Öznitelik örneklemesi|Hatalı onay oranını bulmak öznitelik örneklemesidir.|Sonuç yüzdeyle ifade edilir.|80
 Y|Değişken örnekleme|Değişken örnekleme kaç tane sorusunu yanıtlar.|"Ne kadar?" sorusunu yanıtlar.|80
 D|Beta riski|Beta riskinde denetçi etkisiz kontrole güvenir.|Görüş açısından daha tehlikelidir.|81
 D|Tabakalı örnekleme|Büyük ve küçük işlemlerin ayrı gruplanması tabakalı örneklemedir.|Homojen alt gruplardan seçim yapılır.|80
-Y|Örnekleme|Örnekleme, popülasyonun tamamının incelenmesidir.|%100'den azının incelenmesidir.|79
+Y|Örnekleme|Popülasyonun %100'ünün incelenmesi örnekleme sayılır.|%100'den azının incelenmesidir.|79
 @q senaryo|4|Alfa ve beta|81
 Denetçi 30 kaydın hepsini doğru bulup kontrolü etkin sayıyor. Oysa denetim dışında kalan kayıtlarda kontrol çoğunlukla çalışmamış. Hangi hata oluşmuştur?
 * Beta riski ~ Etkisiz kontrol etkin sayılmıştır.
@@ -264,11 +264,11 @@ Kapanış toplantısı: bulguları doğrula, önerileri konuş, uygulama tarihle
 D|Denetim görüşü|Yaygın önemli kontrol eksikliği olumsuz görüşe yol açar.|Bilgi sistemlerinin bütününü etkiler.|92
 Y|Denetim görüşü|Yeterli kanıt bulunamayan yaygın durumda olumlu görüş verilir.|Görüş bildirmekten kaçınılır.|93
 D|Planlama|Denetim planlamasında ekip oluşturulduktan sonra riskler değerlendirilir.|Ardından başlangıç programı hazırlanır.|85
-Y|ITF|ITF'de kullanılan test verilerinin üretimden silinmesine gerek yoktur.|Testten sonra temizlenmelidir.|89
+Y|ITF|ITF'de kullanılan sahte kayıtlar, sonraki denetim için üretimde bırakılır.|Testten sonra temizlenmelidir.|89
 D|Anlık görüntü|Anlık görüntü, işlemin öncesini ve sonrasını kaydeder.|İşlem adımları karşılaştırılır.|90
 Y|Rapor|Önceki yılın giderilmemiş bulguları yeni raporda yer almaz.|Durumları değerlendirilir.|92
 D|Kapanış toplantısı|Kapanış toplantısında iyileştirme için tarih belirlenebilir.|Bulguların doğruluğu da konuşulur.|92
-Y|Planlama|Planlamanın amacı bütün sistemlere eşit süre ayırmaktır.|Yüksek riskli alana odaklanmaktır.|86
+Y|Planlama|Planlamada denetim süresi sistemlere eşit dağıtılır.|Yüksek riskli alana odaklanmaktır.|86
 @q senaryo|3|Denetim görüşü|92
 Denetçi, bir uygulamadaki önemli eksikliği doğruluyor; diğer sistemler sağlam. Bilgi sistemlerinin bütünü etkilenmiyor. Hangi görüş uygundur?
 * Şartlı görüş ~ Önemli ama yaygın olmayan eksikliktir.

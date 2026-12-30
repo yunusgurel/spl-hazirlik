@@ -228,7 +228,7 @@ Kaynak kullanımı, aynı sunucuda farklı güvenlik seviyeleri, sanal ağlarda 
 > Bankanın müşteri veri tabanı, başka kuruluşlarla paylaşılan bir fiziksel sunucuda tutulmamalıdır; birinin açığı diğerini etkileyebilir (s. 23).
 @s
 D|Hipervizör|Sanallaştırma yazılımı doğrudan donanımın üzerine kurulabilir.|İşletim sisteminin üzerine veya doğrudan donanıma kurulabilir.|21
-Y|Sanal sunucu|Bir fiziksel sunucudaki tüm sanal sunucular aynı işletim sistemini kullanmak zorundadır.|Her birinde ayrı bir işletim sistemi çalışabilir.|11
+Y|Sanal sunucu|Bir fiziksel sunucudaki sanal sunucular aynı işletim sistemini paylaşır.|Her birinde ayrı bir işletim sistemi çalışabilir.|11
 D|Sanal sunucu|Sanal makine tek bir veri dosyası gibi davranır ve başka bir bilgisayara taşınabilir.|Taşınabilirlik sanallaştırmanın temel özelliklerindendir.|21
 Y|Sanallaştırma riskleri|Çevrimdışı kalan sanal makineler çalışmadıkları için güvenlik riski oluşturmaz.|Çevrimdışı makinelerin güvenliği açıkça sayılan risklerdendir.|22
 D|Sanallaştırma riskleri|Hipervizör, güncelleme ve güvenlik açığı taramasına tabi tutulmazsa zafiyet yaratabilir.|Sanallaştırma yazılımının kendisi de korunmalıdır.|22
@@ -264,7 +264,7 @@ Aşağıdaki karşılaştırmalardan hangisi kaynağa göre doğrudur?
 @t cihaz|Donanım güvenlik modülü (HSM)|Kriptografik anahtarları oluşturan, saklayan ve koruyan elektronik cihaz|12
 @t cihaz|RFID|Sınırlı yarıçaptaki etiketli nesneleri radyo dalgalarıyla tanımlayan teknoloji|12
 @t cihaz|Aktif etiket|Gücünü pilden alan, daha pahalı, uzun mesafeli ve yeniden kullanılabilir etiket|12
-@t cihaz|Pasif etiket|Gücünü okuyucunun manyetik alanından çeken etiket|12
+@t cihaz|Pasif etiket|Gücünü okuyucunun manyetik alanından çeken RFID bileşeni|12
 @t cihaz|SIEM|Güvenlik bilgisi ve olay yönetimi sağlayan ürün türü (ör. Qradar, Splunk)|12
 @t cihaz|Parola kasası|Ayrıcalıklı hesap şifrelerinin saklandığı özel güvenlik ürünü (ör. Cyberark)|12
 @t rapor|Erişilebilirlik raporu|Donanımın çalıştığı ve kullanılabildiği süreleri, kesintileriyle gösteren rapor|15
@@ -296,7 +296,7 @@ D|RFID etiketleri|RFID, optik görüş hattı olmadan birden fazla öğeyi nered
 Y|RFID riskleri|Rakiplerin RFID verisine yetkisiz erişmesi "iş süreci riski" olarak adlandırılır.|Bu iş zekâsı riskidir; iş süreci riski bileşenlere doğrudan saldırıdır.|13
 D|Bakım türleri|Önleyici bakım, donanımda henüz arıza çıkmadan yapılır.|Potansiyel problemlerin zamanında belirlenmesini sağlar.|14
 Y|Bakım güvenliği|Uzaktan bakım yapan dış personele verilen izinler sonraki bakım için açık bırakılmalıdır.|İş bitince izinler kesinlikle geri alınmalıdır.|15
-Y|Performans izleme|Düzenli performans raporu üretmek, performans yönetimi için tek başına yeterlidir.|Hedef belirlenmeli, raporlar yorumlanmalı ve aksiyon alınmalıdır.|15
+Y|Performans izleme|Performans yönetimi için düzenli rapor üretmek yeterlidir.|Hedef belirlenmeli, raporlar yorumlanmalı ve aksiyon alınmalıdır.|15
 D|Donanım raporları|Kaynak ihtiyacının artıp azalacağı, kullanım raporlarındaki eğilimlerden tahmin edilir.|Yönetim bu eğilimleri kaynak planlaması için kullanır.|16
 Y|Donanım tedariki|Donanım tedariki, ihtiyaç ortaya çıktığı anda plansız yapılmalıdır.|"Gerektiği zaman" yaklaşımından farklı olarak yazılı planla yapılmalıdır.|16
 D|Bakım güvenliği|Bütçeyi aşan bakım maliyetleri, donanımın ömrünün dolduğunu gösterebilir.|Prosedüre uyulmadığının da göstergesi olabilir; sorgulanmalıdır.|14
@@ -393,7 +393,7 @@ Bir sunucuda çok sayıda program aynı anda çalışıyor. İşletim sistemi, p
 @t kalite|İtibar|Verinin kaynağı veya içeriği açısından ne ölçüde dikkate alındığı (içsel kriter)|23
 @t kalite|Tamlık|Verinin eksik olmaması ve görev için yeterli derinlik ve genişlikte olması|24
 @t kalite|Geçerlilik|Verinin eldeki görev için ne kadar güncel olduğu|24
-@t kalite|Yeterlilik|Veri hacminin eldeki görev için ne ölçüde yeterli olduğu|24
+@t kalite|Yeterlilik|Veri hacminin eldeki görev için ne ölçüde elverişli olduğu|24
 @t kalite|İlgililik|Verinin eldeki görev için ne ölçüde uygulanabilir ve yararlı olduğu|24
 @t kalite|Tutarlılık|Verinin sunulduğu formatın aynı kalması|24
 @t yasam|Planlama aşaması|Veri kullanımının anlaşıldığı, değerinin ve hedeflerin belirlendiği yaşam döngüsü aşaması|24
