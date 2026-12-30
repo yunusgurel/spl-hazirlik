@@ -1,0 +1,455 @@
+@topic a1|1|Altyapı elemanları ve temel donanım|1-3
+@t donanim|Çekirdek (kernel)|İşletim sisteminin en temel bileşeni; tüm birimler üzerinde doğrudan kontrolü olan, donanım ile yazılımlar arasındaki arayüz|18
+@t donanim|Aritmetik mantık birimi (ALU)|İşlemci içinde matematiksel ve mantıksal işlemleri gerçekleştiren birim|2
+@t donanim|Kontrol birimi|Komut ve veri trafiğini yöneten, birimlerin eş zamanlı çalışması için sinyal üreten işlemci birimi|2
+@t donanim|Ön bellek (cache)|İşlemci içinde o anda işletilen komutları ve veriyi tutan yüksek hızlı bellek|2
+@t donanim|Ana bellek (RAM)|Yüksek hızlı ve geçici olan, cihaz kapanınca içeriği kaybolan birincil depolama ünitesi|2
+@t donanim|İkincil depolama|Verinin kalıcı tutulduğu, ana belleğe göre çok daha yavaş depolama türü|2
+@t donanim|Grafik işleme birimi (GPU)|Merkezi işlemciden daha fazla ALU içeren; büyük veri, yapay zekâ ve blok zinciri mümkün kılan birim|3
+@t donanim|Gömülü kod (firmware)|Bilgisayar mimarisi hiyerarşisinin temelindeki donanımın içerdiği kod|1
+@l
+# Altyapı nedir?|1
+Bilgi sistemleri altyapısı, bir işletmedeki tüm bilgi sistemleri çözümlerinin **işletilmesini ve çalıştırılmasını sağlayan bileşenlerdir**. En genel anlamda **donanım + yazılım**dır.
+- **Donanım:** elle tutulan, gözle görülen fiziksel parça.
+- **Yazılım:** donanımın bir işi nasıl yapacağını tarif eden komutlar.
+# Mimari hiyerarşi|1
+Aşağıdan yukarı: **donanım (firmware) → çekirdek (kernel) → işletim sistemi işlemleri / sistem yazılımı → uygulamalar**.
+Çekirdek, çoğu kullanıcının erişiminin kısıtlandığı **son derece ayrıcalıklı** bir alandır. Kesinti işleme, işlem oluşturma/öldürme, senkronizasyon, G/Ç desteği ve bellek tahsisi burada yapılır.
+# Temel donanım bileşenleri|2
+| Birim | Görevi |
+| Çevre birimleri | Dış dünyadan veri alır, sonucu iletir (klavye / ekran) |
+| CPU | Veri ve komutları işler; ALU + kontrol birimi + ön bellek |
+| Depolama | Ana bellek (RAM) ve ikincil depolama |
+Tüm çevre ve depolama birimlerini **merkezi işlem birimi yönetir**.
+# RAM ve ikincil depolama|2
+| | Ana bellek (RAM) | İkincil depolama |
+| Kalıcılık | Geçici | Kalıcı |
+| Hız | Yüksek | Çok daha düşük |
+| Çalışmak için şart mı? | Evet | Hayır, ama kalıcı saklama için şart |
+Ortamlar: **manyetik** (HDD, kartuş), **optik** (CD, DVD, Blu-ray), **solid-state** (SSD, SD kart, USB).
+> Şubede elektrik kesilince ekrandaki kaydedilmemiş kredi formu kaybolur (RAM), sunucudaki müşteri kayıtları ise durur (ikincil depolama).
+! "Bilgisayar ikincil depolama olmadan da çalışabilir, ana bellek olmadan çalışamaz." Bu cümle klasik bir çeldirici kaynağıdır.
+! USB bellek bir **solid-state** ortamdır; manyetik veya optik değildir.
+@s
+D|RAM ve ikincil depolama|Ana bellek olmadan bir bilgisayar çalışamaz.|Ana bellek çalışma için şarttır; ikincil depolama ise yalnızca kalıcı saklama için şarttır.|2
+Y|RAM ve ikincil depolama|İkincil depolama, bir bilgisayarın çalışabilmesi için şarttır.|Çalışma için şart değildir; verinin kalıcı saklanması için şarttır.|2
+D|CPU birimleri|Kontrol birimi, işlemci içindeki ve dışındaki birimlerin eş zamanlı çalışması için gerekli sinyalleri üretir.|Trafiği yöneten ve sinyal üreten birim kontrol birimidir.|2
+Y|CPU birimleri|Matematiksel ve mantıksal işlemler kontrol birimi tarafından gerçekleştirilir.|Bu görev aritmetik mantık birimine (ALU) aittir.|2
+D|Çekirdek (kernel)|Çekirdek, çoğu kullanıcının erişiminin kısıtlandığı ayrıcalıklı bir alandır.|Kaynak çekirdeği "son derece ayrıcalıklı" bir alan olarak niteler.|1
+D|GPU|Grafik işleme birimleri, merkezi işlemciden daha fazla aritmetik mantık birimi içerir.|Bu yapı büyük veri, yapay zekâ ve blok zincirini mümkün kılmıştır.|3
+Y|Depolama ortamları|SD hafıza kartları ve USB bellekler manyetik depolama ortamlarıdır.|İkisi de solid-state (SSD) ortamlardır.|3
+Y|Çevre birimleri|Çevre birimleri birbirini yönetir ve merkezi işlem biriminden bağımsız çalışır.|Tüm çevre birimleri merkezi işlem birimi tarafından yönetilir.|2
+D|Depolama ortamları|Depolama birimleri de aslında bir tür çevre birimidir.|Çok çeşitli oldukları için ayrı bir madde olarak ele alınırlar.|2
+@q siralama|2|Mimari hiyerarşi|1
+Bilgisayar mimarisi hiyerarşik katmanlardan oluşur. Aşağıdan yukarıya doğru sıralama hangisidir?
+* Donanım (firmware) – çekirdek – işletim sistemi işlemleri – uygulamalar ~ Temelde gömülü kod içeren donanım, sonra çekirdek, onun üzerinde kullanıcıları destekleyen işletim sistemi işlemleri yer alır.
+- Çekirdek – donanım (firmware) – uygulamalar – işletim sistemi işlemleri ~ Çekirdek donanımın altında olamaz; donanım temeldir.
+- Donanım (firmware) – işletim sistemi işlemleri – çekirdek – uygulamalar ~ Çekirdek, işletim sistemi işlemlerinin altındadır.
+- İşletim sistemi işlemleri – çekirdek – donanım (firmware) – uygulamalar ~ Sıra tersine kurulmuştur.
+- Donanım (firmware) – uygulamalar – çekirdek – işletim sistemi işlemleri ~ Uygulamalar donanıma doğrudan oturmaz; en üsttedir.
+= Donanım en altta, çekirdek hemen üstünde, uygulamalar en üsttedir.
+@q senaryo|2|RAM ve ikincil depolama|2
+Bir şubede gişe bilgisayarı aniden kapanmıştır. Personel, henüz kaydetmediği form verisinin silindiğini, daha önce kaydettiği belgelerin ise yerinde durduğunu görür. Bu durumun nedeni hangisidir?
+* Kaydedilmemiş veri geçici olan ana bellekteydi, kaydedilen belgeler ikincil depolamadaydı ~ Ana belleğin geçiciliği tam olarak bu durumu anlatır.
+- Kaydedilmemiş veri optik ortamda tutuluyordu, kaydedilen belgeler ise işlemcinin ön belleğindeydi ~ Ön bellek işlemci içindedir ve kalıcı değildir.
+- Kaydedilmemiş veri ikincil depolamadaydı, kaydedilen belgeler ana bellekteydi ~ Tam tersi geçerlidir.
+- Kontrol birimi, ikincil depolamadaki verileri her kapanışta silmektedir ~ Kontrol biriminin böyle bir görevi yoktur.
+- Grafik işleme birimi, kaydedilmemiş veriyi kalıcı olarak silmiştir ~ GPU bir depolama ortamı değildir.
+= RAM geçicidir, ikincil depolama kalıcıdır.
+@topic a2|1|Bilgisayar türleri ve istemci-sunucu|3-5
+@t bilgisayar|Süper bilgisayar|Bilimsel ve teknik hesaplamalar için tasarlanan; genellikle birkaç özel uzman sisteme tahsis edilen çok hızlı, büyük ve pahalı bilgisayar|3
+@t bilgisayar|Ana çatı (mainframe) bilgisayar|En yüksek güvenlik ve güvenilirlikle günde 1 trilyona kadar işlem yapmak üzere tasarlanan, ticari veri tabanları için kritik bilgisayar|3
+@t bilgisayar|Mini bilgisayar|Günümüzde küçük-orta büyüklükte sunucu sayılan; adı artık kullanılmayan, ara kapasitedeki bilgisayar|3
+@t bilgisayar|Kişisel bilgisayar (PC)|Bireysel kullanıcı için tasarlanan, mikro işlemciye dayalı ve "mikro bilgisayar" da denen sistem|3
+@t bilgisayar|İnce istemci (thin client)|En az donanımla yapılandırılan, işlem yapabilmek için bir sunucuya erişmek zorunda olan bilgisayar|3
+@t bilgisayar|Eşler arası model (P2P)|Merkezi bir otorite olmadan taraflar arasında veri ve varlık paylaşımı yapılan ağ yapısı|4
+@t bilgisayar|İstemci-sunucu mimarisi|Hizmet talep eden makineler ile yüksek hacimli belirli görevleri yapan merkezi makinelere dayanan ağ yapısı|4
+@l
+# Büyüklüğe göre türler|3
+| Tür | Ayırt edici özelliği |
+| Süper bilgisayar | Karmaşık **matematiksel hesaplama**, bilim ve mühendislik |
+| Mainframe | Çok yüksek hacimli **ticari işlem**, güvenlik ve güvenilirlik |
+| Mini | Küçük-orta sunucu; çok işlemcili, çok kullanıcılı |
+| PC (mikro) | Tek kullanıcılı; masaüstü, dizüstü, ince istemci |
+> Bankanın gün boyu milyonlarca hareketi işleyen ana bankacılık makinesi mainframe örneğidir. Hava tahmini yapan araştırma merkezi ise süper bilgisayar kullanır.
+# Dizüstü ve ince istemci|4
+Dizüstüler pil sayesinde **elektrik kesintisine dayanıklıdır**, ancak taşınabilir oldukları için **hırsızlığa karşı savunmasızdır**; içindeki bilgi ve yerel ağa erişim için çalınabilirler. İnce istemcinin kendi kaynağı ve uygulaması yoktur.
+# P2P ve istemci-sunucu|4
+| | P2P | İstemci-sunucu |
+| Otorite | Yok | Sunucular sistemi yönetir |
+| Roller | Eşit | Yapı ve görev olarak eşit değil |
+| Yaygınlık | Dosya paylaşımı vb. | Neredeyse tüm çok kullanıcılı işletmeler |
+# Sunucu bir isteğe ne yapar?|5
+Paketi **kabul eder, reddeder** veya **sessizce bırakır**. Yanlış porta gelen paketler genellikle sessizce bırakılır.
+**Avantajları:** verinin tek yerde toplanması, düşük bakım maliyeti, merkezi yönetim, veri kurtarma, kapasitelerin ayrı ayrı değiştirilebilmesi.
+**Dezavantajları:** istemcilere sunucu üzerinden zararlı yazılım bulaşması, sunucuya DoS saldırısı, MITM ve kimlik avı.
+! Sunucu DoS saldırılarına eğilimlidir; istemci virüs, truva atı ve solucanlara açıktır.
+@s
+D|İstemci-sunucu|İstemci-sunucu mimarisinde istemci ve sunucuların kapasitesi ayrı ayrı değiştirilebilir.|Kaynakta avantajlar arasında sayılır.|5
+Y|P2P|Eşler arası ağda paylaşım, merkezi bir otoritenin onayıyla gerçekleşir.|P2P, merkezi bir otoritenin katılımı olmadan çalışır.|4
+D|İstemci-sunucu|Yanlış bağlantı noktasına gönderilen paketi sunucu genellikle sessizce bırakır.|Sunucu üç şey yapabilir: kabul, ret veya sessizce bırakma.|5
+Y|Mainframe ve süper bilgisayar|Mainframe bilgisayarlar esas olarak bilimsel hesaplamalar için tasarlanmıştır.|Bu tanım süper bilgisayara aittir; mainframe ticari işlem hacmi içindir.|3
+D|İnce istemci|İnce istemci bilgisayarlar uygulama kullanabilmek için bir sunucuya erişmek zorundadır.|Kendi kaynak ve uygulamaları yoktur.|3
+Y|Dizüstü riskleri|Dizüstü bilgisayarlar elektrik kesintisine karşı masaüstlerinden daha savunmasızdır.|Pil sayesinde kesintilere dayanıklıdırlar; asıl riskleri hırsızlıktır.|4
+Y|İstemci-sunucu|İstemci-sunucu mimarisi hizmet reddi (DoS) riskini ortadan kaldırır.|Tersine, sunucu DoS saldırılarına eğilimlidir.|5
+D|Kişisel bilgisayar|Kişisel bilgisayarlar tek kullanıcılı tasarlansa da ağ oluşturmak için birbirine bağlanabilir.|Kaynakta PC'nin bir diğer adı mikro bilgisayardır.|3
+D|P2P|Dijital eşler arası bir ağda her kullanıcı teorik olarak ağın sahibi ve ortağıdır.|P2P'nin temel fikri budur; blok zincir de bu yapıdadır.|4
+@q senaryo|2|Mainframe ve süper bilgisayar|3
+Bir banka, gün içinde çok yüksek hacimli ticari işlemi kesintisiz, güvenli ve gerçek zamanlı işleyecek; aynı zamanda arka plan programlarını paralel çalıştıracak bir bilgisayar arıyor. En uygun tür hangisidir?
+* Ana çatı (mainframe) bilgisayar ~ Yüksek hacimli ticari işlem, güvenlik ve güvenilirlik mainframe'in ayırt edici özelliğidir.
+- Süper bilgisayar ~ Karmaşık matematiksel hesaplama ve az sayıda uzman uygulama içindir.
+- Sunucuya bağımlı ince istemci bilgisayar ~ Kendi kaynağı olmayan bir uç cihazdır.
+- Mikro bilgisayar ~ Tek kullanıcılı kişisel bilgisayardır.
+- Mini bilgisayar ~ Kapasitesi mainframe'in altındadır.
+= Yüksek hacimli ticari işlem dendiğinde mainframe, karmaşık hesaplama dendiğinde süper bilgisayar düşünülür.
+@q denetim|3|İstemci-sunucu|5
+Bir aracı kurumun emir iletim sistemi istemci-sunucu mimarisiyle çalışıyor. Denetçi, istemci ile sunucu arasındaki verinin iletim sırasında değiştirilebildiğini tespit ediyor. Bu bulgu öncelikle hangi riske işaret eder?
+* Ortadaki adam (MITM) saldırısı ~ İletim sırasında paketlerin değiştirilmesi kaynakta bu saldırıyla birlikte anılır.
+- Hizmet reddi (DoS) saldırısı ~ DoS hizmeti durdurmayı hedefler, veriyi değiştirmeyi değil.
+- Dizüstü bilgisayarların çalınması ~ Fiziksel bir risktir; iletimle ilgisi yoktur.
+- Sunucu kapasitesinin yetersizliği ~ Performans konusudur.
+- İstemcilerin yanlış porta istek göndermesi ~ Bu durumda paket bırakılır, içeriği değişmez.
+= Aktarım sırasında araya girip veriyi değiştirme riski MITM'dir.
+@q yanlis|2|İstemci-sunucu|4
+İstemci-sunucu mimarisi hakkında aşağıdakilerden hangisi yanlıştır?
+* Sunucu ve istemciler yapı ve görev bakımından birbirine eşittir ~ Eşitlik P2P'nin özelliğidir; bu mimaride roller farklıdır.
+- Veriler tek bir yerde toplanabilir ~ Doğrudur; avantajlardandır.
+- Sunucu gelen paketi reddedebilir ~ Doğrudur; kabul, ret ve bırakma seçenekleri vardır.
+- Sunucularda genellikle her farklı türde talep için ayrı bağlantı noktaları bulunur ~ Doğrudur; veri akışı portlarla kontrol edilir.
+- Ortak uygulamalar merkezi olarak yönetilebilir ~ Doğrudur; avantajlardandır.
+= "Eş" kelimesi P2P'yi, "sunucular yönetir" ifadesi istemci-sunucuyu gösterir.
+@topic a3|1|Sunucu türleri, portlar ve e-posta güvenliği|6-11
+@t sunucu|Uygulama sunucusu|Uygulamaları barındırıp istemcilerin erişimine açan; talebi uygulamaya, cevabı istemciye ileten sunucu|6
+@t sunucu|Web sunucusu|URL ile çağrılan internet sitesi içeriğini tarayıcıya sunan sunucu|6
+@t sunucu|Veri tabanı sunucusu|VTYS'leri barındıran ve çok kaynak tükettiği için ayrı bir makinede işletilmesi gereken sunucu|6
+@t sunucu|Vekil (proxy) sunucu|İstemci ile sunucu arasında aracı olan; istekleri filtreleyen ve kaynağını potansiyel olarak maskeleyen sunucu uygulaması|9
+@t sunucu|DNS sunucusu|Alan adlarını karşılık gelen IP adreslerine çeviren sunucu|10
+@t sunucu|DHCP sunucusu|İstemcilerin IP ve diğer ağ ayarlarını dinamik olarak yapılandıran sunucu|10
+@t sunucu|FTP sunucusu|Kullanıcılar arasında dosya alışverişi sağlayan, varsayılan olarak şifreleme sunmayan sunucu|10
+@t sunucu|Atlama (jump) sunucusu|Farklı güvenlik seviyesindeki iki bölge arasında kontrollü erişim veren, sıkılaştırılmış ve sürekli izlenen cihaz|10
+@t sunucu|Kimlik doğrulama sunucusu|Uygulama veya hizmete bağlanan uç noktaların kimliğini doğrulayan ağ sunucusu|11
+@t sunucu|NTP sunucusu|Bilgisayar saatlerini UTC ile senkronize eden sunucu|11
+@t eposta|SPF|Hangi sunucuların bir alan adına e-posta gönderebileceğini DNS TXT kaydıyla belirten çerçeve|8
+@t eposta|DKIM|E-postayı özel anahtarla imzalayıp içeriğin değişmediğini de doğrulayan yöntem|8
+@t eposta|DMARC|SPF ve DKIM üzerine kurulu; alıcının ne yapacağını duyuran ve raporlama ekleyen protokol|9
+@t eposta|SMTP|Kurumsal ağlar ve internet üzerinden e-posta göndermek için kullanılan, çok az güvenlik içeren protokol|7
+@t eposta|Oltalama|Kullanıcıyı içeriğin dürüst kaynaktan geldiğine inandırarak veri ele geçirme saldırısı|7
+@l
+# Sunucular görevlerine göre ayrılır|6
+Güvenlik, performans ve yönetim kolaylığı için **uygulama ve veri tabanı sunucularının ayrı olması iyi uygulamadır**. Web sunucusu da aslında bir uygulama sunucusudur.
+- **GET:** istemci yalnızca bilgi almak ister.
+- **POST:** istemci veri gönderir ve yanıt bekler (form göndermek gibi).
+# Port tablosu|6
+| Hizmet | Port |
+| HTTP / HTTPS | 80 / 443 |
+| SMTP / güvenli SMTP | 25 / 587 |
+| POP3 | 110 |
+| DNS | 53 (TCP ve UDP) |
+| DHCP | 67 (UDP) |
+| FTP / sFTP | 20, 21 / 22 |
+! Tablo sayfa 6, 7 ve 10'a dağılmıştır. HTTP şifresiz, HTTPS şifrelidir; sFTP, SSH üzerinden çalışan güvenli sürümdür.
+# SPF, DKIM, DMARC|8
+| | Soru | Mekanizma |
+| SPF | Bu sunucu bu alan adına gönderebilir mi? | Yetkili sunucu listesi (DNS TXT) |
+| DKIM | İçerik yolda değişti mi, alan adı gerçek mi? | Özel anahtarla imza, DNS'teki ortak anahtarla doğrulama |
+| DMARC | Doğrulama geçmezse alıcı ne yapsın? | SPF + DKIM üzerine politika ve raporlama |
+- SPF, e-posta başka adrese **yönlendirilirse çalışmaz**.
+- DKIM istenmeyen postayı **doğrudan engellemez veya filtrelemez**.
+- SPF ve DMARC her alan ve alt alan için ayrı ayarlanmalı, değişiklik yönetimine uygun uygulanmalıdır.
+> Bankanın adını taklit eden sahte e-postalar artarsa DMARC raporları, alan adınız adına kimlerin posta gönderdiğini görmenizi sağlar.
+# Atlama sunucusunda denetçi neye bakar?|10
+Ağın VLAN'lara ayrılması, 2FA, güncel yazılım, **internet erişiminin kapatılması ya da en aza indirilmesi**, çalışabilecek programların kısıtlanması, ACL ve iz kayıtlarının izlenmesi. VPN daha yüksek güvenlikli bir alternatif olabilir.
+? Kaynak, kimlik doğrulama sunucusu için Windows'ta LDAP, Unix'te Centrify örneğini verir (s. 11).
+@s
+D|SPF, DKIM, DMARC|E-posta başka bir adrese yönlendirildiğinde SPF çalışmaz.|Bu yüzden DKIM ve DMARC ile birlikte kullanılması önerilir.|8
+Y|SPF, DKIM, DMARC|DKIM, istenmeyen e-postaları doğrudan engeller ve filtreler.|DKIM'in kendisi istenmeyen postayı engellemez, filtrelemez veya tanımlamaz.|9
+D|SPF, DKIM, DMARC|DKIM'de gönderici sunucu imzayı özel anahtarla oluşturur, alıcı DNS'teki ortak anahtarla doğrular.|Gövde değiştirilirse imza eşleşmez.|8
+Y|SPF, DKIM, DMARC|DMARC, SPF ve DKIM'den bağımsız çalışan ve onların yerine geçen bir protokoldür.|DMARC, SPF ve DKIM üzerine kurulmuştur.|9
+D|Sunucu ayrımı|Uygulama ve veri tabanı sunucularının ayrı olması güvenlik, performans ve yönetim açısından iyi uygulamadır.|Kaynak bu üç gerekçeyi birlikte sayar.|6
+Y|Portlar|HTTPS için 80, HTTP için 443 numaralı port kullanılır.|HTTP 80 (şifrelenmemiş), HTTPS 443 (şifreli) kullanır.|6
+Y|FTP|FTP sunucuları varsayılan olarak aktarılan dosyaları şifreler.|Varsayılan şifreleme yoktur; bu yüzden sFTP gibi güvenli sürümler kullanılır.|10
+D|Atlama sunucusu|Atlama sunucusundan internet erişimine izin verilmemeli veya erişim en alt seviyede tutulmalıdır.|Denetçinin kontrol edeceği güvenlik önlemlerindendir.|11
+D|Portlar|DNS sunucuları hem TCP hem UDP üzerinde 53 numaralı portu kullanır.|DHCP ise UDP 67'yi kullanır.|10
+Y|Web istekleri|GET isteği, istemcinin sunucuya form verisi göndermesi için kullanılır.|Veri göndermek için POST kullanılır; GET yalnızca bilgi almak içindir.|6
+@q denetim|3|Sunucu ayrımı|6
+Bir finans kuruluşunda uygulama sunucusu ile veri tabanı sunucusu aynı fiziksel sunucuda çalışmaktadır. İşlem hacmi artınca yanıt süreleri uzamıştır. Denetçinin öncelikli önerisi hangisi olmalıdır?
+* Uygulama ve veri tabanı sunucularının ayrılması ~ Kaynak bu ayrımı iyi uygulama sayar ve VTYS'nin çok kaynak tükettiğini belirtir.
+- Veri tabanı sunucusunun kaldırılıp verinin istemcilerde tutulması ~ Verinin merkezi toplanması avantajını yok eder.
+- Web trafiğinin HTTPS yerine HTTP'ye alınması ~ Şifrelemeyi kaldırmak güvenliği düşürür, kök nedeni çözmez.
+- DHCP sunucusunun devre dışı bırakılması ~ Ağ ayarlarıyla ilgilidir; sorunla ilgisi yoktur.
+- İstemci sayısının kalıcı olarak azaltılması ~ İş ihtiyacına aykırıdır ve mimari sorunu çözmez.
+= Veri tabanı sunucusu çok kaynak tüketir; diğer fonksiyonlardan ayrı işletilmelidir.
+@q senaryo|4|SPF, DKIM, DMARC|9
+Bir portföy yönetim şirketi SPF ve DKIM'i kurmuştur. Yönetim ayrıca doğrulamayı geçemeyen e-postalara alıcıların ne yapacağını duyurmak ve alan adını taklit edenler hakkında istatistik almak istiyor. Ne eklenmelidir?
+* DMARC politikası ~ Alıcıya ne yapacağını duyurur ve sahte posta istatistikleri için raporlama sağlar.
+- İkinci bir SPF TXT kaydı ~ SPF yalnızca yetkili sunucuları listeler, raporlama yapmaz.
+- Yeni bir DKIM özel anahtarı ~ İmzayı yeniler; politika ve rapor üretmez.
+- NTP sunucusu ~ Saat senkronizasyonu içindir.
+- 587 numaralı portun kapatılması ~ Güvenli SMTP portudur; istenen işlevle ilgisi yoktur.
+= Politika ve raporlama ihtiyacı DMARC'ı gösterir.
+@q karsilastirma|2|DNS ve DHCP|10
+Yeni işe başlayan personelin bilgisayarı ağa bağlandığında IP adresini kendiliğinden alıyor, ardından tarayıcıya yazılan kurum alan adı doğru sunucuya ulaşıyor. Bu iki işlemi sırasıyla hangi sunucular yapar?
+* DHCP – DNS ~ DHCP ağ ayarlarını verir, DNS alan adını IP'ye çevirir.
+- DNS – DHCP ~ Görevler ters yazılmıştır.
+- Proxy – DHCP ~ Proxy aracıdır; IP dağıtmaz.
+- DHCP – NTP ~ NTP saat senkronizasyonu yapar.
+- FTP – DNS ~ FTP dosya aktarımı içindir.
+= DHCP "adres verir", DNS "adı adrese çevirir".
+@q denetim|4|Atlama sunucusu|10
+Denetçi, DMZ'deki sunucuları yönetmek için kullanılan atlama sunucusunu inceliyor. Aşağıdaki tespitlerden hangisi bulgu olarak yazılmalıdır?
+* Yöneticilerin sunucudan internette gezinebilmesi ~ İnternet erişimine izin verilmemeli ya da en alt seviyede tutulmalıdır.
+- Bağlantıda iki faktörlü kimlik doğrulama istenmesi ~ Önerilen bir önlemdir.
+- Çalıştırılabilecek programların kısıtlanmış olması ~ Önerilen bir önlemdir.
+- Erişim denetim listesi (ACL) tanımlanmış olması ~ Önerilen bir önlemdir.
+- Şüpheli etkinlikler için iz kaydı tutulması ~ Önerilen bir önlemdir.
+= Atlama sunucusu sıkılaştırılmış olmalı ve internete kapalı tutulmalıdır.
+@topic a4|1|Fiziksel ve sanal sunucular, sanallaştırma|11-12, 21-23
+@t sanal|Sunucu sanallaştırma|Tek bir makinenin kaynaklarının bölümlere ayrılıp birden çok iş için kullanılması|22
+@t sanal|İşletim sistemi sanallaştırma|Çekirdekte gerçekleşen; Linux ve Windows ortamlarını yan yana çalıştırmaya yarayan sanallaştırma|22
+@t sanal|Veri sanallaştırma|Birden çok kaynaktan gelen veriyi bir araya getirip ihtiyaca göre dönüştürebilen sanallaştırma|22
+@t sanal|Masaüstü sanallaştırma|Yöneticinin kullanıcı ortamlarını merkezi kopyalayıp yüzlerce makineye aynı anda dağıtabildiği sanallaştırma|22
+@t sanal|Ağ fonksiyonlarını sanallaştırma (NFV)|Dizin hizmeti, dosya paylaşımı ve IP yapılandırması gibi işlevleri ayırıp ortamlara dağıtan, telekomda yaygın yöntem|22
+@t sanal|Hipervizör|Fiziksel kaynakları sanal ortamlardan ayıran ve bölen yazılım|21
+@l
+# Fiziksel ve sanal sunucu|11
+| | Fiziksel | Sanal |
+| İşletim sistemi | Tek | Her sanal makinede ayrı olabilir |
+| Kaynak | Yalnız kendisi kullanır | Fiziksel sunucuyu paylaşır |
+| Maliyet | Her görev için yeni donanım | Az kullanılanlar birleştirilerek düşer |
+Az kullanılan sanal sunucunun kaynağı yoğun olana kaydırılabilir; böylece kaynak boş kalmaz.
+# Hipervizör|21
+Sanallaştırma yazılımı **işletim sisteminin üzerine veya doğrudan donanıma** kurulur ve fiziksel kaynakları sanal ortamlardan ayırır. Sanal makine **tek bir veri dosyası** gibi davranır; bir bilgisayardan diğerine taşınabilir.
+Sanallaştırma üretici bağımlılığını azaltır ve **bulut bilişimin temelidir**.
+# Beş sanallaştırma türü|22
+**Sunucu, işletim sistemi, veri, masaüstü, ağ fonksiyonları (NFV).**
+! "Toplu yapılandırma ve güncelleme" masaüstünü, "çekirdekte gerçekleşir" işletim sistemini, "telekomünikasyon" NFV'yi işaret eder.
+# Riskler|22
+Kaynak kullanımı, aynı sunucuda farklı güvenlik seviyeleri, sanal ağlarda görünürlük, sanal cihazlardaki hassas veri ve **çevrimdışı sanal makinelerin güvenliği**. Hipervizörün kendisi de güncellenmez ve taranmazsa zafiyet yaratır.
+> Bankanın müşteri veri tabanı, başka kuruluşlarla paylaşılan bir fiziksel sunucuda tutulmamalıdır; birinin açığı diğerini etkileyebilir (s. 23).
+@s
+D|Hipervizör|Sanallaştırma yazılımı doğrudan donanımın üzerine kurulabilir.|İşletim sisteminin üzerine veya doğrudan donanıma kurulabilir.|21
+Y|Sanal sunucu|Bir fiziksel sunucudaki tüm sanal sunucular aynı işletim sistemini kullanmak zorundadır.|Her birinde ayrı bir işletim sistemi çalışabilir.|11
+D|Sanal sunucu|Sanal makine tek bir veri dosyası gibi davranır ve başka bir bilgisayara taşınabilir.|Taşınabilirlik sanallaştırmanın temel özelliklerindendir.|21
+Y|Sanallaştırma riskleri|Çevrimdışı kalan sanal makineler çalışmadıkları için güvenlik riski oluşturmaz.|Çevrimdışı makinelerin güvenliği açıkça sayılan risklerdendir.|22
+D|Sanallaştırma riskleri|Hipervizör, güncelleme ve güvenlik açığı taramasına tabi tutulmazsa zafiyet yaratabilir.|Sanallaştırma yazılımının kendisi de korunmalıdır.|22
+Y|Sanallaştırma etkisi|Sanallaştırma, işletmelerin tek bir üreticiye bağımlılığını artırmıştır.|Üretici bağımlılığını azaltmaya yardımcı olmuştur.|21
+D|Paylaşımlı kullanım|Hassas verilerin çalıştığı sanal sunucular başka kuruluşlarla aynı fiziksel sunucuda paylaşılmamalıdır.|Bir kuruluştaki açık diğerlerini etkileyebilir.|23
+Y|Sanallaştırma türleri|Masaüstü sanallaştırmada her masaüstü ayrı ayrı kurulmalı ve güncellenmelidir.|Bu, geleneksel masaüstü ortamının özelliğidir; sanalda toplu işlem yapılır.|22
+D|Sanallaştırma etkisi|Sanallaştırma bulut bilişimin temeli haline gelmiştir.|Fiziksel makinenin tam kapasitesinin kullanılmasını sağlar.|21
+@q senaryo|2|Sanallaştırma türleri|22
+Çağrı merkezinde 400 personel vardır. BS birimi, tüm çalışanların kullanıcı ortamını merkezi olarak kopyalayıp dağıtmak ve güvenlik güncellemelerini toplu yapmak istiyor. Uygun tür hangisidir?
+* Masaüstü sanallaştırma ~ Merkezi kopyalama, toplu yapılandırma ve güncelleme bu türün özelliğidir.
+- Veri sanallaştırma ~ Farklı kaynaklardan veriyi bir araya getirir.
+- Ağ fonksiyonlarını sanallaştırma ~ Dizin hizmeti ve IP yapılandırması gibi işlevleri ayırır.
+- İşletim sistemi sanallaştırma ~ Çekirdek düzeyinde farklı sistemleri yan yana çalıştırır.
+- Sunucu sanallaştırma ~ Sunucu kaynaklarını bölümlere ayırır.
+= Çok kullanıcılı ortamda toplu yönetim masaüstü sanallaştırmayla sağlanır.
+@q denetim|4|Sanallaştırma riskleri|22
+Bir banka test ortamı ile canlı müşteri veri tabanını aynı fiziksel sunucudaki iki sanal makinede çalıştırıyor. Hipervizör iki yıldır güncellenmemiş. Denetçi raporunda hangi ikili riski birlikte ele almalıdır?
+* Farklı güvenlik seviyelerinin karışması ve hipervizör zafiyeti ~ İkisi de kaynakta sayılan sanallaştırma riskleridir ve senaryoda birlikte görülür.
+- Üretici bağımlılığının artması ve soğutma maliyetinin yükselmesi ~ Sanallaştırma bunları azaltır.
+- Çevrimdışı sanal makineler ve aşırı lisans ücreti ~ Senaryoda çevrimdışı makine veya lisans bilgisi yoktur.
+- Fiziksel sunucunun tek işletim sistemi çalıştırması ve portların kapalı olması ~ Risk değildir ve senaryoyla uyuşmaz.
+- Sanal makinelerin taşınabilir olması ve kaynakların boş kalması ~ Taşınabilirlik özelliktir; boş kaynak bilgisi verilmemiştir.
+= Hipervizör de yamalanmalı, farklı güvenlik seviyeleri aynı sunucuda karıştırılmamalıdır.
+@q karsilastirma|3|Sanal sunucu|11
+Aşağıdaki karşılaştırmalardan hangisi kaynağa göre doğrudur?
+* Fiziksel sunucu kaynağını tek başına kullanır; sanal sunucular paylaşır ~ Temel fark budur.
+- Fiziksel sunucuda çok sayıda, sanal sunucuda tek işletim sistemi çalışır ~ Fiziksel sunucuda tek işletim sistemi çalışır.
+- Sanal sunucu her görev için ayrı donanım gerektirir; fiziksel sunucu gerektirmez ~ Tersi doğrudur.
+- Fiziksel sunucuda kaynaklar başka sunuculara kaydırılabilir; sanal sunucuda kaydırılamaz ~ Kaynak kaydırma sanal sunucuların avantajıdır.
+- Sanal sunucular paylaşımlı kullanıldığında ek güvenlik değerlendirmesi gerekmez ~ Güvenlik, log ve mevzuat değerlendirmesi gerekir.
+= Sanallaştırma kaynağı paylaştırır; avantajı da riski de buradan doğar.
+@topic a5|1|HSM, RFID ve donanım yönetimi|12-16
+@t cihaz|Donanım güvenlik modülü (HSM)|Kriptografik anahtarları oluşturan, saklayan ve koruyan elektronik cihaz|12
+@t cihaz|RFID|Sınırlı yarıçaptaki etiketli nesneleri radyo dalgalarıyla tanımlayan teknoloji|12
+@t cihaz|Aktif etiket|Gücünü pilden alan, daha pahalı, uzun mesafeli ve yeniden kullanılabilir etiket|12
+@t cihaz|Pasif etiket|Gücünü okuyucunun manyetik alanından çeken etiket|12
+@t cihaz|SIEM|Güvenlik bilgisi ve olay yönetimi sağlayan ürün türü (ör. Qradar, Splunk)|12
+@t cihaz|Parola kasası|Ayrıcalıklı hesap şifrelerinin saklandığı özel güvenlik ürünü (ör. Cyberark)|12
+@t rapor|Erişilebilirlik raporu|Donanımın çalıştığı ve kullanılabildiği süreleri, kesintileriyle gösteren rapor|15
+@t rapor|Donanım hata raporu|CPU, giriş/çıkış, güç ve depolama arızalarını gösteren rapor|15
+@t rapor|Varlık yönetimi raporu|İşletmedeki tüm donanımın envanterini sağlayan rapor|16
+@t rapor|Kullanım raporu|İşlemci yüzdesi, veri yolu yoğunluğu ve disk doluluğu gibi değerleri belgeleyen rapor|16
+@l
+# Özel cihazlar ve HSM|12
+Kapasite, performans ve güvenlik nedeniyle bazı servisler sunucu yerine **özel cihazlarda** çalışır: güvenlik duvarı, IDS/IPS, yük dengeleyici, SIEM, parola kasası.
+**HSM** kriptografik anahtarları oluşturur, saklar ve korur. FIPS 140 ve Common Criteria EAL4+ gibi standartlara uygun olmak zorundadır. Aynı hizmet yazılımla da alınabilir, ancak **donanım daha yüksek güvenlik** sağlar.
+> Sertifika otoritesinin kök anahtarı çalınırsa imzaladığı **tüm** sertifikalar şüpheli hale gelir. HSM bu anahtarı korur.
+# RFID|12
+| | Pasif etiket | Aktif etiket |
+| Güç | Okuyucunun manyetik alanı | Pil |
+| Maliyet / mesafe | Düşük / kısa | Yüksek / uzun |
+**Dört risk:** iş süreci, iş zekâsı (rakibin bilgiye erişmesi), gizlilik, dışsallık.
+**Üç kontrol:** idari (politika), operasyonel (günlük eylem ve fiziksel güvenlik), teknik (şifreleme, etiketin kendini imhası).
+# Önleyici ve düzeltici bakım|14
+| Önleyici | Düzeltici |
+| Arıza **çıkmadan** önce, rutin | Sorun **çıktıktan** sonra |
+Denetçi; resmî bakım planını, yönetim onayını, plana uyumu, bütçeyi aşan maliyetleri ve geçmiş kayıtları inceler. Dış personel **refakatle** çalışmalı, uzaktan erişim izinleri iş bitince geri alınmalı, gizlilik hükmü bulunmalıdır.
+# Performans izleme ve tedarik|15
+İzleme **proaktif ve süreklidir**; yalnızca rapor almak yetmez. Önce hedef ve eşik belirlenir. Tedarik ise "gerektiği zaman" değil, **yazılı plana göre**, fayda/maliyet analiziyle ve satın alma birimi üzerinden yürütülür.
+! Kesinti süresi uzunsa erişilebilirlik raporuna, arızanın türü soruluyorsa hata raporuna, kaynak ihtiyacı tahmin edilecekse kullanım raporuna bakılır.
+@s
+D|HSM|Donanım güvenlik modülü, yazılım güvenlik modülüne göre daha yüksek güvenlik sağlar.|Hizmet yazılımla da alınabilir ama donanım daha güvenlidir.|12
+Y|RFID etiketleri|Pasif RFID etiketleri gücünü pilden alır ve daha uzun mesafede çalışır.|Pil kullanan ve uzun mesafeli olan aktif etikettir.|12
+D|RFID etiketleri|RFID, optik görüş hattı olmadan birden fazla öğeyi neredeyse aynı anda okuyabilir.|Barkod ve kâğıt sistemlere göre üstünlüğü budur.|13
+Y|RFID riskleri|Rakiplerin RFID verisine yetkisiz erişmesi "iş süreci riski" olarak adlandırılır.|Bu iş zekâsı riskidir; iş süreci riski bileşenlere doğrudan saldırıdır.|13
+D|Bakım türleri|Önleyici bakım, donanımda henüz arıza çıkmadan yapılır.|Potansiyel problemlerin zamanında belirlenmesini sağlar.|14
+Y|Bakım güvenliği|Uzaktan bakım yapan dış personele verilen izinler sonraki bakım için açık bırakılmalıdır.|İş bitince izinler kesinlikle geri alınmalıdır.|15
+Y|Performans izleme|Düzenli performans raporu üretmek, performans yönetimi için tek başına yeterlidir.|Hedef belirlenmeli, raporlar yorumlanmalı ve aksiyon alınmalıdır.|15
+D|Donanım raporları|Kaynak ihtiyacının artıp azalacağı, kullanım raporlarındaki eğilimlerden tahmin edilir.|Yönetim bu eğilimleri kaynak planlaması için kullanır.|16
+Y|Donanım tedariki|Donanım tedariki, ihtiyaç ortaya çıktığı anda plansız yapılmalıdır.|"Gerektiği zaman" yaklaşımından farklı olarak yazılı planla yapılmalıdır.|16
+D|Bakım güvenliği|Bütçeyi aşan bakım maliyetleri, donanımın ömrünün dolduğunu gösterebilir.|Prosedüre uyulmadığının da göstergesi olabilir; sorgulanmalıdır.|14
+@q senaryo|3|Donanım raporları|15
+Bir aracı kurumda emir sunucusu ay içinde beklenenden uzun süre erişilemez kalmıştır. Yönetim, sunucunun kullanılabildiği ve kullanılamadığı süreleri görmek istiyor. Hangi rapor incelenmelidir?
+* Erişilebilirlik raporu ~ Çalışma ve kesinti sürelerini gösterir; uzun kesinti yetersiz kapasite veya bakım ihtiyacına işaret edebilir.
+- Varlık yönetimi raporu ~ Donanım envanterini verir.
+- Kullanım raporu ~ İşlemci ve disk kullanım oranlarını verir.
+- Donanım hata raporu ~ Arızaların türünü verir, erişilebilen süreleri değil.
+- Donanım tedarik planı ~ İzleme raporu değildir.
+= Süre ve kesinti sorusu erişilebilirlik raporuyla yanıtlanır.
+@q denetim|4|Bakım güvenliği|15
+Denetçi donanım bakım sürecini incelerken dört uygun, bir uygunsuz uygulama görüyor. Bulgu olarak yazılması gereken hangisidir?
+* Çağrılan bakım firmasıyla gizlilik anlaşması olmaması ~ Sözleşme dışı hizmette de gizlilik anlaşması imzalanmalıdır.
+- Bakım planının yönetim tarafından onaylanmış olması ~ Olması gereken budur.
+- Bakımın kritik işlem saatleri dışına planlanması ~ Olması gereken budur.
+- Dış bakım personeline kurum çalışanının eşlik etmesi ~ Uzaktan bakım dâhil refakat gerekir.
+- Uzaktan erişimde yapılan işlemlerin kaydının tutulması ~ Olması gereken budur.
+= Sözleşme olsun olmasın bakımda gizlilik güvence altına alınmalıdır.
+@q coklu|3|RFID kontrolleri|13
+RFID güvenliğinde "etiketteki verinin şifrelenmesi", "RFID politikalarının güncellenmesi" ve "okuyucuların fiziksel güvenliğinin sağlanması" sırasıyla hangi kontrol türleridir?
+* Teknik – idari – operasyonel ~ Şifreleme teknik, politika idari, günlük fiziksel güvenlik operasyoneldir.
+- İdari – teknik – operasyonel ~ Şifreleme idari değildir.
+- Operasyonel – idari – teknik ~ Şifreleme ile fiziksel güvenlik yer değiştirmiştir.
+- Teknik – operasyonel – idari ~ Politika güncellemesi idaridir.
+- İdari – operasyonel – teknik ~ Üçü de yanlış eşleşmiştir.
+= Politika idari, günlük eylem operasyonel, teknoloji teknik kontroldür.
+@topic a6|1|İşletim sistemleri ve baz konfigürasyon|17-21
+@t isletim|İşlem (process) yönetimi|MİB'in işlere tahsisi, öncelik belirleme ve işler arası zaman uyumlama işlevi|17
+@t isletim|Bellek yönetimi|RAM'in işler arasında paylaştırılması ve sanal belleğin yönetilmesi işlevi|17
+@t isletim|Aygıt yönetimi|Giriş/çıkış birimlerinin sürücüler (device driver) aracılığıyla yönetilmesi işlevi|17
+@t isletim|Güvenlik yönetimi|İşletim sisteminin gizlilik, bütünlük ve erişilebilirliğini sağlama işlevi|17
+@t isletim|Uygulama programlama arayüzü (API)|Uygulamaların donanımla etkileşmek için çağırdığı, işletim sisteminin sunduğu küçük programcıklar|17
+@t isletim|Kayıt defteri (registry)|Önemli Windows seçenek ve parametrelerinin tutulduğu, denetimde gözden geçirilmesi gereken dosyalar|20
+@t isletim|En az ayrıcalık ilkesi|Süreçlerin gerekenden fazla yetkiye sahip olmaması ve yetkinin yalnızca yeterli süre kullanılması|19
+@l
+# İşletim sistemi ne yapar?|17
+Donanımın üzerinde konuşlanır, donanımı yönetir, uygulamalara hizmet verir. **Uygulamaların donanıma doğrudan erişimi yoktur**; API'leri çağırarak hizmet alırlar.
+**Fonksiyonları:** işlem, bellek, aygıt, ağ, güvenlik ve kullanıcı arayüzü yönetimi. Arayüz iki türdür: **komut satırı (CLI)** ve **grafik arayüz**.
+| | Neyin arayüzü? |
+| İşletim sistemi | Kullanıcı ↔ donanım |
+| Çekirdek (kernel) | Donanım ↔ yazılım |
+# Yaygın sistemler|18
+- **Windows:** x86'da çalışır, birden çok üreticiye lisanslanır, uygulamalar .exe uzantılıdır. 64 bit sürüm hem 32 hem 64 bit uygulama çalıştırır; 32 bit yalnız 32 bit çalıştırır.
+- **Unix/Linux:** Unix 1960'larda doğdu. Linux Unix benzeridir, lisans ücreti yoktur ve web sunucularında yaygındır.
+- **Mac OS:** GUI tabanlı sistemlerin öncüsü sayılır, Apple donanımı içindir.
+- **Android:** çekirdeği Linux'a dayanır. **iOS:** Apple cihazları içindir.
+# Bütünlük|19
+Amaç; sistemin kendini kasıtlı/kasıtsız değişiklikten koruması, ayrıcalıklı programlara müdahale edilmemesi ve **işlem izolasyonudur**.
+| Önleyici | Tespit edici |
+| Zararlı yazılım koruması, fiziksel koruma, kimlik doğrulama, ağ güvenliği | İz kayıtları, sızma testleri, erişim haklarının gözden geçirilmesi |
+# Denetim ve baz konfigürasyon|20
+Denetçi yapılandırma dosyalarını, Windows kayıt defterini, yamaları, kullanıcı ekleme/silme prosedürünü, unutulmuş paylaşım alanlarını, **açık portları ve gerekçelerini**, gereksiz servisleri ve iz kayıtlarını inceler. Örneklemde **her yetki seviyesinden** kullanıcı bulunmalıdır.
+**CIS**, kâr amacı gütmeyen bağımsız bir kuruluştur ve sistemler için sıkılaştırılmış baz konfigürasyon önerileri yayımlar (s. 21).
+! Sızma testi ve iz kaydı **tespit edici**, kimlik doğrulama ve antivirüs **önleyici** kontroldür.
+@s
+D|İşletim sistemi|Uygulamaların donanıma doğrudan erişimi yoktur; işletim sisteminin sunduğu API'leri çağırırlar.|Bir formun diske yazılması bile bu yolla olur.|17
+Y|İşletim sistemi|Kurum içinde geliştirilen uygulamalar donanıma işletim sistemi olmadan erişebilir.|Satın alınmış ya da içeride geliştirilmiş olsun, hiçbir uygulama doğrudan erişemez.|17
+D|Çekirdek (kernel)|Bilgisayarda gerçekleştirilen tüm işlemler mutlaka çekirdek üzerinden geçer.|Çekirdek donanım ve yazılım arasındaki arayüzdür.|18
+Y|Yaygın sistemler|32 bit Windows sürümleri hem 32 hem de 64 bit uygulamaları çalıştırır.|Bunu 64 bit sürümler yapar; 32 bit yalnızca 32 bit çalıştırır.|18
+D|Yaygın sistemler|Android'in temel çekirdeği Linux'a dayanır.|Google tarafından özelleştirilmiştir.|19
+Y|Önleyici ve tespit edici kontrol|İz kayıtları ve sızma testleri önleyici kontrol olarak sınıflandırılır.|Bunlar tespit edici kontrollerdir.|19
+D|İşletim sistemi denetimi|Denetim örnekleminde her yetki seviyesinden kullanıcı bulunmalıdır.|Kullanıcı ekleme/silme sürecinin kanıtları bu örneklemde aranır.|20
+D|Baz konfigürasyon|CIS, yaygın sistemler için baz konfigürasyon önerileri yayımlayan bağımsız bir kuruluştur.|Kâr amacı gütmez.|21
+Y|İşletim sistemi denetimi|İşletim sisteminin fiziksel mi sanal mı sunucuda çalıştığı temel denetim unsurudur.|Kaynak soruda bu, gözden geçirilmesi gereken unsur olarak kabul edilmez.|47
+@q denetim|4|İşletim sistemi denetimi|20
+Denetçi, altı ay önce biten bir proje için açılan paylaşım klasörünün hâlâ 40 kişiye açık olduğunu görüyor. Kök neden olarak en doğru tespit hangisidir?
+* Geçici yetkilerin gözden geçirilmemesi ~ Kaynak bu alanların iş bitince unutulduğunu ve periyodik gözden geçirme gerektiğini vurgular.
+- İşletim sisteminin sanal sunucuda çalışması ~ Yetki sorunuyla ilgisi yoktur.
+- Kullanıcıların grafik arayüz kullanması ~ Arayüz türü yetkiyi belirlemez.
+- Açık portların gerekçelendirilmemesi ~ Ayrı bir denetim konusudur; paylaşım yetkisini açıklamaz.
+- Baz konfigürasyonun CIS'ten alınmış olması ~ Bu iyi uygulamadır.
+= Geçici yetkiler iş bitince geri alınmalı, periyodik kontrolle doğrulanmalıdır.
+@q senaryo|3|İşletim sistemi işlevleri|17
+Bir sunucuda çok sayıda program aynı anda çalışıyor. İşletim sistemi, programların gereksinim duyduğundan daha az RAM ile çalışmasını "paging" yoluyla sağlıyor. Bu, hangi fonksiyondur?
+* Bellek yönetimi ~ Sanal bellek (paging) bu fonksiyonun konusudur.
+- İşlem yönetimi ~ MİB tahsisi ve önceliklendirmeyle ilgilenir.
+- Aygıt yönetimi ~ Giriş/çıkış birimleri ve sürücülerle ilgilenir.
+- Ağ yönetimi ~ Ağ bağlantısıyla ilgilidir.
+- Kullanıcı arayüzü yönetimi ~ CLI ve grafik arayüzle ilgilidir.
+= RAM paylaşımı ve sanal bellek bellek yönetimidir; MİB paylaşımı işlem yönetimidir.
+@q karsilastirma|3|Önleyici ve tespit edici kontrol|19
+İşletim sistemi bütünlüğü için aşağıdaki kontrol ikililerinden hangisinde ilk kontrol önleyici, ikincisi tespit edicidir?
+* Kimlik doğrulama mekanizması – iz kayıtlarının alınması ~ Birincisi yetkisiz erişimi önler, ikincisi olanı ortaya çıkarır.
+- Sızma testi – erişim haklarının gözden geçirilmesi ~ İkisi de tespit edicidir.
+- Zararlı yazılım koruması – fiziksel koruma ~ İkisi de önleyicidir.
+- İz kayıtlarının alınması – ağ güvenlik önlemleri ~ Sıra terstir.
+- Fiziksel koruma – kimlik doğrulama mekanizması ~ İkisi de önleyicidir.
+= Olaydan önce engelleyen önleyici, olduktan sonra gösteren tespit edicidir.
+@topic a7|1|Veri yönetişimi, kalite ve yaşam döngüsü|23-26
+@t kalite|Kesinlik|Verinin ne kadar doğru ve güvenilir olduğu (içsel kriter)|23
+@t kalite|Nesnellik|Verinin ne ölçüde tarafsız ve önyargısız olduğu (içsel kriter)|23
+@t kalite|İnanılırlık|Verinin ne ölçüde doğru ve güvenilir olarak kabul edildiği (içsel kriter)|23
+@t kalite|İtibar|Verinin kaynağı veya içeriği açısından ne ölçüde dikkate alındığı (içsel kriter)|23
+@t kalite|Tamlık|Verinin eksik olmaması ve görev için yeterli derinlik ve genişlikte olması|24
+@t kalite|Geçerlilik|Verinin eldeki görev için ne kadar güncel olduğu|24
+@t kalite|Yeterlilik|Veri hacminin eldeki görev için ne ölçüde yeterli olduğu|24
+@t kalite|İlgililik|Verinin eldeki görev için ne ölçüde uygulanabilir ve yararlı olduğu|24
+@t kalite|Tutarlılık|Verinin sunulduğu formatın aynı kalması|24
+@t yasam|Planlama aşaması|Veri kullanımının anlaşıldığı, değerinin ve hedeflerin belirlendiği yaşam döngüsü aşaması|24
+@t yasam|Tasarım aşaması|Verinin nasıl görüneceğinin, standart ve tanımlarının belirlendiği aşama|24
+@t yasam|Geliştirme/tedarik aşaması|Kayıtların oluşturulduğu, verinin satın alındığı ve harici dosyaların yüklendiği aşama|24
+@t yasam|İzleme|Verinin güncel tutulduğu, temizlendiği ve birleştirilerek değerini koruduğu aşama|25
+@t yasam|Elden çıkarma|Verinin arşivlendiği veya imha edildiği aşama|25
+@t yasam|Veri akış şeması (DFD)|Verinin nereden gelip nereye gittiğini ve nasıl depolandığını gösteren grafiksel temsil|25
+@l
+# Veri yönetişimi|23
+Kurumsal verinin güvenliği, performansı, etkinliği, doğruluğu ve sürekliliği için kurum genelinde uygulanan çerçevedir. Rol ve sorumluluklar, **terim sözlüğü**, imha yaklaşımı, kalite stratejisi, **meta veri (veri sözlüğü)**, yedekleme, yaşam döngüsü ve arşivleme konularını kapsar.
+# Veri kalitesi (COBIT 2019)|23
+| Başlık | Kriterler |
+| İçsel | Kesinlik, nesnellik, inanılırlık, itibar |
+| Bağlamsal | İlgililik, tamlık, geçerlilik, yeterlilik, özlülük, tutarlılık, yorumlanabilirlik, anlaşılabilirlik, manipüle edilebilirlik |
+| Güvenlik/gizlilik/erişilebilirlik | Kullanılabilirlik, gizlilik |
+! Önce dört **içsel** kriteri ezberleyin (kesinlik, nesnellik, inanılırlık, itibar); kalanların çoğu bağlamsaldır.
+! Karışanlar: **kesinlik** verinin doğru *olması*, **inanılırlık** doğru *kabul edilmesidir*. **Tamlık** eksiksizlik, **yeterlilik** hacimdir.
+# Yaşam döngüsü|24
+**Planlama → Tasarım → Geliştirme/tedarik → Kullanım/işletim (saklama, paylaşma, kullanım) → İzleme → Elden çıkarma**
+> Müşteri verisinin satın alınması tedarik, veri ambarındaki mükerrer kaydın temizlenmesi izleme, saklama süresi dolan kaydın imhası elden çıkarmadır.
+# Veri akış şeması (DFD)|25
+Girdi, çıktı, akış ve depolamayı gösterir. **Süreçlerin zamanlamasını, sıralı mı paralel mi çalıştığını göstermez.**
+# Denetçi|25
+Veri kalitesi stratejik hedefleri destekliyor mu? Saklama politikasına göre kayıt, arşiv ve imha yapılıyor mu? Ağ bölümlemesi, veri kaybı önleme ve **durağan + hareketli verinin şifrelenmesi** var mı?
+? Kaynak metninde üçüncü başlığın adı madde imi hatasıyla bağlamsal listenin içinde görünür (s. 24); başlık olduğu, tanımından anlaşılır.
+@s
+D|Veri kalitesi|COBIT 2019'a göre nesnellik, içsel veri kalitesi kriteridir.|İçsel: kesinlik, nesnellik, inanılırlık, itibar.|23
+Y|Veri kalitesi|Verinin kaynağı açısından ne ölçüde dikkate alındığını "kesinlik" kriteri ifade eder.|Bu itibar kriteridir; kesinlik doğruluk ve güvenilirliktir.|23
+Y|Veri kalitesi|Tamlık, veri hacminin görev için yeterli olup olmadığını ölçer.|Hacim yeterliliktir; tamlık eksiksizlik ve derinliktir.|24
+Y|Veri akış şeması|Veri akış şemaları süreçlerin zamanlamasını göstermek için kullanılır.|DFD zamanlama bilgisi içermez.|25
+D|Veri yaşam döngüsü|Veri ambarında yinelenen kayıtların temizlenmesi izleme aşamasının faaliyetidir.|İzleme, verinin değerli kalmasını sağlar.|25
+Y|Veri yaşam döngüsü|Harici veri dosyalarının yüklenmesi, planlama aşamasında yapılır.|Bu geliştirme/tedarik aşamasının faaliyetidir.|24
+D|Veri yönetişimi|İş terimlerinin tutarlı bir sözlüğünün oluşturulması veri yönetişiminin kapsamındadır.|Veri sözlüğü ve meta veri yönetimi de kapsamdadır.|23
+D|Verinin korunması|Hem durağan hem de iletim halindeki verinin şifrelenmesi veri koruma önlemlerindendir.|Ağ bölümleme ve veri kaybı önleme sistemleriyle birlikte sayılır.|25
+@q siralama|3|Veri yaşam döngüsü|24
+Veri yaşam döngüsünün aşamaları hangi seçenekte doğru sıralanmıştır?
+* Planlama – tasarım – geliştirme/tedarik – kullanım/işletim – izleme – elden çıkarma ~ Kaynaktaki sıra budur.
+- Tasarım – planlama – geliştirme/tedarik – izleme – kullanım/işletim – elden çıkarma ~ Planlama ilk aşamadır.
+- Planlama – geliştirme/tedarik – tasarım – kullanım/işletim – izleme – elden çıkarma ~ Tasarım tedarikten önce gelir.
+- Planlama – tasarım – kullanım/işletim – geliştirme/tedarik – izleme – elden çıkarma ~ Veri edinilmeden kullanılamaz.
+- Planlama – tasarım – geliştirme/tedarik – kullanım/işletim – elden çıkarma – izleme ~ İzleme elden çıkarmadan önce gelir.
+= Planla, tasarla, edin, kullan, izle, elden çıkar.
+@q senaryo|3|Veri kalitesi|24
+Bir portföy şirketinin risk raporunda müşteri verileri doğru ve tarafsızdır. Ancak rapor üç ay önceki bakiyelere dayanmaktadır. Hangi veri kalitesi kriteri sağlanmamıştır?
+* Geçerlilik ~ Verinin eldeki görev için ne kadar güncel olduğunu ifade eder.
+- Nesnellik ~ Tarafsızlıkla ilgilidir; veri tarafsızdır.
+- Tamlık ~ Eksik veri belirtilmemiştir.
+- Özlülük ~ Verinin kısa sunulmasıyla ilgilidir.
+- Yeterlilik ~ Veri hacmiyle ilgilidir.
+= Güncel olmayan veri geçerlilik kriterini karşılamaz.
+@q denetim|4|Veri yaşam döngüsü|25
+Denetçi, saklama süresi üç yıl önce dolmuş müşteri kayıtlarının canlı sistemde durduğunu, ayrıca bu verilerin ağda şifrelenmeden aktarıldığını görüyor. En doğru değerlendirme hangisidir?
+* Elden çıkarma aşaması işletilmiyor ve hareketli veri korunmuyor ~ Saklama politikasına uygun imha/arşiv ve iletimde şifreleme beklenir.
+- Tasarım aşaması atlanmış, durağan veri korunuyor ~ Bulgu tasarımla değil imha ve iletimle ilgilidir.
+- Veri akış şeması eksik, veri kalitesi yetersiz ~ Senaryo bunlara dair kanıt içermez.
+- Planlama aşaması tekrarlanmalı, kurum genelinde ağ bölümleme ise gereksizdir ~ Ağ bölümleme önerilen bir önlemdir.
+- Veri tedarik aşaması uzamış, meta veri fazla ~ Senaryoda böyle bir bilgi yoktur.
+= Süresi dolan veri elden çıkarılmalı, veri hareket halindeyken de şifrelenmelidir.

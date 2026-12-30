@@ -1,0 +1,179 @@
+@in y1
+@q senaryo|3|Temel yetkinlik|10
+Bir şirketin hızlı teslimat becerisi müşteriye yararlı, rakiplerce zor taklit ediliyor ama yalnızca tek üründe kullanılabiliyor. Neden temel yetkinlik sayılmaz?
+* Farklı alanlara uygulanamıyor ~ Üç koşuldan biri eksiktir.
+- Müşteriye yararı bulunmuyor ~ Yarar olduğu belirtilmiştir.
+- Rakiplerden farklılaşma sağlamıyor ~ Zor taklit ediliyor.
+- Teknik bir beceri değil ~ Teknik olması aranmaz.
+- Yönetim kurulu onaylamamış ~ Koşul değildir.
+= Yararlı + farklı + başka alanlara taşınabilir.
+@in y2
+@q denetim|3|Ölçülebilir hedef|16
+Bilgi sistemleri birimi iş birimine "sunucu işlemci kullanımı %73" raporu veriyor; iş birimi bunun ne anlama geldiğini bilmiyor. En uygun öneri nedir?
+* Ölçümü iş etkisiyle anlatmak ~ Örneğin "sipariş ekranı 2 saniyede açılıyor".
+- Raporu tümüyle kaldırmak ~ Performans yine izlenmelidir.
+- Daha çok teknik gösterge eklemek ~ Anlaşılmazlığı artırır.
+- Raporu yalnız bilgi sistemlerine göndermek ~ İş birimi de görmelidir.
+- İş birimini sunucu kursuna yollamak ~ Rapor okuyucuya uydurulmalıdır.
+= Ölçüm, okuyanın dilinde olmalı.
+@in y3
+@q siralama|3|Veri mimarisi|22
+Bir şirket önce "müşteri ve sipariş" kavramlarını, sonra aralarındaki ilişki ve alanları, en son veritabanı tablolarını tasarlıyor. Modellerin sırası nedir?
+* Kavramsal → mantıksal → fiziksel ~ İş düzeyinden teknik düzeye inilir.
+- Fiziksel → mantıksal → kavramsal ~ Sıra terstir.
+- Mantıksal → kavramsal → fiziksel ~ Önce iş kavramları gelir.
+- Kavramsal → fiziksel → mantıksal ~ Tablo en sonda oluşturulur.
+- Mantıksal → fiziksel → kavramsal ~ Kavramsal ilk katmandır.
+= Kavram, mantık, tablo.
+@in y4
+@q denetim|4|Görevler ayrılığı|34
+Yazılımcı üç ay önce sistem yöneticiliğine geçmiş; eski geliştirme yetkileri duruyor ve SoD matrisi değişmemiş. Asıl bulgu nedir?
+* Görev değişikliği yetkilere yansıtılmamış ~ Matris ve erişimler güncellenmelidir.
+- Çalışanın görevi hiç değiştirilmemeliydi ~ Görev değişikliği olağandır.
+- SoD matrisi yalnız işe alımda hazırlanır ~ Görev değişince güncellenir.
+- Üç ay, yetki kaldırmak için kısa bir süredir ~ Çakışan yetki risk yaratır.
+- Yalnızca geliştirme ortamı kapatılmalıdır ~ Sorun kişinin birikmiş yetkisidir.
+= Görev değişti → yetki ve matris de değişir.
+@in y5
+@q karsilastirma|3|Risk iştahı ve kapasitesi|41
+Şirket en fazla 10 milyon TL kaybı kaldırabiliyor, yönetim ise yılda 2 milyon TL riski kabul ediyor. İki tutar sırasıyla nedir?
+* Risk kapasitesi – risk iştahı ~ Azami sınır ve kabul edilen düzey.
+- Risk iştahı – risk kapasitesi ~ Eşleşme terstir.
+- Artık risk – doğal risk ~ Kontrol öncesi/sonrası anlatılmıyor.
+- Tespit riski – kontrol riski ~ Denetim riski bileşenleridir.
+- Zafiyet – tehdit ~ Tutar değildirler.
+= Kapasite en çok taşıyabileceğin, iştah taşımayı seçtiğin.
+@in y6
+@q denetim|4|Dış kaynak|48
+Sağlayıcının hatasıyla müşteri verisi sızıyor. Müdür "Hizmet dışarıda, sorumluluk da onlarda" diyor. Doğru değerlendirme nedir?
+* Yasal sorumluluk işletmede kalır ~ İş devredilir, sorumluluk devredilmez.
+- Sözleşme varsa işletmenin sorumluluğu biter ~ Sözleşme sorumluluğu aktarmaz.
+- Sorumluluk yalnız sağlayıcının denetçisindedir ~ Denetçi yüklenmez.
+- Veri şifresizse kimse sorumlu tutulamaz ~ Sorumluluk ortadan kalkmaz.
+- Sorumluluk ancak sağlayıcı yurt dışındaysa sürer ~ Yer belirleyici değildir.
+= İşi verirsin, sorumluluğu veremezsin.
+@in y7
+@q karsilastirma|3|Denetim tarafları|56
+I. Şirketin kendi denetçisi süreçleri inceliyor. II. Şirket tedarikçisini denetliyor. III. Belgelendirme kuruluşu şirketi denetliyor. Denetimler sırasıyla nedir?
+* 1. taraf – 2. taraf – 3. taraf ~ Kendi, tedarikçi, bağımsız kuruluş.
+- 1. taraf – 3. taraf – 2. taraf ~ II ve III yer değiştirmiştir.
+- 2. taraf – 1. taraf – 3. taraf ~ I iç denetimdir.
+- 3. taraf – 2. taraf – 1. taraf ~ Sıra terstir.
+- 1. taraf – 1. taraf – 3. taraf ~ Tedarikçi denetimi iç denetim değildir.
+= Kendin 1, tedarikçin 2, bağımsız 3.
+@in y8
+@q karsilastirma|3|Kontrol sınıfları|67
+Zorunlu izin, biyometrik kapı ve güvenlik duvarı sırasıyla hangi kontrol sınıfındadır?
+* İdari – fiziksel – teknik ~ Yönetim kuralı, giriş engeli, yazılım/donanım.
+- Fiziksel – idari – teknik ~ İlk ikisi yer değiştirmiştir.
+- Teknik – fiziksel – idari ~ Zorunlu izin teknik değildir.
+- İdari – teknik – fiziksel ~ Kitap biyometrik girişi fiziksel sayar.
+- Teknik – teknik – teknik ~ Yalnız sonuncusu teknik kontroldür.
+= Kural idari, kapı fiziksel, duvar teknik.
+@in y9
+@q senaryo|3|Artık risk|74
+Bir süreçte hiçbir kontrol yok ve doğal risk "yüksek" bulunuyor. Artık risk için ne söylenir?
+* Doğal riske eşittir ~ Azaltan kontrol yoktur.
+- Sıfırdır ~ Kontrol olmadan risk düşmez.
+- Doğal riskin yarısıdır ~ Böyle bir kural yoktur.
+- Denetçinin tespit riskine eşittir ~ Farklı kavramdır.
+- Risk iştahına eşittir ~ İştah yönetimin tercihidir.
+= Kontrol yoksa artık risk = doğal risk.
+@in y10
+@q denetim|4|Kanıt|154
+Müdür "Yetkileri her ay gözden geçiriyoruz" diyor; kayıt veya örnek sunulmuyor. Denetçi ne yapmalıdır?
+* Beyanı başka kanıtla desteklemek ~ Sorgulama tek başına yetmez.
+- Müdür yetkili olduğu için kontrolü etkin saymak ~ Unvan kanıt yerine geçmez.
+- Kontrolü test etmeden olumsuz görüş vermek ~ Önce kanıt toplanmalıdır.
+- Kanıt yeterliliğine müdürün karar vermesini istemek ~ Karar denetçinindir.
+- Konuyu gelecek yılın denetimine bırakmak ~ Dönem içinde sonuçlandırılır.
+= Söz + belge + test.
+@in y11
+@q karsilastirma|3|Örnekleme türleri|80
+I. Onaysız işlem oranı aranıyor. II. Hatalı faturaların toplam tutarı tahmin ediliyor. Yöntemler nedir?
+* Öznitelik – değişken ~ "Kaç tane?" ve "Ne kadar?"
+- Değişken – öznitelik ~ Eşleşme terstir.
+- Tabakalı – öznitelik ~ I gruplama değildir.
+- Öznitelik – öznitelik ~ II tutar tahminidir.
+- Değişken – tabakalı ~ I oran sorusudur.
+= Oran öznitelik, tutar değişken.
+@in y12
+@q karsilastirma|4|Denetim görüşü|93
+I. Önemli eksiklik kurumun geneline yayılmış. II. Yeterli kanıt toplanamamış ve etkisi yaygın. Görüşler nedir?
+* Olumsuz – görüş bildirmekten kaçınma ~ Yaygın eksiklik ve yaygın kanıt yokluğu.
+- Görüş bildirmekten kaçınma – olumsuz ~ Eşleşme terstir.
+- Şartlı – olumlu ~ İki durum da yaygındır.
+- Olumsuz – olumsuz ~ II'de kanıt yoktur.
+- Olumlu – şartlı ~ İkisi de uygun değildir.
+= Kanıt var, durum kötü: olumsuz. Kanıt yok: kaçınma.
+@in y13
+@q senaryo|3|Bağımsızlık|107
+Denetçi, son raporunu verdiği müşteride altı ay sonra müdür olmak istiyor. Sonuç nedir?
+* İki yıl dolmadığı için olmaz ~ Son rapordan sonra iki yıl geçmelidir.
+- Altı ay geçtiği için mümkündür ~ Süre altı ay değildir.
+- Bir yıl dolunca mümkün olur ~ Süre bir yıl değildir.
+- Müşteri onaylarsa hemen başlayabilir ~ Onay süreyi kaldırmaz.
+- Hiçbir zaman bu müşteride çalışamaz ~ Yasak sürelidir.
+= Müşteriye geçiş: son rapor + 2 yıl.
+@in y14
+@q denetim|3|Politika onayı|117
+Bilgi güvenliği politikasını ağ ekibi yazmış, ağ müdürü onaylamış ve yürürlüğe koymuş. Eksik olan nedir?
+* Üst yönetim onayı ~ Politikayı yönetim kurulu veya üst yönetim onaylar.
+- Politikanın ağ ekibince hazırlanması ~ Hazırlığa teknik ekip katılabilir.
+- Politikanın yazılı olması ~ Yazılı olması doğrudur.
+- Kurulun politikayı önceden onaylaması ~ Böyle bir onay aranmaz.
+- Politikanın dış denetçiye yazdırılması ~ Denetçi bağımsız kalmalıdır.
+= Politika yukarıdan onaylanır.
+@q senaryo|3|Bilgi güvenliği sorumlusu|118
+Aday üç yıl bilgi güvenliği deneyimine sahip. Tebliğe göre bilgi güvenliği sorumlusu olabilir mi?
+* Hayır, en az beş yıl gerekir ~ Üç yıl yeterli değildir.
+- Evet, üç yıl yeterlidir ~ Alt sınır beş yıldır.
+- Evet, deneyim aranmaz ~ Deneyim şartı vardır.
+- Hayır, en az on yıl gerekir ~ On yıl başdenetçi içindir.
+- Hayır, en az yedi yıl gerekir ~ Tebliğ beş yıl arar.
+= Bilgi güvenliği sorumlusu: 5 yıl.
+@in y15
+@q denetim|3|Yetki iptali|123
+Bir çalışan 1 Haziran'da ayrılıyor. Hesabı, 15 Aralık'taki yıllık yetki incelemesinde kapatılıyor. Bulgu nedir?
+* Yetki ivedilikle kaldırılmamıştır ~ Görevi biten kişinin yetkisi hemen iptal edilir.
+- Yıllık inceleme yapıldığı için sorun yoktur ~ İnceleme gecikmeyi haklı çıkarmaz.
+- Hesap silinmeyip yalnızca yeniden adlandırılmalıydı ~ Erişim kapatılmalıdır.
+- Yıllık inceleme ayrılan çalışanları kapsamaz ~ Tüm yetkiler incelenir.
+- Hesabı çalışanın kendisi kapatmalıydı ~ Sorumluluk kurumdadır.
+= Ayrıldı → hemen kapat; yıllık inceleme ikinci güvencedir.
+@in y16
+@q karsilastirma|4|Eksiklik türü|143
+I. Yedek alma kuralı hiç kurulmamış. II. Kural doğru yazılmış ama aylardır uygulanmıyor. Eksiklikler nedir?
+* Tasarım – işletim ~ Yokluk tasarım, uygulanmama işletimdir.
+- İşletim – tasarım ~ Eşleşme terstir.
+- Tasarım – tasarım ~ II'nin tasarımı doğrudur.
+- İşletim – işletim ~ I'de kontrol kurulmamıştır.
+- Kabul edilen risk – tasarım ~ I için kabul kararı yoktur.
+= Yoksa tasarım, var ama çalışmıyorsa işletim.
+@in y17
+@q denetim|3|Raporun gizliliği|162
+Banka, olumlu bilgi sistemleri denetim raporunu reklamında kullanmak istiyor. Doğru yanıt nedir?
+* Kullanamaz; rapor gizlidir ~ Reklam amacıyla açıklanamaz.
+- Görüş olumluysa kullanabilir ~ Görüşün türü kuralı değiştirmez.
+- Denetçi izin verirse kullanabilir ~ İzin yasağı kaldırmaz.
+- Yalnızca özetini kullanabilir ~ Reklam amacı yine yasaktır.
+- Bir yıl sonra kullanabilir ~ Süreyle serbest kalmaz.
+= Banka BS denetim raporu reklam malzemesi değildir.
+@in y18
+@q karsilastirma|3|Çerçeve seçimi|177
+I. BT hizmetlerini yaşam döngüsüyle yönetmek. II. Bilgi güvenliği yönetim sistemi kurmak. III. BS denetimini standartla yürütmek. Çerçeveler nedir?
+* ITIL – ISO 27001 – ITAF ~ Hizmet, güvenlik, denetim.
+- ISO 27001 – ITIL – ITAF ~ I ve II yer değiştirmiştir.
+- ITAF – COSO – ITIL ~ Hiçbiri uyuşmaz.
+- COSO – ISO 27001 – COBIT ~ I ve III uyuşmaz.
+- ITIL – ITAF – ISO 27001 ~ II ve III yer değiştirmiştir.
+= Hizmet ITIL, güvenlik 27001, denetim ITAF.
+@in y19
+@q senaryo|3|Etik tehditler|192
+Müşteri "Bu bulguyu rapordan çıkarmazsanız sözleşmeyi bitiririz" diyor. Denetçi hangi tehditle karşı karşıyadır?
+* Yıldırma ~ Baskı ile karar değiştirilmek isteniyor.
+- Yakınlık ~ Kişisel ilişki anlatılmıyor.
+- Kendi kendini denetleme ~ Denetçi kendi işini incelemiyor.
+- Taraf tutma ~ Müşterinin savunuculuğu söz konusu değildir.
+- Makul güvence ~ Tehdit türü değildir.
+= Baskı varsa yıldırma tehdidi.

@@ -1,0 +1,467 @@
+@topic c1|3|Süreklilik kavramları ve standartlar|104-107
+@t sureklilik|Bilgi sistemleri sürekliliği|BS süreçlerinde kesinti olduğunda kabul edilebilir seviyede devamlılık için müdahale planlama yetkinliği|104
+@t sureklilik|İş sürekliliği|Kesintiden sonra ürün ve hizmetleri önceden belirlenmiş kabul edilebilir seviyede sunmaya devam etme yeteneği|104
+@t sureklilik|İş sürekliliği planı|Olay, kesinti veya felaket anında kullanılmak üzere geliştirilmiş politika ve prosedürler bütünü|105
+@t sureklilik|İş sürekliliği yönetimi|Tehditlerin kritik süreçlere etkisini belirleyen ve kayıpları önlemeyi amaçlayan bütünsel yönetim süreci|105
+@t standart|TS ISO 22301|İş sürekliliği yönetim sistemi gereksinimlerini belirleyen ve PUKÖ modelini uygulayan standart|105
+@t standart|COBIT DS4|BT hizmet kesintilerinin olasılığını ve etkisini azaltmak için 10 kontrol hedefi içeren bölüm|106
+@t standart|ITSCM|ITIL'ın, felaket riskini kabul edilebilir düzeye indirip minimum hizmet düzeyini hedefleyen süreci|107
+@t standart|TS ISO 31000|Risk yönetimi standardı; tanımlama, analiz ve irdeleme aşamalarını içerir|113
+@l
+# Temel kavramlar|104
+**BS sürekliliği**, iş sürekliliğinin bilgi sistemlerine yönelik kısmı ve genel stratejinin **önemli bir bileşenidir**. Amacı, felaketten sonra altyapı ve hizmeti **en uygun zaman ve maliyetle** geri yüklemektir.
+| Kavram | Ne? |
+| İş sürekliliği | Yetenek |
+| İş sürekliliği planı | Politika ve prosedürler |
+| İş sürekliliği yönetimi | Süreç (sürekli) |
+! İş sürekliliği yönetimi **başı ve sonu olan bir proje değildir**; kurum kültürünün parçası olmalıdır (s. 105).
+**Görünmez faydalar:** itibar artışı, küçük kesintilerde hızlı aksiyon, düşük iş kesintisi **sigorta primi**.
+# ISO 22301|105
+ISO 2012'de yayımladı; TSE **2013**'te TS ISO 22301 olarak kabul etti. **PUKÖ** modelini kullanır:
+| Aşama | Yapılacak iş |
+| Planla | Politika, amaç, hedef, süreçleri belirle |
+| Uygula | Politikayı ve süreçleri yürüt |
+| Kontrol et | Performansı izle, yönetime raporla |
+| Önlem al | Düzeltici faaliyet, iyileştirme |
+# COBIT DS4 ve ITIL ITSCM|106
+**COBIT** (ITGI): DS4 bölümünde **10 kontrol hedefi** vardır (çerçeve, planlar, kritik kaynaklar, bakım, test, eğitim, dağıtım, kurtarma, tesis dışı yedekleme, kurtarma sonrası gözden geçirme).
+**ITSCM** (ITIL): riski kabul edilebilir düzeye indirir, **minimum hizmet düzeyini** hedefler, iş sürekliliğini destekler.
+? Kaynak burada COBIT'in eski sürümündeki DS4 bölümünü anlatır; veri kalitesinde ise COBIT 2019'a atıf yapar (s. 23).
+@s
+D|BS sürekliliği|BS sürekliliği, işletmenin genel iş sürekliliği stratejisinin bir bileşenidir.|Genel stratejiyi destekler.|104
+Y|İş sürekliliği yönetimi|İş sürekliliği yönetimi, başı ve sonu olan bir proje olarak yürütülmelidir.|Kurum kültürünün parçası haline getirilmelidir.|105
+D|Standartlar|TS ISO 22301, Planla-Uygula-Kontrol et-Önlem al modelini uygular.|Diğer ISO standartları gibi.|106
+Y|Standartlar|COBIT DS4 bölümünde 4 kontrol hedefi bulunur.|10 kontrol hedefi vardır.|106
+D|Standartlar|ITSCM, hizmet sağlayıcının minimum hizmet düzeyini sağlayabilmesini hedefler.|ITIL hizmet sunumunun bileşenidir.|107
+Y|Görünmez faydalar|İş sürekliliği planı bulunan işletmelerin iş kesintisi sigorta primleri artar.|Primleri azaltabilir.|105
+Y|BS sürekliliği|BS sürekliliğinin amacı, maliyete bakılmaksızın en hızlı geri yüklemeyi sağlamaktır.|En uygun zaman ve maliyet sınırları içinde geri yükleme hedeflenir.|104
+D|Standartlar|ISO 22301 uluslararası standart olarak 2012'de yayımlanmıştır.|TSE tarafından 2013'te Türk standardı kabul edilmiştir.|105
+@q coklu|3|Standartlar|106
+"BT Süreklilik Planı Testi" ve "Tesis Dışı Yedekleme" başlıklarını kontrol hedefi olarak içeren düzenleme hangisidir?
+* COBIT – DS4 ~ DS4.5 ve DS4.9 bu başlıkları taşır.
+- ITIL – ITSCM ~ Süreç tanımlar, DS4 kontrol hedefleri COBIT'e aittir.
+- TS ISO 22301 ~ Yönetim sistemi gereksinimlerini belirler.
+- TS ISO 31000 ~ Risk yönetimi standardıdır.
+- CSA – CCM ~ Bulut kontrol matrisidir.
+= DS4 ve 10 kontrol hedefi COBIT'i gösterir.
+@q denetim|4|İş sürekliliği yönetimi|105
+Bir işletme üç yıl önce iş sürekliliği projesini "tamamladı" ve proje ekibini dağıttı. O tarihten beri plan güncellenmedi. Denetçinin temel eleştirisi ne olmalıdır?
+* Sürecin tek seferlik proje sayılması ~ İş sürekliliği yaşam döngüsü sürecidir.
+- Projenin dış danışmana yaptırılmamış olması ~ Zorunluluk değildir.
+- Planın PUKÖ yerine ITIL'a dayanması ~ Senaryoda böyle bir bilgi yoktur.
+- Planın kâğıda basılmış olması ~ Yazılı olması gerekir.
+- Proje süresinin üç yıldan kısa tutulması ~ Sorun süre değil, sürekliliktir.
+= İş sürekliliği biten bir proje değil, dönen bir döngüdür.
+@topic c2|3|Felaket türleri ve felaket kurtarma|107-108
+@t felaket|Felaket|Kritik iş süreçlerinin belirsiz süreyle işletilememesine yol açan ani ve planlanmamış olay|107
+@t felaket|Doğal afet|Büyük ölçekli jeolojik veya meteorolojik değişikliklerin neden olduğu olay|107
+@t felaket|Teknolojik afet|Teknolojinin yanlış, dikkatsiz veya kasti kullanımından kaynaklanan afet (ör. baraj arızası)|107
+@t felaket|İnsan kaynaklı afet|İhmalkâr, kasıtlı veya suç teşkil eden davranışlarla tetiklenen afet (ör. hacker saldırısı)|107
+@t felaket|Felaket kurtarma|Olayın ani etkisiyle ilgilenen, sistemleri tekrar işler hale getirmeye odaklanan çalışma|108
+@l
+# Üç felaket kategorisi|107
+| Doğal | Teknolojik | İnsan kaynaklı |
+| Deprem, sel, volkan | Havacılık kazası, baraj arızası, zehirli atık, nükleer radyasyon | Terör, hacker saldırısı, virüs, ihmal |
+**Pandemi**, etkisi ölçek ve süre bakımından diğerlerinden farklı olduğu için planlaması çok daha zordur (s. 108).
+! Hacker saldırısı ve virüs "teknolojik" değil, **insan kaynaklı** sayılır.
+# Felaketin etkileri|108
+Olumsuz **söylentiler**, ekonomik ve fiziki sonuçlardan daha maliyetli olabilir. Bankacılık, finans, sağlık, enerji gibi toplumu etkileyen işletmelerin **halkla ilişkiler protokolü** olmalıdır.
+# Felaket kurtarma ve iş sürekliliği|108
+| | Felaket kurtarma (FK) | İş sürekliliği (İS) |
+| Kapsam | Dar: sistemler, veri | Geniş: süreç, insan, ortak, tedarikçi |
+| Soru | Felakete nasıl **müdahale** edilir? | Felaket **boyunca** nasıl çalışılır? |
+| İlişki | İş sürekliliğinin **parçası** | Kapsayan |
+> Yanan veri merkezinin yerine yedek merkezi açmak FK'dır. Bu sırada şubelerin manuel fişle işlem yapabilmesi İS'dir.
+@s
+D|FK ve İS|Felaket kurtarma, iş sürekliliğinin bir parçasıdır.|Bir olayın ani etkisiyle ilgilenir.|108
+Y|FK ve İS|Felaket kurtarma planı insan gücü, ortaklar ve tedarikçiler dâhil işin tüm yönlerini kapsar.|Bu iş sürekliliği planının kapsamıdır.|108
+Y|Felaket türleri|Hacker saldırıları ve virüsler doğal afet kategorisindedir.|İnsan kaynaklı afetlerdir.|107
+D|Felaket türleri|Baraj arızaları ve endüstriyel kirlilik teknolojik afet örnekleridir.|Havacılık ve demiryolu kazaları da öyledir.|107
+D|Pandemi|Pandeminin etkisini belirlemek, ölçek ve süre farkı nedeniyle diğer felaketlerden zordur.|Planlamada ayrıca ele alınmalıdır.|108
+Y|İtibar|Felakette en maliyetli sonuç her zaman fiziki hasardır.|Olumsuz söylentiler ve itibar kaybı daha maliyetli olabilir.|108
+D|İtibar|Toplumu etkileyebilecek işletmelerin halkla ilişkiler protokolü olmalıdır.|Bankacılık ve finans açıkça sayılır.|108
+Y|FK ve İS|İş sürekliliği yalnızca sistemlerin tekrar çevrimiçi yapılmasına odaklanır.|Bu dar odak felaket kurtarmaya aittir.|108
+@q karsilastirma|3|FK ve İS|108
+Bir banka; (1) çöken sunucularını ikincil merkezde açacak adımları ve (2) bu sırada müşterilere hizmetin alternatif yollarla nasıl süreceğini yazıyor. Bu belgeler sırasıyla nedir?
+* Felaket kurtarma planı – iş sürekliliği planı ~ Birincisi sistemlere müdahale, ikincisi faaliyetin sürmesidir.
+- İş sürekliliği planı – felaket kurtarma planı ~ Kapsamlar ters yazılmıştır.
+- İş etki analizi – risk değerlendirmesi ~ Bunlar plan öncesi analizlerdir.
+- Risk değerlendirmesi – felaket kurtarma planı ~ İlk belge risk listesi değildir.
+- Politika – iş etki analizi ~ Politika nasıl yapılacağını belirtmez.
+= Sistemi kaldırmak FK, işi ayakta tutmak İS.
+@q senaryo|2|Felaket türleri|107
+Aşağıdaki olaylardan hangisi kaynağın sınıflandırmasına göre teknolojik afettir?
+* Yakın tesisteki zehirli atık kazası ~ Teknolojinin kullanımından doğan afetlerdendir.
+- Bölgede yaşanan heyelan ~ Doğal afettir.
+- Sisteme bulaştırılan virüs ~ İnsan kaynaklıdır.
+- Şirket merkezine yönelik terör saldırısı ~ İnsan kaynaklıdır.
+- Uzun süren aşırı soğuk ~ Doğal afettir.
+= Kaza ve endüstriyel olay teknolojik, saldırı insan kaynaklıdır.
+@topic c3|3|İş etki analizi, RTO, RPO ve MTPoD|108-111, 118-120
+@t kurtarma|İş etki analizi|Kritik süreçleri ve bu süreçlerdeki kesintinin olası etkisini belirleme süreci|108
+@t kurtarma|Kritiklik analizi|Süreçlere potansiyel risklerine göre önem derecesi atama süreci|109
+@t kurtarma|RTO|Kesintiye uğrayan kritik sistemlerin yeniden çalıştırılması için hedeflenen süre|109
+@t kurtarma|RPO|Kabul edilebilir veri kaybını, geriye dönük zaman noktası olarak ifade eden hedef|110
+@t kurtarma|WRT|Kurtarılan sistemlerin ve veri bütünlüğünün doğrulanıp işe hazır hale getirilmesi için gereken süre|110
+@t kurtarma|MTPoD|İşletmenin süreç yokluğuna dayanabileceği en uzun süre (RTO + WRT)|109
+@t kurtarma|Kesinti penceresi|Felaket anından geri yüklemeye kadar beklenebilecek, sonrasında kayıpların karşılanamayacağı süre|126
+@t kurtarma|SDO|Normal süreçler dönene kadar alternatif modda ulaşılacak minimum hizmet düzeyi|126
+@t kurtarma|MAO|Alternatif modda çalışmanın desteklenebileceği en uzun süre; MTPoD ile eş kullanılır|126
+@t veritop|Anket|Kişilerin bağımsız doldurduğu, uygun maliyetli yazılı veri toplama yöntemi|119
+@t veritop|Çalıştay|Farklı görüşleri paylaşıp fikir birliği arama imkânı veren veri toplama yöntemi|119
+@t veritop|Kişisel görüşme|Ek soru sorulabilen, bire bir ve ayrıntılı veri toplama yöntemi|119
+@t veritop|Fiziksel inceleme|İş biriminin çalışma ortamını yerinde gözlemeye dayanan veri toplama yöntemi|119
+@l
+# İş etki analizi (İEA)|108
+İş sürekliliği planının **en önemli adımıdır**. **Üst yönetim desteğiyle başlar, sonuçları üst yönetim onaylar.**
+Etki türleri: **yasal, finansal, itibar, müşteri ilişkileri** (s. 109).
+**Kritiklik analizi** süreçlere kritiklik derecesi verir. Kritiklik arttıkça tahammül süresi **kısalır**.
+# Zaman çizgisi|110
+**RPO ← felaket anı → RTO → WRT**
+- **RPO:** felaketten **geriye** bakar; ne kadar veri kaybedebiliriz?
+- **RTO:** felaketten **ileriye** bakar; sistem ne zaman ayağa kalkar? (İş süreçleri henüz hazır değildir.)
+- **WRT:** sistem açıldıktan sonra doğrulama ve biriken işlerin girilmesi.
+- **MTPoD = RTO + WRT**
+! RTO kısaldıkça kurtarma maliyeti **artar** (ters ilişki). RPO sıfıra yakınsa veri yansıtma, RTO sıfıra yakınsa sıcak site gerekir (s. 126).
+> Banka ödeme sistemi: RPO ≈ 0, RTO ≈ 0. İşe alım sistemi: günlerce dayanılabilir.
+# Üç örnek|110
+| Durum | Sonuç |
+| CPU 2 saatte değişti, veri kaybı yok | RTO 2 saat, RPO 0 |
+| 6 saatte bir anlık görüntü | RPO 6 saat |
+| Günde iki yedek | RPO 12 saat |
+? Kaynak s. 111'de veri tabanı örneğinde dizinleri yeniden kurmayı (10 saat) WRT sayıp RTO'ya dâhil eder ("22-24 saat"). Bu, MTPoD = RTO + WRT formülüyle tam örtüşmez. Hesap sorusunda formülü kullanın.
+# İEA'nın yedi adımı|118
+1. Kapsam
+2. Hazırlık
+3. Veri toplama
+4. Toplama sonrası faaliyetler
+5. Veri işleme
+6. Veri kontrolü
+7. Nihai rapor
+**İşletme yöneticileri süreçleri önceliklendirmemelidir**; bunu iş sürekliliği sorumlusu, tüm birimlerin katılımıyla yapar (s. 119).
+Yöntemler: anket (ucuz), çalıştay (fikir birliği), kişisel görüşme (derin), fiziksel inceleme (inceleyenin süreci bilmeme riski).
+Raporda süreçler **MTPoD'ye göre** gruplanır (s. 120).
+@s
+D|RTO, RPO, WRT|MTPoD, RTO ile WRT'nin toplamıdır.|RPO bu toplama girmez; veri kaybını ölçer.|109
+Y|RTO, RPO, WRT|RTO sona erdiğinde işletmenin süreçleri tamamen normale dönmüş olur.|Sistemler çalışır ama WRT boyunca doğrulama ve biriken işler tamamlanır.|110
+D|RTO ve maliyet|RTO kısaldıkça kurtarma maliyeti artar.|Aralarında ters ilişki vardır.|110
+Y|RTO, RPO, WRT|RPO, sistemlerin ne kadar sürede yeniden çalışacağını gösterir.|Bu RTO'dur; RPO kabul edilebilir veri kaybını gösterir.|110
+D|Kritiklik|Sürecin kritikliği arttıkça tahammül edilebilir kesinti süresinin kısalması beklenir.|Ödeme sistemi ile işe alım süreci karşılaştırılır.|109
+Y|İEA yürütme|İş etki analizinde süreçleri önceliklendirme işini işletme yöneticileri tek başına yapmalıdır.|Tüm düzeylerin katılımıyla iş sürekliliği sorumlusu yapar.|119
+D|İEA yürütme|İş etki analizinin sonuçları üst yönetim tarafından onaylanmalıdır.|Analiz üst yönetim desteğiyle başlatılır.|108
+Y|İEA yöntemleri|Çalıştay, zaman ve kaynak açısından en düşük maliyetli veri toplama yöntemidir.|Uygun maliyetli olan ankettir; çalıştay maliyeti artırabilir.|119
+D|RPO ve teknoloji|RPO, verileri yedeklemek ve kurtarmak için kullanılan teknolojiyi doğrudan etkiler.|RPO düşükse veri yansıtma gerekir.|125
+Y|İEA raporu|İş etki analizi raporunda kritik süreçler gelirlerine göre gruplandırılır.|Kritiklik sırasına, yani MTPoD'ye göre gruplandırılır.|120
+@q senaryo|3|RTO, RPO, WRT|110
+Saat 14.00'te çekirdek sistem çöktü. Son yedek 12.00'de alınmıştı. Sistem 17.00'de açıldı, eksik kayıtların girilmesi ve doğrulama 19.00'da bitti. Gerçekleşen veri kaybı penceresi, kurtarma süresi ve iş kurtarma süresi sırasıyla nedir?
+* 2 saat – 3 saat – 2 saat ~ 12-14 arası veri kaybı, 14-17 kurtarma, 17-19 iş kurtarmadır.
+- 3 saat – 2 saat – 2 saat ~ Veri kaybı ile kurtarma süresi karıştırılmıştır.
+- 2 saat – 5 saat – 2 saat ~ 5 saat toplam kesintidir.
+- 2 saat – 3 saat – 5 saat ~ 5 saat RTO + WRT toplamıdır.
+- 5 saat – 3 saat – 2 saat ~ Veri kaybı 12.00-14.00 arasıdır.
+= Geriye bak: RPO. İleriye bak: önce RTO, sonra WRT.
+@q coklu|4|RPO ve teknoloji|126
+Bir aracı kurum, emir sisteminde ne veri kaybına ne kesintiye tahammül edebiliyor. En uygun kombinasyon hangisidir?
+* Veri yansıtma ve sıcak site ~ RPO ≈ 0 için yansıtma, RTO ≈ 0 için sıcak site gerekir.
+- Haftalık tam yedek ve sıcak site ~ RPO bir haftaya çıkar.
+- Veri yansıtma ve soğuk site ~ Soğuk sitede donanım yoktur, RTO uzar.
+- Günlük artımlı yedek ve ılık site ~ RPO bir güne yakındır; ılık site tam donanımlı değildir.
+- Karşılıklı anlaşma ve kâğıt kayıt ~ Kesintisizlik sağlamaz.
+= Düşük RPO yansıtma, düşük RTO hazır site ister; ikisi de maliyeti artırır.
+@q siralama|3|RTO, RPO, WRT|110
+Son yedekten normale dönüşe kadar geçen dönemler zaman çizgisinde hangi sırayla yer alır?
+* RPO – felaket anı – RTO – WRT ~ Şekil 7'deki sıra budur.
+- RTO – felaket anı – RPO – WRT ~ RPO felaketten öncedir.
+- Felaket anı – RPO – RTO – WRT ~ RPO felaketten geriye doğru ölçülür.
+- RPO – felaket anı – WRT – RTO ~ Önce sistem kurtarılır, sonra iş.
+- WRT – RPO – felaket anı – RTO ~ WRT en sondadır.
+= Yedek → felaket → sistem ayakta → iş normale döndü.
+@q denetim|4|İEA yürütme|119
+Bir işletmede kritik süreçler listesini genel müdür yardımcısı tek başına hazırlamış, birimlerden görüş alınmamıştır. Liste önceki yılın sonuçlarıyla da karşılaştırılmamıştır. En doğru denetim tespiti hangisidir?
+* Birim katılımı ve veri kontrolü eksik kalmıştır ~ Önceliklendirme tüm birimlerin katılımıyla yapılır, sonuçlar öncekiyle karşılaştırılır.
+- Liste üst yönetimden geldiği için kritiklik analizi tamamlanmıştır ~ Üst yönetim onaylar, tek başına hazırlamaz.
+- Analizin yalnızca BS birimince yapılması gerekirdi ~ Tüm iş birimleri katılmalıdır.
+- Risk değerlendirmesi yapıldıysa iş etki analizi gereksizdir ~ İEA risk değerlendirmesinden önce gelir.
+- Karşılaştırma yalnız ilk yılda yapılmalıdır ~ Varsa önceki incelemelerle karşılaştırılır.
+= Yönetim destekler ve onaylar; önceliği birimlerin katılımı belirler.
+@topic c4|3|Risk değerlendirmesi ve risk yanıtı|111-115, 120-122
+@t riskyanit|Risk kabulü|Olası kaybın, önlem maliyetinden büyük olmadığı veya tolerans içinde kaldığı durumda seçilen strateji|114
+@t riskyanit|Riskten kaçınma|Riski doğuran sistem veya sürecin tamamen ortadan kaldırılması|114
+@t riskyanit|Risk transferi|Zararın sigorta veya sözleşmeyle üçüncü tarafa kaydırılması ya da paylaşılması|114
+@t riskyanit|Risk azaltma|Zararı hafifletmek için önleyici eylem planlarının uygulanması|114
+@t riskadim|Risk tanımlama|Riskleri bulma, tanıma ve kaydetme süreci|113
+@t riskadim|Risk analizi|Olasılık ile etkinin çarpılarak riske seviye değeri atanması|113
+@t riskadim|Risk irdelemesi|Tahmini riskin belirlenmiş kriterlerle karşılaştırılıp öneminin belirlenmesi|113
+@t riskadim|Nicel analiz|Etkinin sayısal değerlerle karşılaştırıldığı analiz|121
+@t riskadim|Nitel analiz|Olasılık ve etkinin "yüksek", "düşük" gibi ifadelerle değerlendirildiği analiz|121
+@t risktur|Fiziksel risk|İşletmenin kendisinin veya varlıklarının korunamaması riski|111
+@t risktur|Uyum riski|Yasa, mevzuat ve standartlara uyulmamasından doğan risk|111
+@t risktur|İtibar riski|Paydaş veya kamunun işletmeye güveninin azalması riski|111
+@t risktur|Çalışan riski|Yetişmiş personelin varlığı ve elverişliliğiyle ilgili risk|111
+@t risktur|Biyolojik risk|İnsan veya hayvan hastalıklarından doğan risk|112
+@l
+# Risk nedir?|111
+"Belirsizliğin hedefler üzerindeki etkisi." **Risk = Olasılık × Etki**
+> A makinesi: 0,01 × 200.000 TL = 2.000. B makinesi: 0,02 × 50.000 TL = 1.000. B daha **sık** arızalanır ama A daha **risklidir**.
+# Risk değerlendirmesi üç aşamadır (ISO 31000)|113
+**Tanımlama → Analiz → İrdeleme**, ardından yanıt.
+| Aşama | Sorusu |
+| Tanımlama | Hangi riskler var? (çözmez, saptar) |
+| Analiz | Olasılık × etki kaç? |
+| İrdeleme | Kritere göre kabul edilebilir mi? |
+# Nitel ve nicel analiz|121
+| Nicel | Nitel |
+| Sayısal, daha spesifik | Sözel, gözleme dayalı |
+| Ayrıntılı ve doğru veri ister | Potansiyeli daha iyi tanımlar |
+Hiçbiri diğerinden **üstün değildir**.
+# Dört yanıt stratejisi|122
+| Durum | Strateji |
+| Etki minimum, olasılık çok düşük | Kabul |
+| Etki düşük, olasılık yüksek | Azaltma |
+| Etki paylaşılmak isteniyor | Transfer |
+| Etki **ve** olasılık yüksek | Kaçınma |
+! Sel bölgesinde bariyer koymak **azaltmadır**; **kaçınma** o bölgeden taşınmaktır. Sigorta dolaylı maliyeti (kayıp müşteri) karşılamaz.
+! Kabul **bilinçsiz** de olabilir: risk tanınmadığında (s. 114). Nihai kabul kararı **işletme yönetimindedir**.
+# İEA ve risk ilişkisi|114
+**Önce İEA**, sonra risk değerlendirmesi. İEA çıktıları risk değerlendirmesinin en önemli **girdisidir**. Strateji için ikisi de şarttır.
+En zor tehdit: **etkisi yüksek, olasılığı düşük** olanlar (s. 112). Felaket, doğasına değil **etkisine** göre analiz edilir. Risk değerlendirmesi en az **yılda bir** gözden geçirilir (s. 120).
+**Boşluk analizi (s. 112):** gereken planlar ile mevcut planın karşılaştırılması.
+? Kaynak s. 111'de risk tanımını "ISO 30001"e dayandırır, s. 113'te ise "ISO 31000" yazar. Risk yönetimi standardı ISO 31000'dir.
+@s
+D|İEA ve risk ilişkisi|İş etki analizi, genellikle risk değerlendirmesinden önce yapılır.|Çıktıları risk değerlendirmesinin girdisidir.|114
+Y|Risk yanıtı|Sel riskine karşı kapılara taşınabilir bariyer koymak riskten kaçınmadır.|Azaltmadır; kaçınma bölgeden taşınmayı gerektirir.|114
+Y|Risk yanıtı|Sigorta, müşteri kaybı gibi dolaylı maliyetleri de karşılar.|Doğrudan hasarı ve arıza süresini telafi edebilir, dolaylı maliyeti karşılamaz.|114
+D|Risk yanıtı|Risk transferi, sözleşmelerdeki tazminat maddeleriyle de yapılabilir.|Sigortayla sınırlı değildir.|114
+Y|Nitel ve nicel analiz|Nicel analiz her durumda nitel analizden üstündür.|Her iki yöntem de üstün değildir.|121
+D|Risk aşamaları|Risk tanımlama, durumların çözümünü değil saptanmasını kapsar.|Sürekli tekrarlanması gereken bir süreçtir.|113
+Y|Risk aşamaları|Tahmini riskin kriterlerle karşılaştırılması risk analizi aşamasıdır.|Bu risk irdelemesidir.|113
+D|Tehdit değerlendirme|Ele alınması en zor tehditler, etkisi yüksek ama olasılığı düşük olanlardır.|Kasırga ve terörizm örnek verilir.|112
+D|Risk yanıtı|Risk, işletme farkında olmadan da kabul edilmiş olabilir.|Risk tanınmadığında bilinçsiz kabul oluşur.|114
+Y|Tehdit değerlendirme|Felaketler, işletme üzerindeki etkisine göre değil doğasına göre analiz edilmelidir.|Etkisine odaklanılmalıdır.|112
+@q senaryo|3|Risk yanıtı|114
+Bir finans şirketi, sürekli siber saldırıya uğrayan ve çok az müşterinin kullandığı eski bir internet hizmetini tamamen kapatıyor. Uygulanan strateji hangisidir?
+* Riskten kaçınma ~ Riski doğuran sistem tamamen ortadan kaldırılmıştır.
+- Risk azaltma ~ Sistem korunup zarar hafifletilseydi azaltma olurdu.
+- Risk transferi ~ Üçüncü tarafa aktarım yoktur.
+- Risk kabulü ~ Önlem alınmıştır.
+- Risk irdelemesi ~ Yanıt stratejisi değil, değerlendirme aşamasıdır.
+= Sistemi kaldırmak kaçınma, korumak azaltmadır.
+@q siralama|3|Risk aşamaları|113
+TS ISO 31000'e göre risk değerlendirmesi ve ardından gelen adım hangi seçenekte doğru sıralanmıştır?
+* Tanımlama – analiz – irdeleme – yanıt ~ Önce bul, sonra ölç, sonra kriterle karşılaştır, sonra yanıtla.
+- Analiz – tanımlama – irdeleme – yanıt ~ Tanımlanmayan risk analiz edilemez.
+- Tanımlama – irdeleme – analiz – yanıt ~ İrdeleme analizin sonuçlarını kullanır.
+- İrdeleme – tanımlama – analiz – yanıt ~ İrdeleme ilk adım olamaz.
+- Tanımlama – analiz – yanıt – irdeleme ~ Yanıt irdelemeden sonra seçilir.
+= Bul – ölç – karşılaştır – yanıtla.
+@q denetim|4|Tehdit değerlendirme|114
+Bir işletme veri merkezini taşkın ovasında kurmuş, risk listesine "sel" maddesini hiç yazmamıştır. Denetçi bu durumu nasıl nitelendirmelidir?
+* Sel riski tanımlanmamış, bilinçsizce kabul edilmiştir ~ Tanınmayan risk için önlem alınmaz; coğrafi konum tanımlamada dikkate alınmalıdır.
+- Risk bilinçli olarak transfer edilmiştir ~ Sigorta veya sözleşme bilgisi yoktur.
+- Sel olasılığı bilinemediği için listeye alınmaması doğrudur ~ Olasılık belirsiz olsa da etki değerlendirilir.
+- Riskten kaçınma stratejisi uygulanmıştır ~ Kaçınma, o bölgede bulunmamayı gerektirir.
+- Yalnızca nicel analiz eksiktir ~ Sorun daha önceki tanımlama aşamasındadır.
+= Listede olmayan risk yönetilmez, farkında olmadan kabul edilir.
+@q senaryo|4|Risk matrisi|122
+Kaynaktaki risk irdeleme tablosuna göre etkisi "küçük", olasılığı "çok yüksek" olan bir risk için ne yapılmalıdır?
+* Çok yüksek risk sayılıp önlem en kısa sürede uygulanmalıdır ~ Tabloda bu hücre en yüksek (kırmızı) düzeydedir.
+- Orta düzey risk sayılıp önlem yakın gelecekte planlanmalıdır ~ Bu, olasılığı "orta" veya "yüksek" olan küçük etki içindir.
+- Düşük risk sayılıp hazırlık artırıcı önlemle yetinilmelidir ~ Bu, olasılığı "düşük" olan küçük etki içindir.
+- Etki küçük olduğu için değerlendirme dışı bırakılmalıdır ~ Olasılık da hesaba katılır.
+- Olasılığa bakılmaksızın sigortalanmalıdır ~ Tablo strateji değil öncelik belirler.
+= Küçük etki bile çok yüksek olasılıkla kritik düzeye çıkar.
+@topic c5|3|Organizasyon, politika ve strateji|115-118, 122-123
+@t rol|Yönetim kurulu|Stratejik hedefleri onaylayan, planın yılda en az bir kez gözden geçirilmesini sağlayan organ|116
+@t rol|Üst düzey yönetim ekibi|Analiz sonuçlarını dönemsel onaylayan ve önemli değişiklikleri kurula bildiren grup|117
+@t rol|İş birimleri|Kritik süreçlerin tanımlanmasına ve müdahale stratejilerinin testine katılan taraf|117
+@t rol|Denetim komitesi|Bağımsız denetimde süreklilik belge ve süreçlerinin gözden geçirilmesi için görevlendirilen yapı|116
+@t politika|Politika bildirimi|Sürekliliğin işletme için anlamını, önemini ve beklentileri anlatan bölüm|117
+@t politika|Kapsam bölümü|Hangi birim, yan kuruluş veya şubelerin dâhil olduğunu belirten bölüm|117
+@t politika|Planlama parametreleri|Programın varsayım, sınırlama ve limitlerini belirten bölüm|117
+@t politika|Gereksinimler bölümü|İEA, risk değerlendirmesi, test gibi yapılması gerekenleri belirten bölüm|117
+@t politika|Politika yönetişimi|Belgenin gözetiminden kimin sorumlu olduğunu ve uyumun nasıl izleneceğini belirleyen bölüm|118
+@t strateji|Önleme stratejisi|Olayın hiç yaşanmamasına odaklanan strateji|123
+@t strateji|Azaltma stratejisi|Sonuçların sınırlanmasına ve kontrolüne odaklanan strateji|123
+@t strateji|Hazırlık stratejisi|Etkili müdahale için süreklilik ve kurtarma planlamasına odaklanan strateji|123
+@t strateji|Süreklilik stratejisi|Kritik hizmetlerin devamlılığına odaklanan strateji|123
+@t strateji|Kurtarma stratejisi|Hizmetleri kabul edilebilir bir düzeye getirmeye odaklanan strateji|123
+@l
+# Yönetim döngüsü|116
+**Süreç başlangıcı → İEA → risk değerlendirme → strateji → İS ve FK planı → test ve bakım → eğitim** (ve başa döner).
+# Kim ne yapar?|116
+| Yönetim kurulu | Üst düzey yönetim | İş birimleri |
+| Liderlik, stratejik hedefleri **onaylar** | Stratejik hedefleri **belirlemede sorumluluk** alır | Kritik süreçleri tanımlamaya katılır |
+| Planın **yılda en az bir kez** gözden geçirilmesi için aksiyon alır | RTO/RPO, risk yanıtını dönemsel onaylar | Kendi alanında İEA ve riske katılır |
+| Denetim komitesini görevlendirir | Kurulu bilgilendirir, kilit yöneticileri belirler | Müdahale stratejisini test eder |
+# İş sürekliliği politikası|117
+**Neyin** başarılacağını söyler, **nasıl** yapılacağını ve proje ayrıntılarını **söylemez**.
+Bölümleri: politika bildirimi, kapsam, amaçlar, planlama parametreleri, gereksinimler, roller, politika yönetişimi, yürürlük tarihi.
+! "Varsayım ve limitler" planlama parametrelerinde, "gözetim ve raporlama" politika yönetişimindedir.
+# Strateji|122
+Girdileri: **tamamlanmış İEA ve risk değerlendirmesi**. Nihai otorite yönetim ekibidir; yönetici düzeyinde **kabul ve finanse edilir**, operasyonel düzeyde uygulanır ve test edilir.
+Türleri: önleme, azaltma, hazırlık, müdahale, süreklilik, kurtarma, iletişim, eğitim.
+> Kesintisiz güç kaynağı önlemeye, yangın söndürme azaltmaya, tatbikat hazırlığa örnek düşünülebilir.
+@s
+D|Roller|İşletmenin yönetim kurulu, iş sürekliliği stratejisinin stratejik hedeflerini onaylar.|Denetim komitesini de görevlendirir.|116
+Y|Politika|İş sürekliliği politikası, her proje için ayrıntılı görev adımlarını içerir.|Ayrıntılı faaliyet ve görevlerden bahsetmez.|117
+D|Politika|İş sürekliliği politikası neyin başarılacağını belirtir, nasıl yapılacağını belirtmez.|Komiteye ve yönetime direktif verir.|117
+Y|Roller|İş birimlerinin iş etki analizine katılmasına gerek yoktur; bu BS biriminin görevidir.|Kendi alanlarındaki kritik süreçlerin analizine katılmalıdır.|117
+D|Strateji|Tamamlanmış risk değerlendirmesi ve iş etki analizi, stratejilerin girdisidir.|Strateji bunlardan sonra seçilir.|123
+Y|Strateji|İş sürekliliği stratejileri için nihai otorite dış denetçidir.|Nihai otorite işletmenin yönetim ekibidir.|123
+D|Roller|Planın yılda en az bir kez gözden geçirilmesi için yönetim kurulu aksiyon almalıdır.|Kurulun liderlik rolünün parçasıdır.|116
+Y|Yönetim döngüsü|Eğitim adımı, iş sürekliliği yönetiminde iş etki analizinden önce gelir.|Döngüde test ve bakımdan sonra yer alır.|116
+@q siralama|3|Yönetim döngüsü|116
+İş sürekliliği planının yönetimi döngüsünde süreç başlangıcından sonraki adımların doğru sırası hangisidir?
+* İş etki analizi – risk değerlendirme – strateji – plan – test ve bakım – eğitim ~ Şekil 9'daki sıra budur.
+- Risk değerlendirme – iş etki analizi – strateji – plan – eğitim – test ve bakım ~ İEA riskten, test eğitimden öncedir.
+- İş etki analizi – strateji – risk değerlendirme – plan – test ve bakım – eğitim ~ Strateji risk sonuçlarına dayanır.
+- Strateji – iş etki analizi – risk değerlendirme – plan – test ve bakım – eğitim ~ Strateji analizlerden sonra gelir.
+- İş etki analizi – risk değerlendirme – plan – strateji – test ve bakım – eğitim ~ Plan stratejiye göre hazırlanır.
+= İEA → risk → strateji → plan → test → eğitim.
+@q denetim|4|Roller|116
+Bir şirkette iş sürekliliği stratejisinin stratejik hedeflerini BT müdürü onaylamış, yönetim kurulu bilgilendirilmemiştir. Kaynağa göre doğru yetki dağılımı hangisidir?
+* Yönetim kurulu onaylar; üst düzey yönetim kurulu bilgilendirir ~ Kurulun onayı ve yönetimin bilgilendirme görevi açıkça belirtilir.
+- BT müdürü onaylar; yönetim kurulu yalnız test sonuçlarını imzalar ~ Onay BT düzeyinde kalamaz.
+- İş birimleri onaylar; üst düzey yönetim testlere katılır ~ İş birimleri analize katılır ama hedefleri onaylamaz.
+- Denetim komitesi hedefleri belirler; yönetim kurulu uygular ~ Komite gözden geçirmeyle görevlidir.
+- Bağımsız denetçi onaylar; üst düzey yönetim planı yazar ~ Denetçi onay mercii değildir.
+= Hedefi kurul onaylar, yönetim yürütür ve bilgilendirir, birimler katılır.
+@q senaryo|3|Politika|117
+Bir politika taslağında "En fazla 48 saatlik kesinti ve personelin yarısının ulaşılabilir olduğu varsayılmıştır." cümlesi vardır. Bu cümle hangi bölümde yer almalıdır?
+* Planlama parametreleri ~ Varsayım, sınırlama ve limitler buraya yazılır.
+- Politika bildirimi ~ Sürekliliğin önemi ve beklentiler anlatılır.
+- Kapsam ~ Hangi birimlerin dâhil olduğu yazılır.
+- Politika yönetişimi ~ Gözetim ve uyum izleme yazılır.
+- Yürürlük tarihi ~ Başlangıç tarihi ve gözden geçirme sıklığı yazılır.
+= Varsayım ve limit = planlama parametresi.
+@topic c6|3|Planın uygulanması, kurtarma siteleri|123-127
+@t site|Sıcak site|Donanım ve sistem yazılımı hazır, kullanıma tamamen hazır dış saha tesisi|126
+@t site|Ilık site|Gerekli donanımın yalnızca bir kısmıyla donatılmış alternatif tesis|126
+@t site|Soğuk site|Elektriksel ve fiziksel bileşenleri olan, bilgisayar donanımı bulunmayan tesis|126
+@t site|İkiz site|Asıl merkezle aynı bilgileri içeren ve trafik yükünü de dengeleyen alternatif|126
+@t site|Mobil site|Taşınabilir bir tesisin işi yeniden başlatma yeri olarak kullanılması|126
+@t site|Karşılıklı anlaşma|Benzer ekipmana sahip işletmelerin acil durumda birbirine işlem süresi sağlaması|126
+@t kume|Aktif-pasif kümeleme|Uygulamanın tek düğümde çalıştığı, diğerlerinin arızada devreye girdiği yapı|127
+@t kume|Aktif-aktif kümeleme|Uygulamanın her düğümde çalıştığı ve kesinti yaşanmayan yapı|127
+@t kume|Disk ikizleme|Verinin iki diske sürekli kopyalanarak disk arızasına karşı korunması|127
+@t kume|Disk şeritleme|Küçük disklerin tek büyük disk gibi davranması için verinin bloklara bölünüp yayılması|127
+@t kume|Veri yansıtma (mirroring)|Verinin gerçek zamanlı olarak başka bir ortama tam kopyalanması|126
+@t kume|İrtibat ağacı|Felakette kimin kiminle iletişim kuracağını tanımlayan yapı|124
+@l
+# Plan ne zaman etkinleşir?|123
+**Her küçük aksaklıkta değil.** Prosedür; ne zaman, nasıl ve **kimin yetkisiyle** etkinleşeceğini tanımlar. Kesinti düzeyleri (büyük, orta, küçük) ve **tetikleyiciler** önceden belirlenir. Plan kendi kendine etkinleşmez; karar verecek kişi veya ekip gerekir (s. 124).
+İletişim listesi **hem elektronik hem basılı**, tesis dışından da erişilebilir olmalı; kişisel veri olduğu için korunmalıdır. **Olay günlüğü** kronolojik tutulur.
+# Felaket kurtarmada öncelik|125
+! **1. insan güvenliği, 2. kritik süreçlerin sürdürülmesi.** Yangında önce tahliye, sonra sunucu.
+# Kurtarma siteleri|126
+| Site | Donanım | Hız / maliyet |
+| Sıcak | Tam + sistem yazılımı | En hızlı, pahalı |
+| Ilık | Kısmi | Orta |
+| Soğuk | **Yok** (elektrik ve mekân var) | Yavaş, ucuz |
+| İkiz | Aynı bilgi + yük dengeleme | Kesintisize yakın |
+| Mobil | Taşınabilir tesis | Duruma göre |
+| Karşılıklı anlaşma | Başka işletmenin kaynağı | Söze dayalı |
+İkincil site, aynı felaketten etkilenecek **coğrafi alanın dışında** olmalıdır.
+# Ek parametreler|126
+**Kesinti penceresi** (azami bekleme), **SDO** (alternatif modda asgari hizmet düzeyi), **MAO** (alternatif modda azami süre).
+# Esneklik yöntemleri|127
+- **Uygulama:** kümeleme; aktif-aktifte kesinti yaşanmaz.
+- **Veri:** RAID (ikizleme, şeritleme), yedekleme.
+- **İletişim ağları:** sağlayıcı esneklik vermek **zorunda değildir**; işletme kendi politikasını kurar.
+> Banka ikincil merkezi aynı binanın alt katına kurarsa deprem ikisini de vurur. Bu tipik bir denetim bulgusudur.
+@s
+D|FK önceliği|Felaket kurtarma planlamasının en önemli unsuru insan güvenliğidir.|Kritik süreçlerin devamı ikincil faaliyettir.|125
+Y|Kurtarma siteleri|Soğuk sitelerde bilgisayar donanımı kullanıma hazır bulunur.|Yalnızca elektriksel ve fiziksel bileşenler vardır.|126
+D|Kurtarma siteleri|İkiz siteler, yedeklemenin yanında trafik yükünü dengelemek için de tasarlanır.|Asıl merkezle aynı bilgileri içerir.|126
+Y|Planın etkinleştirilmesi|İş süreçlerindeki her küçük aksaklıkta iş sürekliliği planı etkinleştirilmelidir.|Etkinleştirme ölçütleri ve tetikleyiciler tanımlanmalıdır.|123
+D|Kümeleme|Aktif-aktif kümelemede uygulama kümenin her düğümünde çalışır.|Aktif-pasifte ise yalnız bir düğümde çalışır.|127
+Y|İletişim ağları|Merkezi iletişim sağlayıcıları, işletmenin ağ esnekliğini sağlamak zorundadır.|Zorunda değildir; işletme kendi politikasını oluşturmalıdır.|127
+D|İletişim bilgileri|Felaket iletişim bilgileri hem elektronik hem basılı olarak saklanmalıdır.|Tesis dışından da erişilebilmelidir.|124
+Y|Kurtarma siteleri|Alternatif site, hızlı erişim için ana merkezle aynı coğrafi alanda seçilmelidir.|Felaketten etkilenecek alanın ötesinde olmalıdır.|126
+D|Ek parametreler|SDO, normal süreçler dönene kadar alternatif modda ulaşılacak minimum hizmet düzeyidir.|MAO ise bu modda kalınabilecek azami süredir.|126
+@q denetim|4|Kurtarma siteleri|126
+Bir banka, ana veri merkezinin 400 metre uzağına sıcak site kurmuştur. İkisi de aynı fay hattı üzerindedir. Denetçinin temel bulgusu hangisidir?
+* İkincil sitenin aynı risk bölgesinde olması ~ Alternatif site, etkilenen coğrafi alanın ötesinde seçilmelidir.
+- Sıcak site yerine soğuk site kurulmamış olması ~ Bankalarda düşük RTO için sıcak site uygundur.
+- Sitenin üçüncü tarafça işletilmemesi ~ İşletme kendi kurabilir.
+- Sitede sistem yazılımının hazır bulunması ~ Sıcak sitenin tanımı budur.
+- Ağ bağlantısının önceden kurulmuş olması ~ Plan bunu gerektirir.
+= Hazır site yetmez; aynı felaketin dışında kalmalıdır.
+@q senaryo|3|FK önceliği|125
+Bir aracı kurumun veri merkezinde yangın çıkıyor. Seans açık ve emirler işleniyor. Kurtarma planına göre ilk hedef ne olmalıdır?
+* Personelin güvenli tahliyesi ~ İnsan güvenliği en önemli unsurdur.
+- Emir sisteminin ikincil siteye alınması ~ Hizmeti geri yüklemek ikinci önceliktir.
+- Son yedeğin doğrulanması ~ İnsan güvenliğinden sonra gelir.
+- Yatırımcılara açıklama yapılması ~ İletişim önemlidir ama ilk adım değildir.
+- Olay günlüğünün tamamlanması ~ Belgeleme tahliyeden önce gelmez.
+= Önce insan, sonra sistem.
+@q karsilastirma|3|Kümeleme|127
+Bir ödeme uygulaması iki sunucuda aynı anda çalışıyor; biri çökünce müşteriler kesinti hissetmiyor. Bu yapı ve gerekçesi hangi seçenekte doğrudur?
+* Aktif-aktif; uygulama kümenin her düğümünde çalışır ~ Bir düğüm düşse de diğeri zaten hizmet verir.
+- Aktif-pasif; pasif düğüm arızadan sonra devreye girer ~ Burada iki düğüm de baştan çalışmaktadır.
+- Soğuk site; donanım sonradan temin edilir ~ Kesintisizlik sağlamaz.
+- Disk şeritleme; veri bloklara bölünür ~ Uygulama değil disk düzeyindedir.
+- Karşılıklı anlaşma; başka kurum süre sağlar ~ Senaryoda başka kurum yoktur.
+= Her düğüm çalışıyorsa aktif-aktif, biri bekliyorsa aktif-pasif.
+@q coklu|4|Kurtarma siteleri|126
+Hangi seçenekteki süreç özelliği ile kurtarma sitesi eşleştirmesi en uygundur?
+* RTO'su birkaç gün, bütçesi düşük arşiv sistemi – soğuk site ~ Uzun kesintiye dayanabilen süreç için donanımsız ve ucuz site yeterlidir.
+- RTO'su sıfıra yakın takas sistemi – soğuk site ~ Donanımın temini uzun sürer.
+- RTO'su birkaç gün olan arşiv sistemi – ikiz site ~ Gereksiz maliyet doğurur.
+- Kesintiye tahammülü olmayan ödeme sistemi – karşılıklı anlaşma ~ Söze dayalıdır, anlık süreklilik sağlamaz.
+- RTO'su sıfıra yakın emir sistemi – ılık site ~ Ilık site tam donanımlı değildir.
+= Site seçimi RTO'ya ve maliyete göre yapılır.
+@topic c7|3|Test, bakım, eğitim ve denetim|127-130
+@t testadim|Süreçlerin anlaşılması|Kritik faaliyetlerin gözden geçirilip bağımlılıkların doğrulandığı ilk test adımı|127
+@t testadim|Görev dağılımının doğrulanması|İşlerin doğru kişilere doğru sırayla verildiğinin teyidi|128
+@t testadim|Kaynakların onaylanması|Her adım için gereken araç ve malzemenin var olduğunun teyidi|128
+@t testadim|İletişimin test edilmesi|Kimin neyi ne zaman bilmesi gerektiğinin sınanması|128
+@t testadim|Boşlukların belirlenmesi|Plandaki eksik ve zayıf yönlerin ortaya çıkarılması|128
+@t testadim|Maliyet ve fizibilitenin belirlenmesi|Adımların bütçeye ve gerçeğe uygun olup olmadığının anlaşılması|128
+@l
+# Neden test ederiz?|127
+Planın gerçek felakette çalışacağından emin olmak için. **Yedi neden:** süreçleri anlama, görev dağılımı, adımları onaylama, **kaynakları onaylama**, iletişimi test etme, boşlukları bulma, maliyet ve fizibilite.
+> Yangın müdahale ekibi eğitilmiş ama söndürücü yok: "kaynakların onaylanması" testi bunu yakalar.
+# Bakımı tetikleyenler|128
+Strateji değişikliği, yeni ürün veya altyapı, üçüncü taraf değişiklikleri ve eksiklikleri, mevzuat, bütçe sapmaları, test ve denetim sonuçları, tehdit ortamı, birleşme/satın alma.
+! En yaygın değişiklik ve planı **en çok etkileyen**: **bilgi sistemleri altyapısı ve süreçlerindeki** değişikliktir (s. 129).
+Her değişiklik talebi uygulanmaz; önce maliyet, fizibilite, arzu edilirlik, etkileşim ve risk değerlendirilir.
+# Eğitimin iki yönü|129
+| Fiziksel tepki | Planı uygulama becerisi |
+| Tahliye, söndürücü kullanma | Sistem geri yükleme, planı işletme |
+# Denetim|129
+**Denetçi ne yapar?** Planın iş hedefleriyle uyumunu, **güncelliğini**, yazılı ve anlaşılır olmasını, İEA bulgularının aksiyona dönüştüğünü, yedekleme ve tesis dışı depolama güvenliğini, bulut uygulamalarını inceler; **kilit personelle görüşür**, test belgelerini (ön test, test, test sonrası) gözden geçirir.
+Planın **etkinliğini doğrulamanın yolu test sonuçlarını incelemektir** (s. 130). Test sırasında bilgi güvenliği de korunmalıdır.
+@s
+D|Plan bakımı|İş sürekliliği planını en çok etkileyebilecek değişiklik, bilgi sistemleri altyapısındaki ve süreçlerindeki değişikliktir.|En yaygın değişiklik de budur.|129
+Y|Plan bakımı|Plana ilişkin tüm değişiklik talepleri doğrudan uygulanmalıdır.|Önce maliyet, fizibilite ve risk gibi faktörler değerlendirilir.|129
+D|Plan testi|Kaynakların yeterliliği kriz anında değil, test aşamasında doğrulanmalıdır.|Eksikler için eylem planı oluşturulur.|128
+Y|Süreklilik denetimi|Planın etkinliği, yalnızca plan belgesinin okunmasıyla doğrulanır.|Test sonuçları incelenerek doğrulanır.|130
+D|Eğitim|Süreklilik eğitimi hem fiziksel tepkiyi hem de planı uygulama becerisini kapsar.|Eğitimin iki ayrı yönü vardır.|129
+Y|Süreklilik denetimi|Tesis dışındaki ikincil sistemler denetim kapsamına girmez.|Fiziksel ve çevresel erişim kontrolleri değerlendirilmelidir.|130
+D|Süreklilik denetimi|Denetçi, kurtarma için ihtiyaç duyulan kilit personelle görüşmelidir.|Personelin müdahale yetkinliğini de değerlendirir.|130
+Y|Plan testi|Test sırasında bilgi güvenliği kontrolleri askıya alınabilir.|Bilgi güvenliğinin tehlikeye girmediği doğrulanmalıdır.|130
+@q denetim|4|Süreklilik denetimi|130
+Denetçi, eksiksiz ve onaylı bir iş sürekliliği planı görüyor; ancak planın son dört yılda hiç test edilmediğini öğreniyor. Bu durumda en doğru sonuç hangisidir?
+* Test yapılmadığı için etkinlik doğrulanamaz ~ Etkinlik test incelemesiyle doğrulanır, testler periyodik olmalıdır.
+- Yönetim onayı bulunduğu için plan etkin kabul edilir ~ Onay, planın çalışacağını kanıtlamaz.
+- Plan yazılı olduğu için test önerisi gereksizdir ~ Yazılı olması tek başına yetmez.
+- Test sorumluluğu denetçiye aittir, eksiklik bulgu olamaz ~ Testi işletme yapar, denetçi inceler.
+- Yalnızca eğitim kayıtları incelenerek etkinlik doğrulanır ~ Eğitim kayıtları testin yerini tutmaz.
+= Test edilmemiş plan, doğrulanmamış bir varsayımdır.
+@q senaryo|3|Plan testi|128
+Bir tatbikatta ekip, planda yazan yedek jeneratörün hiç satın alınmadığını fark ediyor. Bu eksiklik testin hangi amacına denk gelir?
+* Kaynakların onaylanması ~ Her adım için gereken kaynağın varlığı sorgulanır.
+- Görev dağılımının doğrulanması ~ Kişilerin görevleriyle ilgilidir.
+- İletişimin test edilmesi ~ Bilgi akışıyla ilgilidir.
+- Süreçlerin anlaşılması ~ Kritik süreçlerin gözden geçirilmesidir.
+- Adımların onaylanması ~ Adımların doğru ve sıralı olmasıdır.
+= Adım yazılı ama malzeme yoksa sorun kaynaktadır.
+@q yanlis|3|Plan bakımı|128
+İş sürekliliği planının güncellenmesini tetikleyen durumlar hakkında hangisi yanlıştır?
+* Plan yalnızca gerçek bir felaket yaşandıktan sonra güncellenir ~ Düzenli gözden geçirilir ve pek çok tetikleyici vardır.
+- Üçüncü taraf hizmetlerindeki değişiklik güncelleme gerektirebilir ~ Doğrudur.
+- Bütçelenen ve gerçekleşen gider farkı tetikleyici olabilir ~ Doğrudur.
+- Yeni mevzuat zorunlu değişikliğe yol açabilir ~ Doğrudur.
+- Sızma testi önerileri plana yansıtılabilir ~ Doğrudur.
+= Plan felaketi beklemez; değişimle birlikte güncellenir.

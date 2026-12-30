@@ -1,0 +1,287 @@
+@topic y7|2|Denetim ilkeleri ve denetim türleri|55-60
+@t dtur|Finansal denetim|Mali kayıtların doğruluğunu saptama|60
+@t dtur|Operasyonel denetim|Belirli bir alanda iç kontrollerin varlığını ve işleyişini değerlendirme|57
+@t dtur|Bütünleşik denetim|Finansal, operasyonel ve bilgi sistemleri denetimini birlikte yapma|57
+@t dtur|Uyum denetimi|Yasa, düzenleme, sözleşme ve politikaya uygunluğu değerlendirme|57
+@t dtur|Adli bilişim denetimi|Dijital kanıtların tanımlanıp korunmasını, analizini ve sunumunu inceleme|58
+@t dtur|Fonksiyonel denetim|Yazılımın gereksinimi karşılayıp karşılamadığını teslimden önce değerlendirme|59
+@t taraf|İç denetim|İşletmenin kendi çalışanlarınca yapılan inceleme|56
+@t taraf|2. taraf denetim|İşletmenin tedarikçisine yaptığı inceleme|56
+@t taraf|3. taraf denetim|Bağımsız kuruluşça yapılan belgelendirme veya yasal inceleme|56
+@l
+# Tanım|55
+Bilgi sistemleri denetimi; sistemin **varlıkları koruyup korumadığını, veri bütünlüğünü, amaçlara etkin ulaşmayı ve kaynak verimliliğini** belirlemek için **kanıt toplama ve değerlendirme** sürecidir.
+Denetimde karşılaştırılacak bir **kriter/standart** bulunmalıdır.
+**ISO 19011'in yedi ilkesi:** dürüstlük, adil sunum, mesleki özen, gizlilik, bağımsızlık, kanıta dayalı yaklaşım, risk temelli yaklaşım.
+# Kim denetliyor?|56
+| Tür | Örnek |
+| İç (1. taraf) | Kendi iç denetçin |
+| 2. taraf | Tedarikçini denetlemen |
+| 3. taraf | Belgelendirme veya yasal denetim |
+# Denetim türleri|60
+Operasyonel = **iç kontrol**, uyum = **kural**, bütünleşik = **üçü birlikte**, adli bilişim = **dijital kanıt**, fonksiyonel = **teslim öncesi yazılım**.
+! Fonksiyonel denetim uygulama geliştirildikten sonra, **teslimden önce** yapılır (s. 59).
+@s
+D|Denetim ilkeleri|Risk temelli yaklaşım, ISO 19011'deki yedi ilkeden biridir.|Kanıta dayalı yaklaşım da listededir.|55
+Y|3. taraf denetim|Şirketin kendi tedarikçisini denetlemesi 3. taraf denetimidir.|Bu 2. taraf denetimidir.|56
+D|Bütünleşik denetim|Bütünleşik denetim finansal, operasyonel ve bilgi sistemleri denetimini birleştirir.|Riskler birlikte ele alınır.|57
+Y|Fonksiyonel denetim|Fonksiyonel denetim yazılım teslim edildikten yıllar sonra yapılır.|Teslimden önce gerçekleştirilir.|59
+D|Adli bilişim|Adli bilişim denetimi dijital kanıtın yasal olarak kabul edilebilir biçimde korunmasına odaklanır.|Tanımlama, koruma, analiz ve sunma sürecidir.|58
+Y|Uyum denetimi|Uyum denetiminin temel amacı operasyonel verimliliği artırmaktır.|Amaç yasa, düzenleme ve politikaya uygunluktur.|57
+D|Kriter|Denetimde konuyla karşılaştırılacak bir ölçüt bulunmalıdır.|Standart, kriter veya ilke olabilir.|55
+Y|BS denetimi|Bilgi sistemleri denetimi yalnızca dış denetçiler tarafından yapılır.|İç veya dış denetim olarak yapılabilir.|56
+@q senaryo|3|Denetim türleri|56
+Bir banka, bulut hizmeti aldığı firmayı kendi ekibiyle yerinde inceliyor. ISO 19011'e göre bu nedir?
+* 2. taraf denetimi ~ Müşteri, tedarikçisini inceliyor.
+- 3. taraf denetimi ~ Bağımsız bir kuruluş değil.
+- İç denetim ~ Denetlenen kendi şirketi değil.
+- Adli bilişim denetimi ~ Dijital suç kanıtı aranmıyor.
+- Fonksiyonel denetim ~ Yazılım teslimi değerlendirilmiyor.
+= Tedarikçini sen denetliyorsan 2. taraf.
+@q karsilastirma|3|Denetim türleri|60
+I. SPK mevzuatına uygunluk inceleniyor. II. Yeni yazılımın gereksinimi karşılayıp karşılamadığına bakılıyor. Türler sırasıyla nedir?
+* Uyum – fonksiyonel ~ Kural ve gereksinim ayrımı.
+- Fonksiyonel – uyum ~ Eşleşme terstir.
+- Finansal – operasyonel ~ Mali doğruluk ve genel kontrol değil.
+- Bütünleşik – uyum ~ II kural incelemesi değil.
+- Uyum – adli bilişim ~ II'de dijital suç kanıtı yok.
+= Mevzuat uyum, yazılım fonksiyonel.
+@topic y8|2|Kontrol türleri|60-69
+@t kontrol|Önleyici kontrol|İstenmeyen olay gerçekleşmeden engellenmesi|65
+@t kontrol|Tespit edici kontrol|Hata veya yetkisiz işlemin oluştuğunun belirlenmesi|65
+@t kontrol|Düzeltici kontrol|Olaydan sonra etkinin giderilmesi veya sistemin geri döndürülmesi|66
+@t kontrol|Telafi edici kontrol|Asıl kontroldeki eksikliğin riskini azaltan alternatif|68
+@t kislev|Teknik kontrol|Donanım ve yazılımla sağlanan mantıksal önlem|66
+@t kislev|Fiziksel kontrol|Kilit, kamera, sensör gibi somut önlem|67
+@t kislev|İdari kontrol|Politika, eğitim, görev ayrılığı gibi yönetsel önlem|67
+@l
+# Kontrolü sınıflandırmanın dört yolu|61
+**Alan** (genel – uygulama), **uygulama şekli** (otomatik – manuel – BT bağımlı), **amaç** (önleyici – tespit edici – düzeltici), **işlev** (teknik – fiziksel – idari).
+# Genel ve uygulama kontrolü|62
+Genel kontroller: yönetim, fiziksel/çevresel, ağ, mantıksal erişim, işletim, değişiklik, süreklilik. Uygulama kontrolleri: **girdi, veri transfer, işlem, çıktı** (s. 63).
+# Otomatik mi, manuel mi?|64
+| Otomatik | Manuel |
+| İnsan hatası az | Hata ve tutarsızlık riski yüksek |
+| Teknoloji riski ve karmaşıklık artar | Esnek |
+> Sistemin ürettiği logu insanın incelemesi **iki türün birlikte** kullanılmasıdır.
+# Amaca göre|65
+| Önleyici | Tespit edici | Düzeltici |
+| Parola, eğitim | Log inceleme, kamera kaydı | Yedekten dönme, karantina, yama |
+! Yama **düzeltici** (s. 66), yangın söndürücü **düzeltici**dir; işlevine göre ise söndürücü **fizikseldir** (s. 67). Aynı kontrol birden çok sınıfa girebilir.
+@s
+D|Amaca göre|Yedekten dönme prosedürü düzeltici kontroldür.|Olaydan sonra sistemi eski haline getirir.|66
+Y|İşleve göre|Güvenlik politikası teknik kontroldür.|İdari kontroldür.|67
+Y|Uygulama kontrolleri|Güvenlik duvarı ve UPS, uygulama kontrolüdür.|Uygulama kontrolleri girdi, transfer, işlem ve çıktı kontrolleridir.|64
+D|Otomatik kontrol|Otomatik kontrol insan hatasını azaltır fakat teknoloji riskini artırabilir.|Karmaşıklık da artar.|64
+D|Fiziksel kontrol|Biyometrik giriş sistemi fiziksel kontrol örneğidir.|Somut giriş engelidir.|67
+Y|Sınıflandırma|Bir kontrol yalnızca tek bir sınıfa girebilir.|Birden fazla sınıflandırmaya uyabilir.|68
+D|İdari kontrol|Zorunlu izin kullandırma idari kontroldür.|İş rotasyonu gibi hileyi ortaya çıkarabilir.|67
+Y|Tespit edici|Antivirüsün bulaşmayı engellemesi tespit edici kontroldür.|Engelleme önleyicidir; yalnız bulduğunu bildirme tespit edicidir.|65
+@q karsilastirma|3|Amaca göre|65
+Kilitli kapı, kapı giriş kayıtlarının incelenmesi ve çalınan verinin yedekten geri yüklenmesi sırasıyla hangi amaçlı kontroldür?
+* Önleyici – tespit edici – düzeltici ~ Önce engelle, sonra gör, sonra gider.
+- Önleyici – düzeltici – tespit edici ~ Kayıt inceleme tespittir.
+- Tespit edici – önleyici – düzeltici ~ Kilit engeller.
+- Düzeltici – tespit edici – önleyici ~ Yedekten dönme önleyici değildir.
+- Fiziksel – teknik – idari ~ Bu işlevsel sınıflandırmadır.
+= Engelle, yakala, onar.
+@q senaryo|4|Telafi edici kontrol|68
+Kartlı giriş sistemi arızalandığında kapı açık kalıyor. Şirket bu durumda girişi izlemek için kamera kaydını inceliyor. Kamera hangi role sahiptir?
+* Hem tespit edici hem telafi edici ~ Girişi belirler ve asıl kontrolün eksikliğini telafi eder.
+- Yalnızca önleyici ~ Kamera girişi fiziksel olarak durdurmaz.
+- Yalnızca düzeltici ~ Olay sonrasında durumu eski haline getirmez.
+- Yalnızca idari ~ Kamera fiziksel/teknik bir araçtır.
+- Uygulama kontrolü ~ Uygulama işlemi denetlenmiyor.
+= Asıl kontrol düştü, kamera boşluğu izliyor.
+@topic y9|2|Önemlilik ve denetim riski|69-75
+@t drisk|Doğal (yapısal) risk|Hiç kontrol yokken önemli hata bulunma olasılığı|72
+@t drisk|Kontrol riski|İç kontrolün önemli hatayı önleyememesi veya bulamaması|72
+@t drisk|Tespit riski|Denetçinin var olan önemli hatayı bulamaması|73
+@t drisk|Denetim riski|Denetçinin yanlış görüş verme olasılığı|74
+@t drisk|Artık risk|Kontroller uygulandıktan sonra kalan risk|73
+@t drisk|Önemlilik|Hata veya kontrol eksikliğinin denetlenene etkisinin ağırlığı|75
+@l
+# Riskin iki modeli|70
+**Risk = olasılık × etki** ve **risk = tehdit × zafiyet** (ikincisi matematiksel çarpma değildir, s. 71).
+Tehdit çoğunlukla **dış**, zafiyet **iç** unsurdur: güncelleme eksikliği zafiyet, saldırgan tehdittir (s. 72).
+# Denetim riski|72
+**Denetim riski ← doğal risk + kontrol riski + tespit riski.**
+| Risk | Kimin elinde? |
+| Doğal | İşin doğası |
+| Kontrol | İşletmenin iç kontrolleri |
+| Tespit | **Denetçi** |
+! Denetçinin iradesiyle değiştirebildiği tek risk **tespit riskidir** (s. 73). Doğal ve kontrol riski yüksekse tespit riskini **düşürmek** için daha çok test yapılır.
+> Antivirüs var ama virüs tanımları eski: kontrol var, etkin çalışmıyor → **kontrol riski**.
+# Artık risk ve önemlilik|73
+Kontrol **öncesi** artık risk doğal riske eşittir; kontroller uygulanınca azalır. Önemlilik, denetçinin **mesleki muhakemesine** dayanır (s. 75).
+@s
+D|Tespit riski|Tespit riski denetçinin çalışmasıyla etkilenebilen risktir.|Diğer bileşenler işletmeye bağlıdır.|73
+Y|Doğal risk|Doğal risk, kontroller uygulandıktan sonra kalan risktir.|Bu artık risktir; doğal risk kontrollerden öncedir.|73
+Y|Risk formülü|Risk = tehdit × zafiyet kesin bir matematik işlemidir.|Riski anlamaya yarayan modeldir.|71
+D|Kontrol riski|Güncellenmeyen antivirüs kontrol riskini gösterir.|Kontrol vardır ama etkili çalışmaz.|73
+D|Önemlilik|Önemlilik mesleki bilgi ve deneyime dayanan bir değerlendirmedir.|Bilgi sistemlerinde finansal veri ve süreklilik etkisi dikkate alınır.|75
+Y|Tehdit|Yama eksikliği bir tehdittir.|Bu bir zafiyettir; onu kullanan unsur tehdittir.|72
+D|Artık risk|Hiç kontrol yokken artık risk doğal riske eşittir.|Kontrol eklenince artık risk düşer.|74
+Y|Denetim riski|Denetçi denetim riskini sıfıra indirmek zorundadır.|Denetim riski sıfıra indirilemez; kabul edilebilir düzeye çekilir.|102
+@q senaryo|4|Denetim riski|73
+Denetlenen firmanın kontrolleri zayıf ve faaliyet alanı çok riskli. Denetçi denetim riskini kabul edilebilir tutmak için ne yapmalıdır?
+* Test kapsamını genişleterek tespit riskini düşürmeli ~ Doğal ve kontrol riskini kendisi değiştiremez.
+- Örneklem büyüklüğünü azaltmalı ~ Tespit riski yükselir.
+- Doğal riski kendisi azaltmalı ~ İşin doğasından gelir.
+- Firma yönetiminin beyanıyla yetinmeli ~ Kanıt gerekir.
+- Kontrol riskini rapordan çıkarmalı ~ Risk değerlendirilmelidir.
+= Zayıf kontrol = daha çok test.
+@q karsilastirma|3|Risk türleri|72
+Çevrimiçi ödeme şirketinde hırsızlık riski yüksek (I), parolalar hiç kontrol edilmiyor (II), denetçi yanlış örnek seçerek açığı kaçırıyor (III). Sırasıyla nedir?
+* Doğal – kontrol – tespit ~ Alanın riski, kontrol zaafı, denetçi hatası.
+- Kontrol – doğal – tespit ~ I işin doğasından kaynaklanır.
+- Tespit – kontrol – doğal ~ III denetçiye bağlıdır.
+- Doğal – tespit – kontrol ~ II işletmenin kontrol zaafıdır.
+- Artık – kontrol – doğal ~ I ve III eşleşmez.
+= İş, kontrol, denetçi.
+@topic y10|2|Denetim kanıtı ve teknikleri|75-78
+@t teknik|Tetkik|Belge, kayıt veya varlığın incelenmesi|78
+@t teknik|Gözlem|Bir işin yapılmasını izleme|78
+@t teknik|Yeniden hesaplama|Belgedeki matematiksel doğruluğu kontrol etme|78
+@t teknik|Yeniden uygulama|Kontrolü denetçinin bağımsız olarak kendisinin çalıştırması|78
+@t teknik|Sorgulama|Bilgili kişilerden sözlü veya yazılı bilgi alma|78
+@t teknik|Dış teyit|Üçüncü taraftan doğrudan yazılı doğrulama alma|78
+@t teknik|Analitik prosedür|Veriler arasındaki mantıklı ilişkilerle beklenmeyen durumu bulma|78
+@t knitelik|Kanıtın yeterliliği|Toplanan kanıtın miktarı|76
+@t knitelik|Uygunluk|Elde edilen kanıtın ilgisi ve güvenilirliği|76
+@l
+# Yeterli ve uygun kanıt|76
+**Yeterli = miktar, uygun = ilgi + güvenilirlik.** Yeterli olup olmadığı **mesleki muhakemedir**. Kanıt **birikimlidir**.
+# Güvenilirlik|77
+Daha güvenilir: bağımsız **dış** kaynak, nitelikli kişi, **objektif** kanıt, doğru zamanda elde edilen kanıt.
+> Bankadan doğrudan gelen teyit, şirketin gönderdiği fotokopiden daha güvenilirdir.
+# Kanıt toplama teknikleri|78
+Tetkik, gözlem, dış teyit, yeniden hesaplama, yeniden uygulama, analitik prosedür, sorgulama. Bilgi sistemlerinde ek olarak **güvenlik denetimi** ve **kaynak kod analizi**.
+! Yalnız **sorgulama** (bilgi alma) kontrolün etkinliği hakkında görüş için **yetmez** (s. 154).
+@s
+D|Kanıt|Kanıtın uygunluğu, ilgisini ve güvenilirliğini ifade eder.|Yeterlilik ise miktardır.|76
+Y|Kanıt güvenilirliği|Şirketin içinden alınan kanıt her zaman dış kanıttan daha güvenilirdir.|Bağımsız dış kaynak daha güvenilirdir.|77
+D|Yeniden uygulama|Denetçinin parola sıfırlama kontrolünü kendisi yapması yeniden uygulamadır.|Kontrol bağımsız olarak çalıştırılır.|78
+Y|Yeniden hesaplama|Personeli çalışırken izlemek yeniden hesaplamadır.|Bu gözlemdir.|78
+D|Sorgulama|Sorgulama, bilgili kişiden sözlü veya yazılı bilgi almaktır.|Tek başına yetmez.|78
+Y|Sorgulama|Yalnızca müdürün sözlü açıklamasıyla kontrol etkin kabul edilebilir.|Başka denetim teknikleriyle desteklenmelidir.|154
+D|Analitik prosedür|Bir ayda işlem sayısındaki alışılmadık artışı incelemek analitik prosedürdür.|Veriler arasındaki ilişki değerlendirilir.|78
+Y|Yeterlilik|Kanıtın yeterliliğini denetlenen müdür belirler.|Denetçinin mesleki muhakemesidir.|76
+@q karsilastirma|3|Denetim teknikleri|78
+Denetçi (I) faiz formülünü yeniden topluyor, (II) personel yedek alırken yanında duruyor, (III) bankadan bakiyeyi yazıyla istiyor. Teknikler nedir?
+* Yeniden hesaplama – gözlem – dış teyit ~ Matematik, izleme, üçüncü taraf.
+- Yeniden uygulama – sorgulama – gözlem ~ I matematikseldir.
+- Tetkik – gözlem – sorgulama ~ III üçüncü taraf teyididir.
+- Yeniden hesaplama – tetkik – sorgulama ~ II'de iş izleniyor.
+- Analitik – sorgulama – tetkik ~ Tanımlarla uyuşmaz.
+= Topla, izle, dışarıdan doğrula.
+@q senaryo|3|Kanıt güvenilirliği|77
+Bir yedeğin çalıştığı hakkında hangi kanıt en güvenilirdir?
+* Denetçinin kendi gözetiminde yedekten geri yükleme yapılması ~ Nesnel ve doğrudandır.
+- Sistem sorumlusunun yedekler çalışıyor demesi ~ Yalnızca sorgulamadır.
+- Beş yıl önceki geri yükleme raporu ~ Zamanlaması uygun değildir.
+- Yedekleme yazılımının tanıtım broşürü ~ Kontrolün işlediğini göstermez.
+- Yedekleme prosedürünün yazılı metni ~ Uygulamayı tek başına kanıtlamaz.
+= Söyleme değil, sonuca bak.
+@topic y11|2|Örnekleme ve test türleri|78-83
+@t ornek|Öznitelik örneklemesi|"Kaç tane?" sorusunu yanıtlar; sonuç yüzdeyle anlatılır|80
+@t ornek|Değişken örnekleme|"Ne kadar?" sorusunu para veya ölçü birimiyle yanıtlar|80
+@t ornek|Dur ya da git örneklemesi|Düşük hata beklendiğinde testi mümkün olduğunca erken bitirir|80
+@t ornek|Keşif örneklemesi|Hile gibi tek bir önemli olayı arar|80
+@t ornek|Tabakalı örnekleme|Homojen gruplardan ayrı ayrı örnek seçer|80
+@t orisk|Alfa riski|Etkin kontrolün yanlışlıkla güvenilmez sayılması|81
+@t orisk|Beta riski|Etkisiz kontrolün yanlışlıkla güvenilir sayılması|81
+@t test|Uyumluluk testi|Kontrolün var olup olmadığını ve işleyişini inceleme|83
+@t test|Önemli doğruluk testi|İşlem veya bilginin doğruluğunu inceleme|83
+@l
+# İstatistiksel mi?|79
+Popülasyonun **tamamı** hakkında sonuç çıkarılacaksa **istatistiksel** örnekleme gerekir. İstatistiksel olmayan örnekleme muhakemeye dayanır.
+Adımlar: amaç ve popülasyon → büyüklük ve seçim → test ve değerlendirme.
+# Yöntemler|80
+| Soru | Yöntem |
+| Kaç tanesi hatalı? | Öznitelik |
+| Hata ne kadar? | Değişken |
+| Az hata bekleniyor | Dur ya da git |
+| Hile var mı? | Keşif |
+| Farklı gruplar | Tabakalı |
+# Örnekleme riski|81
+| | Kontrol gerçekte | Denetçi sonucu |
+| Alfa (Tip 1) | Etkin | Etkisiz sanır |
+| Beta (Tip 2) | Etkisiz | Etkin sanır |
+! **Beta daha tehlikelidir**: zayıf kontrole güvenilir. Alfa fazla işe yol açar.
+# İki test|83
+**Uyumluluk testi önce** yapılır (kontrol var mı?), gerekirse **önemli doğruluk testi** sonra (veri doğru mu?).
+@s
+D|Uyumluluk testi|Envanter kayıt prosedürünün varlığını incelemek uyumluluk testidir.|Kontrole odaklanır.|83
+Y|Önemli doğruluk testi|Varlıkları tek tek saymak uyumluluk testidir.|Bilginin doğruluğunu sınayan önemli doğruluk testidir.|83
+Y|Test sırası|Önemli doğruluk testi her zaman uyumluluk testinden önce yapılır.|Uyumluluk testi önce yapılır.|83
+D|Öznitelik örneklemesi|Hatalı onay oranını bulmak öznitelik örneklemesidir.|Sonuç yüzdeyle ifade edilir.|80
+Y|Değişken örnekleme|Değişken örnekleme kaç tane sorusunu yanıtlar.|"Ne kadar?" sorusunu yanıtlar.|80
+D|Beta riski|Beta riskinde denetçi etkisiz kontrole güvenir.|Görüş açısından daha tehlikelidir.|81
+D|Tabakalı örnekleme|Büyük ve küçük işlemlerin ayrı gruplanması tabakalı örneklemedir.|Homojen alt gruplardan seçim yapılır.|80
+Y|Örnekleme|Örnekleme, popülasyonun tamamının incelenmesidir.|%100'den azının incelenmesidir.|79
+@q senaryo|4|Alfa ve beta|81
+Denetçi 30 kaydın hepsini doğru bulup kontrolü etkin sayıyor. Oysa denetim dışında kalan kayıtlarda kontrol çoğunlukla çalışmamış. Hangi hata oluşmuştur?
+* Beta riski ~ Etkisiz kontrol etkin sayılmıştır.
+- Alfa riski ~ Etkin kontrolün etkisiz sayılmasıdır.
+- Doğal risk ~ Kontrol öncesi risktir.
+- Artık risk ~ Kontrollerden sonra kalan risktir.
+- Kontrol riski ~ Örnekleme sonucuna ilişkin hata değildir.
+= Kötü kontrole "iyi" demek: beta.
+@q karsilastirma|3|Örnekleme|80
+Denetçi (I) onaysız işlem oranını, (II) yanlış faturaların toplam TL etkisini, (III) hile izi bulunup bulunmadığını araştırıyor. Yöntemler nedir?
+* Öznitelik – değişken – keşif ~ Oran, tutar, tek önemli olay.
+- Değişken – öznitelik – keşif ~ İlk iki yöntem ters eşleşmiştir.
+- Keşif – değişken – öznitelik ~ Hile keşif, oran özniteliktir.
+- Tabakalı – dur ya da git – keşif ~ I ve II tanıma uymaz.
+- Öznitelik – keşif – değişken ~ II tutar sorusudur.
+= Kaç, ne kadar, var mı?
+@topic y12|2|Denetim süreci, sürekli denetim ve rapor|84-94
+@t surekli|Entegre test tesisi (ITF)|Gerçek sistemde test verisiyle birlikte işleme|89
+@t surekli|SCARF/EAM|Önemli işlemleri seçip kaydeden yerleşik denetim modülü|89
+@t surekli|Anlık görüntü|İşlemin öncesini ve sonrasını kaydetme|90
+@t surekli|Denetim kancası|İstenmeyen işlemi erken fark ettiren yerleşik uyarı|90
+@t surekli|CIS|Seçilen işlemi paralel simülasyonla doğrulama|90
+@t gorus|Olumlu görüş|Önemli eksiklik ve kapsam sınırı yok|92
+@t gorus|Şartlı görüş|Önemli eksiklik var fakat bütünü etkilemiyor|92
+@t gorus|Olumsuz görüş|Önemli eksiklik bilgi sistemlerinin bütününü etkiliyor|92
+@t gorus|Görüş bildirmekten kaçınma|Kanıt yetersiz ve kapsam sınırı yaygın|92
+@l
+# Üç aşama|84
+**Planlama → gerçekleştirme → raporlama.**
+Planlama: amaç ve kapsam → ekip → risk değerlendirmesi → başlangıç programı (s. 85). Amaç, çalışmayı **yüksek riskli** alana yoğunlaştırmaktır.
+Tasarımı incelemede: kontrol olasılığı veya etkiyi azaltıyor mu? (s. 88)
+# Sürekli denetim teknikleri|89
+ITF: test verisi gerçek ortamda; bitince **temizlenir**. SCARF: şüpheli işlemi kaydeder. Snapshot: önce ve sonra. Hook: erken uyarı. CIS: paralel simülasyon.
+# Hangi görüş?|92
+| Sorun | Bütünü etkilemiyor | Bütünü etkiliyor |
+| Kontrol eksikliği | Şartlı | **Olumsuz** |
+| Kanıt yok / kapsam sınırı | Şartlı | **Kaçınma** |
+Hiç sorun yoksa **olumlu**.
+! Kötü kontrol **olumsuza**, kanıt bulamama **kaçınmaya** götürür.
+Kapanış toplantısı: bulguları doğrula, önerileri konuş, uygulama tarihlerini belirle (s. 92). Önceki dönem bulguları da rapora alınır.
+@s
+D|Denetim görüşü|Yaygın önemli kontrol eksikliği olumsuz görüşe yol açar.|Bilgi sistemlerinin bütününü etkiler.|92
+Y|Denetim görüşü|Yeterli kanıt bulunamayan yaygın durumda olumlu görüş verilir.|Görüş bildirmekten kaçınılır.|93
+D|Planlama|Denetim planlamasında ekip oluşturulduktan sonra riskler değerlendirilir.|Ardından başlangıç programı hazırlanır.|85
+Y|ITF|ITF'de kullanılan test verilerinin üretimden silinmesine gerek yoktur.|Testten sonra temizlenmelidir.|89
+D|Anlık görüntü|Anlık görüntü, işlemin öncesini ve sonrasını kaydeder.|İşlem adımları karşılaştırılır.|90
+Y|Rapor|Önceki yılın giderilmemiş bulguları yeni raporda yer almaz.|Durumları değerlendirilir.|92
+D|Kapanış toplantısı|Kapanış toplantısında iyileştirme için tarih belirlenebilir.|Bulguların doğruluğu da konuşulur.|92
+Y|Planlama|Planlamanın amacı bütün sistemlere eşit süre ayırmaktır.|Yüksek riskli alana odaklanmaktır.|86
+@q senaryo|3|Denetim görüşü|92
+Denetçi, bir uygulamadaki önemli eksikliği doğruluyor; diğer sistemler sağlam. Bilgi sistemlerinin bütünü etkilenmiyor. Hangi görüş uygundur?
+* Şartlı görüş ~ Önemli ama yaygın olmayan eksikliktir.
+- Olumsuz görüş ~ Bütünü etkilemiyor.
+- Görüş bildirmekten kaçınma ~ Kanıt bulunmuştur.
+- Olumlu görüş ~ Önemli eksiklik vardır.
+- Önermeli görüş ~ Böyle bir görüş türü yoktur.
+= Sorun var, yaygın değil: şartlı.
+@q denetim|4|Denetim görüşü|93
+Firma, sistemlerinin çoğuna erişim vermiyor; denetçi görüş oluşturacak kanıtı toplayamıyor. Sonuç ne olmalıdır?
+* Görüş bildirmekten kaçınma ~ Yaygın kapsam kısıtlaması vardır.
+- Olumsuz görüş ~ Kontrollerin kötü olduğu kanıtlanamamıştır.
+- Şartlı görüş ~ Kısıtlama sınırlı değildir.
+- Olumlu görüş ~ Yeterli kanıt yoktur.
+- Raporda erişim engelinden söz etmeme ~ Nedenler açıklanmalıdır.
+= Bilmiyorsan "kötü" deme; kaçın.

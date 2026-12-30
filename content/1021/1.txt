@@ -1,0 +1,387 @@
+@topic p1|1|Proje, program ve portföy|1-15
+@t proje|Proje|Başlangıcı ve sonu olan, özgün bir ürün, hizmet veya sonuç üreten çalışma|1
+@t proje|Program|Birbiriyle ilişkili birden çok çalışmanın ortak amaç için koordine edilmesi|12
+@t proje|Portföy|Finansal ve stratejik amaçlar için birlikte seçilip yönetilen çalışmalar topluluğu|11
+@t organ|Fonksiyonel organizasyon|Proje yöneticisinin yetkisinin sınırlı, bölüm yöneticisinin güçlü olduğu yapı|13
+@t organ|Proje yapılı organizasyon|Proje yöneticisinin tam yetkili, ekibin yalnız projeye bağlı olduğu yapı|14
+@t organ|Matris organizasyon|Yetkinin proje ve bölüm yöneticileri arasında paylaşıldığı yapı|15
+@l
+# Projeyi proje yapan nedir?|1
+**Geçici, özgün, belirli hedefe ve kısıtlara sahip** çalışma. Kısıtlar: **kapsam, zaman, maliyet**.
+Süreçler (s. 2-4): **başlatma → planlama → yürütme → kontrol → kapanış**.
+> Aynı sunucunun her gün yedeklenmesi operasyondur; yeni yedekleme sistemine geçiş projedir.
+# Proje, program, portföy|11
+| | Odak |
+| Proje | Tek özgün sonuç |
+| Program | İlişkili projelerin **koordinasyonu** |
+| Portföy | Doğru projeleri **seçme ve önceliklendirme** |
+**Program** birbirine benzer ve bağımlı projeleri, **portföy** benzer olmayan projeleri de yönetir (s. 13).
+# Organizasyon yapısı|13
+| Yapı | Proje yöneticisinin yetkisi |
+| Fonksiyonel | **Az** |
+| Matris | **Paylaşılmış** |
+| Proje yapılı | **Tam** |
+! Matris yapının zorluğu, çalışanın **iki yöneticiye** bağlı olmasıdır (s. 15).
+@s
+D|Proje|Her proje özgün bir ürün, hizmet veya sonuç ortaya çıkarır.|Geçicidir; başlangıcı ve bitişi vardır.|1
+Y|Portföy|Portföydeki tüm projeler birbirine bağımlı olmak zorundadır.|Ortak finansal ve stratejik amaç için yönetilirler.|11
+D|Program|Program yönetimi projeler arasındaki bağımlılıkları yönetir.|Kaynakları da koordine eder.|13
+Y|Fonksiyonel yapı|Fonksiyonel yapıda proje yöneticisi tüm kaynaklarda tam yetkilidir.|Yetkisi sınırlıdır; kaynakları bölüm yöneticisi yönetir.|13
+D|Matris|Matris yapıda çalışan hem bölüm hem proje yöneticisine karşı sorumludur.|Yetki paylaşılmıştır.|15
+Y|Proje|Rutin olarak her gün tekrarlanan işlem projenin tipik örneğidir.|Rutin işlem operasyondur.|1
+D|Proje süreçleri|Kontrol, performansın hedefle karşılaştırılıp sapmanın düzeltilmesini sağlar.|Yürütmeyle birlikte ilerler.|3
+Y|Proje süreçleri|Kapanış, projenin ilk sürecidir.|İlk süreç başlatmadır.|2
+@q karsilastirma|3|Program|12
+Banka, mobil uygulamayı yenileme, müşteri verisini taşıma ve şubeleri eğitme projelerini tek dönüşüm hedefi için bağımlılıklarıyla yönetiyor. Bu nedir?
+* Program ~ İlişkili projeler ortak amaç için koordine ediliyor.
+- Portföy ~ Yatırım seçimi ve önceliklendirme değil, koordinasyon anlatılıyor.
+- Tek bir proje ~ Birden çok proje vardır.
+- Fonksiyonel organizasyon ~ Bu yetki yapısıdır.
+- Rutin operasyon ~ Özgün dönüşüm hedefi vardır.
+= Bağlı projeler: program.
+@q denetim|4|Organizasyon|13
+Kritik projede proje yöneticisi gecikmeden sorumlu, ancak ekip ve bütçeyi bölüm müdürleri yönetiyor ve yöneticinin hiçbir talebini uygulamıyor. En doğru bulgu hangisidir?
+* Proje yöneticisinin sorumluluğu ile yetkisi uyumsuzdur ~ Fonksiyonel yapının tipik zayıflığıdır.
+- Proje portföyünde gereğinden fazla proje bulunmaktadır ~ Buna ilişkin bilgi yoktur.
+- Proje yöneticisi tam yetkiyle hatalı karar vermiştir ~ Kaynak yetkisi bulunmamaktadır.
+- Projenin kapsam tanımı teknik olarak ayrıntılıdır ~ Sorun yetkidir.
+- Bölüm müdürlerinin projeye katılması yasaktır ~ Matris/fonksiyonel yapıda katılabilirler.
+= Sorumluluk var, yetki yoksa sorun var.
+@topic p2|1|Proje rolleri ve kalite|15-26
+@t projrol|Proje sponsoru|Projeyi sahiplenen, kaynak ve üst düzey destek sağlayan kişi|15
+@t projrol|Proje yöneticisi|Takvimi, riskleri ve ekibin günlük çalışmasını yöneten kişi|17
+@t projrol|Yürütme komitesi|Önemli karar, risk, maliyet ve zamanı gözeten üst yapı|16
+@t projrol|Kullanıcı yönetimi|Gereksinim, kabul testi ve eğitimi iş açısından izleyen grup|16
+@t projrol|Kalite güvence|Çıktının gereksinime ve standarda uygunluğunu izleyen işlev|22
+@l
+# Kim ne yapar?|15
+**Sponsor** iş gerekçesini, bütçeyi ve faydayı sahiplenir. **Proje yöneticisi** günlük yürütmeyi yönetir. **Komite** gözetir ve önemli kararları alır.
+! Proje yöneticisi **teknik uzman olmak zorunda değildir**; ancak doğru soruyu soracak ve yanıtı anlayacak kadar teknik bilgi taşır (s. 19).
+# Yetkinlikler|17
+Deneyim, liderlik, teknik kavrayış, iletişim, planlama, risk ve kriz yönetimi, öğrenmeye açıklık.
+# Kalite|22
+**Kalite planlama** standartları belirler; **güvence** sürecin uygunluğunu izler; **kontrol** ürünü test eder. İç kalite güvence kurum içinde, dış kalite güvence bağımsız taraflarla yürütülür.
+Güvenlik ekibi tasarımdan itibaren projeye katılır (s. 24).
+@s
+Y|Proje yöneticisi|Proje yöneticisi projedeki en iyi yazılımcı olmak zorundadır.|Teknik uzmanlık değil, yeterli teknik kavrayış gerekir.|19
+D|Sponsor|Sponsor projenin iş gerekçesini ve beklenen faydasını sahiplenir.|Üst düzey destek sağlar.|15
+D|Komite|Yürütme komitesi maliyet, zaman ve riskleri gözetir.|Önemli kararları alır.|16
+Y|Kalite güvence|Kalite güvence ancak ürün teslim edildikten sonra başlar.|Süreç boyunca uygulanır.|22
+Y|Kullanıcı|Kullanıcı yönetiminin gereksinim tanımlamada rolü yoktur.|Gereksinim, test senaryosu ve kabulü izler.|16
+D|Güvenlik ekibi|Güvenlik ekibi tasarımda da görev alır.|Güvenlik yalnız canlı öncesi test değildir.|24
+D|Proje yöneticisi|Doğru teknik soruları sorabilmek proje yöneticisi için önemlidir.|Yanıtın projeye etkisini anlamalıdır.|19
+Y|Kalite|Kalite kontrol ile kalite planlama tamamen aynıdır.|Planlama ölçütü belirler; kontrol çıktıyı test eder.|22
+@q karsilastirma|3|Proje rolleri|15
+"Bütçe ve beklenen iş faydası bana aittir" diyen kişi ile "Haftalık takvimi ve ekibi ben yürütürüm" diyen kişi sırasıyla kimdir?
+* Sponsor – proje yöneticisi ~ Sahiplik ve yürütme.
+- Proje yöneticisi – sponsor ~ Eşleşme terstir.
+- Kalite güvence – kullanıcı ~ İkisi de verilen işi yönetmez.
+- Kullanıcı yönetimi – komite ~ Haftalık yürütme komite işi değildir.
+- Güvenlik ekibi – sponsor ~ Eşleşmez.
+= Neden yapıyoruz sponsor, nasıl ilerliyoruz yönetici.
+@q denetim|4|Kalite güvence|22
+Yazılım canlıya alınacak. Hiçbir aşamada kalite standardı belirlenmemiş; son gün yalnız geliştirici ürüne bakıp "çalışıyor" diyor. En temel eksik hangisidir?
+* Kalite güvencenin proje boyunca planlanmamış olması ~ Son bakış bütün sürecin yerini tutmaz.
+- Yazılımın bir portföy içinde bulunmaması ~ Kalite sorununu çözmez.
+- Proje yöneticisinin yazılım yazmamış olması ~ Bu bir zorunluluk değildir.
+- Sponsorun haftalık kod incelemesine katılmaması ~ Sponsorun görevi değildir.
+- Kullanıcıların kaynak koda erişmemesi ~ Kalite güvence bunun üzerine kurulmaz.
+= Kalite son güne bırakılmaz.
+@topic p3|1|Fizibilite, hedef ve iş kırılım yapısı|27-29, 46-50
+@t hedef|Fizibilite|Çözümün ihtiyaca, bütçeye, zamana ve kaynağa uygunluğunu araştıran ön çalışma|27
+@t hedef|İş olurluk|Yatırımın değerini, maliyetini, riskini ve seçeneklerini gösteren gerekçe|48
+@t hedef|SMART hedef|Belirli, ölçülebilir, erişilebilir, ilgili ve süreli hedef|46
+@t hedef|Nesne kırılım yapısı|Üretilecek ürünün parçalara ayrılması|47
+@t hedef|İş kırılım yapısı (WBS)|Teslimatı gerçekleştirmek için gereken görevlerin parçalara ayrılması|47
+@t hedef|Çalışma paketi|Sorumlusu, süresi ve maliyeti tahmin edilebilen küçük teslimat birimi|48
+@l
+# Fizibilite|27
+Kapsam → mevcut durum → gereksinim → yaklaşım → değerlendirme → resmi gözden geçirme.
+Fizibilite **kesin başarı garantisi değildir**; proje daha en başta durdurulabilir. Denetçi varsayımların, alternatiflerin ve maliyet-faydanın yazılı olup olmadığını inceler (s. 29).
+# SMART|46
+**Specific, Measurable, Achievable, Relevant, Time-bound**.
+> "Sistemi iyileştir" yerine "Haziran sonuna kadar yanıt süresini 4 saniyeden 2 saniyeye indir" yazılır.
+# Nesneden işe|47
+Önce ürünün **nesne** kırılımı, sonra yapılacak **iş** kırılımı hazırlanır. En üst düzey projeyi veya nihai teslimatı temsil eder; dallar aynı derinlikte olmak **zorunda değildir** (s. 48).
+Çalışma paketi benzersizdir ve ölçülebilir teslimat üretir; kitap örneğinde süre için ortalama 10 gün sınırı verilir.
+@s
+D|Fizibilite|Fizibilite, uygulanamaz projenin erken durdurulmasını sağlayabilir.|Zaman ve kaynak kaybını azaltır.|28
+Y|SMART|"Mümkün olduğunca iyi yap" ölçülebilir SMART hedeftir.|Belirli ve ölçülebilir değildir.|46
+D|WBS|İş kırılım yapısı görevleri yönetilebilir parçalara ayırır.|En üstünde nihai teslimat bulunur.|47
+Y|WBS|WBS'deki bütün dallar aynı ayrıntı düzeyinde olmak zorundadır.|Zorunlu değildir.|48
+D|İş olurluk|İş olurluk projenin yatırım değerini ve risklerini değerlendirir.|Kararı destekler.|48
+Y|Fizibilite|Fizibilite çalışması yazılım tamamlandıktan sonra ilk kez yapılır.|Erken aşamada yapılır.|27
+D|SMART|SMART hedefin tamamlanma zamanı bellidir.|Süreli olması gerekir.|46
+Y|Çalışma paketi|Çalışma paketi projenin tüm işlerini tek satırda gösteren özetidir.|Yönetilebilir küçük teslimattır.|48
+@q senaryo|3|SMART|46
+Hangi hedef SMART niteliğini en iyi taşır?
+* 31 Mayıs'a kadar çağrı bekleme süresini ortalama 5 dakikadan 2 dakikaya indirmek ~ Belirli, ölçülebilir ve sürelidir.
+- Çağrı merkezini dünyada en iyi hizmet veren birim yapmak ~ Ölçüt ve süre yoktur.
+- Tüm çalışanların daha iyi performans göstermesini sağlamak ~ Belirsizdir.
+- Mümkün olan en kısa zamanda sistemi hızlandırmak ~ Hedef değeri ve süre yoktur.
+- Müşterilerin çok daha mutlu olmasına çalışmak ~ Ölçülebilir değildir.
+= Sayı + hedef + tarih.
+@q denetim|4|Fizibilite|29
+Maliyeti 50 milyon TL olan projede yalnızca tek ürünün satış sunumu var; alternatif, fayda hesabı ve kullanıcı gereksinimi yok. Denetçi neye dikkat çekmeli?
+* Fizibilite ve iş olurluk gerekçesinin yetersizliğine ~ Karar varsayımları doğrulanmamıştır.
+- Sunumun yeterince renkli olmamasına ~ Karar kalitesiyle ilgisi yok.
+- Tek ürün olduğu için uygulamanın geciktirilmesine ~ Asıl eksik karşılaştırma ve gereksinimdir.
+- Projenin en az üç yıl sürmesi gerektiğine ~ Süre böyle belirlenemez.
+- Kullanıcıların satın alma kararına hiç katılamayacağına ~ Kullanıcı gereksinimi gerekir.
+= Büyük harcama öncesi neden bu, neden şimdi?
+@topic p4|1|Maliyet tahmini ve ekonomik değer|29-34, 188-190
+@t tahmin|Benzer tahmin|Geçmişte yapılmış eş nitelikteki işe bakarak hızlı kestirim|29
+@t tahmin|Parametrik tahmin|Geçmiş veriyi birim maliyet ve büyüklükle kullanma|29
+@t tahmin|Aşağıdan yukarıya tahmin|Her faaliyeti ayrı hesaplayıp toplama; en ayrıntılı yöntem|29
+@t tahmin|Fonksiyon nokta analizi|Girdi, çıktı, sorgu, dosya ve arayüz sayılarından yazılım büyüklüğünü bulma|32
+@t ekonomi|TCO|Edinim, işletim/bakım ve sonlandırma maliyetlerinin toplamı|188
+@t ekonomi|ROI|Net kazancın toplam yatırım maliyetine oranı|188
+@t ekonomi|NPV|Gelecek nakit akışlarının bugünkü değerinden yatırım maliyetinin düşülmesi|65
+@l
+# Hangi tahmin?|29
+| Yöntem | Hız | Doğruluk |
+| Benzer | Çok hızlı | Sınırlı |
+| Parametrik | Orta | Veriye bağlı |
+| Aşağıdan yukarı | Yavaş | **En yüksek** |
+> 100 ekranlık projede ekran başına geçmişte 2 gün harcandıysa parametrik tahmin 200 gündür.
+Gerçek maliyet, proje ilerledikçe önceki harcamalardan yapılan tahmindir.
+# Fonksiyon noktası|32
+**5 ölçü:** kullanıcı girdisi, çıktı, sorgu, dosya, harici arayüz. Basit/orta/karmaşık ağırlığıyla çarpılır; genel karmaşıklık ayrıca değerlendirilir.
+! Kod satırı sayısı **fonksiyon noktasının ölçülerinden biri değildir**.
+# TCO ve ROI|188
+TCO = ilk maliyet + işletme/bakım + sonlandırma.
+ROI = **(toplam fayda − toplam maliyet) / toplam maliyet × 100**.
+> Maliyet 25.000, fayda 40.000 ise ROI = 15.000/25.000 = **%60** (s. 189).
+@s
+D|Aşağıdan yukarı|Aşağıdan yukarı tahmin genellikle en doğru fakat en zaman alan yöntemdir.|Her iş ayrı incelenir.|29
+Y|Benzer tahmin|Benzer tahmin her faaliyetin ayrı ayrı hesaplanmasıdır.|Bu aşağıdan yukarı yöntemdir.|29
+D|Fonksiyon noktası|Fonksiyon noktası dosya ve harici arayüz sayılarını kullanır.|Toplam beş ölçü vardır.|32
+Y|Fonksiyon noktası|Fonksiyon noktasının doğrudan ölçüsü yazılımcı sayısıdır.|Yazılım işlevleri sayılır.|32
+D|TCO|TCO yalnız satın alma fiyatı değil, bakım ve sonlandırmayı da kapsar.|Yaşam döngüsünün maliyetidir.|188
+Y|ROI|Maliyet 100, fayda 120 ise ROI %120'dir.|(120−100)/100 = %20'dir.|188
+D|NPV|NPV gelecek nakit akışlarını bugünkü değere getirir.|Projeleri karşılaştırmaya yardımcı olur.|65
+Y|Parametrik tahmin|Parametrik tahmin geçmiş veri kullanmaz.|Geçmiş birim veriyi yeni ölçekle kullanır.|29
+@q senaryo|3|ROI|188
+Yatırımın bütün maliyeti 80.000 TL, toplam faydası 100.000 TL ise ROI yüzde kaçtır?
+* 25 ~ (100.000 − 80.000) / 80.000 = %25.
+- 20 ~ Payda yanlışlıkla fayda alınmıştır.
+- 80 ~ Maliyetin faydaya oranıdır.
+- 125 ~ Fayda/maliyet oranıdır, net kazanç değildir.
+- 180 ~ Maliyet ve fayda toplanmıştır.
+= Önce net kazanç, sonra maliyete böl.
+@q karsilastirma|3|Maliyet tahmini|29
+Üç bilgi var: (I) geçmişte benzer proje 1 milyon sürdü, (II) 1 ekranın ortalaması 10 saat, (III) bütün alt işler tek tek ölçüldü. Yöntemler nedir?
+* Benzer – parametrik – aşağıdan yukarı ~ Geçmiş, birim, ayrıntı.
+- Parametrik – benzer – aşağıdan yukarı ~ I birim oranı değildir.
+- Aşağıdan yukarı – parametrik – benzer ~ I ayrıntılı değil.
+- Benzer – aşağıdan yukarı – parametrik ~ II tüm işleri ölçmez.
+- Parametrik – aşağıdan yukarı – fonksiyon noktası ~ I ve III eşleşmez.
+= Tek geçmiş, birim veri, ayrıntılı iş.
+@topic p5|1|Gantt, PERT, CPM ve zaman kutulama|34-43
+@t takvim|Gantt şeması|Görevleri takvim üzerinde yatay çubuklarla gösterme|36
+@t takvim|PERT|İyimser, olası ve kötümser süreyi kullanan belirsiz süre tahmini|39
+@t takvim|CPM|Kesin süreli faaliyetlerde en uzun yolu ve proje süresini bulma|40
+@t takvim|Kritik yol|Ağdaki en uzun yol; faaliyetlerinin bolluğu sıfırdır|41
+@t takvim|Sarkma süresi|Projenin bitişini geciktirmeden faaliyetin gecikebileceği süre|41
+@t takvim|Zaman kutulama|Bitiş tarihini sabit tutup işi buna göre düzenleme|42
+@t bagimlilik|Zorunlu bağımlılık|İşin doğası gereği sırası değiştirilemeyen ilişki|39
+@t bagimlilik|İsteğe bağlı bağımlılık|Tercihle sıraya konulan, değiştirilebilen ilişki|39
+@t bagimlilik|Dış bağımlılık|Projenin kontrolünde olmayan tarafa bağlı ilişki|39
+@l
+# Gantt|36
+Görev, süre, ilerleme ve kilometre taşını gösterir. Küçük projede kullanışlıdır; 30'dan fazla aktivitede okunması zorlaşabilir. En büyük eksiği **öncelikleri göstermemesidir** (s. 37).
+# PERT ile CPM|39
+| | PERT | CPM |
+| Süre | **Belirsiz**, üç tahmin | **Kesinleşmiş** |
+| Odak | Olay | Faaliyet |
+| Amaç | Olasılıklı süre | Kritik yol |
+PERT beklenen süre = **(iyimser + 4×olası + kötümser) / 6**. Standart sapma = **(kötümser − iyimser) / 6** (s. 40).
+> Süreler 4, 6 ve 14 gün ise (4 + 24 + 14)/6 = **7 gün**.
+# Kritik yol|40
+En uzun yol, projenin **en kısa tamamlanma süresini** belirler. Kritik işteki bir günlük gecikme genellikle projeyi bir gün geciktirir. Sarkma payı olan işi önce kaynak olarak değerlendir.
+# Zaman kutulama|42
+Parkinson Yasası'na dayanır: iş, ayrılan süreye yayılır. Süre sabittir; kalite kontrolü **kaldırılmaz**.
+@s
+D|CPM|Kritik yol üzerindeki faaliyetin sarkma süresi sıfırdır.|Bu işin gecikmesi projeyi geciktirebilir.|41
+Y|CPM|Kritik yol en az faaliyet bulunan en kısa yoldur.|Toplam süresi en uzun yoldur.|41
+Y|PERT|PERT yalnızca kesin ve tek süre tahmini kullanır.|Üç süre tahmini kullanır.|39
+D|Gantt|Gantt şeması görevlerin takvimdeki süresini gösterir.|Kilometre taşlarını da gösterebilir.|36
+Y|Zaman kutulama|Zaman kutulama son teslim tarihini sınırsız uzatır.|Süreyi sınırlandırır.|42
+D|Bağımlılık|Beton dökülmeden duvarın çıkılmaması zorunlu bağımlılıktır.|Fiziksel sıra değiştirilemez.|39
+D|Kritik yol|Kritik yoldaki işlerin paralel hale getirilmesi toplam süreyi kısaltabilir.|Hızlı izleme yöntemidir.|42
+Y|Gantt|Gantt şemasının en güçlü yanı faaliyetlerin önceliğini göstermesidir.|Öncelikleri göstermemesi dezavantajıdır.|37
+@q senaryo|3|PERT|39
+Bir iş için iyimser 3, en olası 5, kötümser 13 gündür. PERT beklenen süresi nedir?
+* 6 gün ~ (3 + 4×5 + 13) / 6 = 36/6.
+- 5 gün ~ Yalnızca olası süre alınmıştır.
+- 7 gün ~ Üç tahmin aritmetik ortalanmıştır.
+- 8 gün ~ Ağırlık doğru kullanılmamıştır.
+- 21 gün ~ Üç süre toplanmıştır.
+= Ortadaki süreyi dört say, toplam altıya böl.
+@q senaryo|4|CPM|40
+İki yol var: A-B-D süreleri 4+6+3, A-C-D süreleri 4+3+3. C iki gün gecikiyor. Proje bitişi nasıl etkilenir?
+* Etkilenmez; C'nin yolu yine kritik yolun altında kalır ~ A-B-D 13, A-C-D 12 gün olur.
+- İki gün uzar ~ C, B kadar sürmedikçe bitişi etkilemez.
+- Bir gün uzar ~ C yolu 10'dan 12'ye çıkar, 13 aşılmaz.
+- İki gün kısalır ~ Gecikme süreyi kısaltmaz.
+- Kritik yol tamamen ortadan kalkar ~ En uzun yol A-B-D kalır.
+= Gecikme sarkma payından küçükse bitiş aynı.
+@topic p6|1|Proje üçgeni, kontrol ve değişiklik|44-56
+@t kisit|Kapsam|Proje içinde yapılacak ve yapılmayacak iş|44
+@t kisit|Zaman|Başlangıç, bitiş ve takvim sınırı|44
+@t kisit|Maliyet|Proje için ayrılan ve harcanan para|44
+@t kontrolp|Scope creep|Onay ve etki incelemesi yapılmadan işlerin büyümesi|171
+@t kontrolp|Değişiklik Kontrol Kurulu (CCB)|Değişikliğin etkisini inceleyip onaylayan grup|55
+@t kontrolp|Taban çizgisi|Sapmaların karşılaştırıldığı onaylı plan veya tasarım|52
+@l
+# Üçgen|44
+**Kapsam, zaman ve maliyet** birbirini etkiler; kalite bu dengeden etkilenir.
+| Değişen | Muhtemel sonuç |
+| Kapsam artar | Süre ve maliyet artabilir |
+| Bitiş öne çekilir | Kaynak/maliyet artar veya kapsam küçülür |
+| Maliyet azalır | Süre uzar, kapsam veya kalite azalır |
+# Kontrol|52
+Durumu plan ve bütçeyle karşılaştır, sapmayı erken bul, düzelt. Kontrol sistemi erken uyarı verir.
+Kişi eklemek fikir çatışması doğurabilir. Fazla mesai **ölçülü** kullanılır; ekibi yorup verimi düşürebilir (s. 53).
+# Kapsam değişikliği|54
+1. Talebi yaz
+2. Zaman, maliyet, kalite ve risk etkisini incele
+3. CCB onayla/ret/ertele
+4. Kabulse planı ve WBS'yi güncelle
+5. Uygula ve izle
+! Onaysız küçük eklemeler birikirse **scope creep** olur (s. 171).
+@s
+D|Proje üçgeni|Kapsamı artıran değişiklik zaman veya maliyeti de etkileyebilir.|Üç kısıt birlikte yönetilir.|44
+Y|Değişiklik|Geliştirici yararlı gördüğü özelliği CCB'ye sormadan eklemelidir.|Önce etki incelemesi ve onay gerekir.|55
+D|Kontrol|Gerçekleşen durum onaylı planla karşılaştırılır.|Sapma erken belirlenir.|52
+Y|Proje üçgeni|Maliyet azaltıldığında kapsam ve süre hiçbir zaman etkilenmez.|Diğer kısıtları veya kaliteyi etkileyebilir.|44
+D|Fazla mesai|Aşırı fazla mesai ekibin verimini düşürebilir.|Ölçülü kullanıldığında ise katkı yapabilir.|53
+Y|Scope creep|Scope creep, kapsamın onaylı ve ölçülü azaltılmasıdır.|İşlerin kontrolsüz büyümesidir.|171
+D|CCB|Değişiklik Kontrol Kurulu talebi reddedebilir veya erteleyebilir.|Etkisi uygun olmayabilir.|55
+Y|Taban çizgisi|Taban çizgisi her çalışanın kendi seçtiği farklı hedeftir.|Onaylı ortak plandır.|52
+@q senaryo|3|Proje üçgeni|44
+Müşteri kapsam aynı kalsın, bitiş üç ay öne çekilsin istiyor. Kalite de düşürülmeyecek. En olası etki hangisidir?
+* Ek kaynak ve maliyet ~ Aynı işi daha kısa sürede yapmak kaynak gerektirir.
+- Kaynak ihtiyacının azalması ~ Hız daha fazla kaynak isteyebilir.
+- Kapsamın kendiliğinden küçülmesi ~ Müşteri buna izin vermiyor.
+- Kaliteyi azaltma zorunluluğu ~ Soru kaliteyi sabit tutuyor.
+- Üç kısıtın da değişmeden kalması ~ Süre zaten değişiyor.
+= Zaman azaldı, kapsam sabit: genellikle para arttı.
+@q denetim|4|Kapsam değişikliği|55
+Projede 27 yeni özellik eklenmiş. Hiçbirinde etki incelemesi, bütçe güncellemesi veya CCB kararı yok. En doğru sonuç nedir?
+* Kontrolsüz kapsam büyümesi yaşanmıştır ~ Onay süreci atlanmıştır.
+- Çevik proje olduğu için onay gerekmez ~ Çevik yaklaşım değişikliği kontrolsüz hale getirmez.
+- Bütçe değişmediyse kapsam da değişmemiştir ~ Yeni özellikler kapsamı büyütür.
+- Özellikler sorun çözüyorsa kayıt gerekmez ~ İzlenebilirlik ve karar yine gerekir.
+- Eklemelerin projenin bitişinden sonra test edilmesi gerekir ~ Etki önce değerlendirilmelidir.
+= Değişiklik serbest olabilir, kontrolsüz olamaz.
+@topic p7|1|Proje risk yönetimi|57-71
+@t riskyanit|Riskten kaçınma|Planı değiştirerek tehlikeyi tamamen ortadan kaldırma|68
+@t riskyanit|Riski azaltma|Olasılığı veya etkiyi düşürme|67
+@t riskyanit|Riski transfer etme|Mali etkinin veya sorumluluğun bir bölümünü başkasına aktarma|69
+@t riskyanit|Riski paylaşma|Tarafların sonuçları belirli oranda üstlenmesi|69
+@t riskyanit|Riski kabul etme|Önlem almadan belirsizliği izleme|70
+@t riskolc|Olasılık|Bir olayın gerçekleşme ihtimali|63
+@t riskolc|Etki|Olay olduğunda zaman, maliyet, kapsam veya kaliteye verdiği zarar|63
+@t riskolc|Belirlenememe|Olayın yaklaştığını önceden fark etmenin güçlüğü; 5 puan "çok geç" demektir|64
+@l
+# Belirsizlik|57
+Risk, proje hedeflerini **olumlu veya olumsuz** etkileyebilecek belirsizliktir. Bu ders ağırlıkla kayıp riskini ele alır.
+# Risk süreci|62
+1. **Belirle**
+2. **Ölç ve önceliklendir**
+3. **Yanıt geliştir**
+4. **İzle ve güncelle**
+Olasılık × etki ile önem bulunur; üçlü modelde **belirlenememe** de katılır. Her bileşen 1-5 puan alır, sonuç **1-125** aralığındadır (s. 64).
+> Olasılık 4, etki 5, belirlenememe 3 ise risk puanı 60'tır.
+# Beş yanıt|67
+| Yanıt | Örnek |
+| Azalt | Yedek ekip hazırla |
+| Kaçın | Desteklenmeyen teknolojiyi kullanma |
+| Aktar | Sigorta |
+| Paylaş | Ortak girişim |
+| Kabul et | Düşük riski izle |
+Belirlenememede **5 en kötü** puandır: risk fark edildiğinde artık çok geçtir.
+! **Aktarmak**, olayın gerçekleşme olasılığını sıfırlamaz.
+Risk sahipliği: iş yararı riski **sponsor**, projeyi etkileyen risk **proje yöneticisi** (s. 62).
+@s
+D|Risk|Risk proje hedefini etkileyebilecek belirsiz olaydır.|Ortaya çıkmış sorun değildir.|57
+Y|Risk transferi|Sigorta yaptırmak riskin olma ihtimalini sıfırlar.|Mali etkinin bir bölümünü aktarır.|69
+D|Risk ölçümü|Olasılık ve etki riskin önceliğini belirler.|Üçlü modelde belirlenememe de çarpılır.|64
+Y|Riskten kaçınma|Riskli teknolojiyi hiç kullanmamak riski kabul etmektir.|Bu riskten kaçınmadır.|68
+D|Risk azaltma|Yedek tedarikçi hazırlamak teslim gecikmesi riskini azaltabilir.|Etki veya ihtimali düşürür.|67
+Y|Risk kabulü|Risk kabul edildiğinde artık izlenmesine gerek yoktur.|Durum değişirse yeniden değerlendirilmelidir.|70
+D|Sorumluluk|Projenin iş yararına ilişkin riskin sahibi sponsordur.|Proje yürütme riski yöneticiyle ilgilidir.|62
+Y|Risk belirleme|Risk belirleme ancak sorun yaşandıktan sonra yapılır.|Önceden ve düzenli olarak yapılır.|61
+@q karsilastirma|3|Riske yanıt|67
+Şirket (I) desteklenmeyen eski teknolojiyi kapsamdan çıkarıyor, (II) sigorta alıyor, (III) alternatif sunucu hazırlıyor. Yanıtlar nedir?
+* Kaçınma – aktarma – azaltma ~ Kullanma, mali etkiyi aktar, etkiyi düşür.
+- Azaltma – kabul – aktarma ~ I kaynağı ortadan kaldırıyor.
+- Aktarma – kaçınma – azaltma ~ I ve II terstir.
+- Kabul – aktarma – kaçınma ~ III riski kaldırmaz, azaltır.
+- Paylaşma – azaltma – kabul ~ Yanıtlar uyuşmaz.
+= Kullanma, sigortala, yedekle.
+@q denetim|4|Risk ölçümü|64
+Üç risk vardır: A olasılık 5, etki 2; B olasılık 3, etki 5; C olasılık 4, etki 3. Yalnız olasılık×etki ile ilk önce hangisi incelenir?
+* B ~ Puanı 15'tir.
+- A ~ Puanı 10'dur.
+- C ~ Puanı 12'dir.
+- A ve C birlikte ~ B daha yüksektir.
+- Üçü eşit önceliklidir ~ Puanları farklıdır.
+= Çarp, sonra büyükten küçüğe sırala.
+@topic p8|1|EVA, fayda ve proje kapanışı|71-80
+@t eva|Kazanılan değer analizi (EVA)|Kapsam, maliyet ve takvim ölçümlerini birleştirip performansı gösteren teknik|71
+@t eva|Kaynak kullanımı yönetimi|Harcamanın plana uygunluğunun ölçülüp raporlandığı süreç|71
+@t kapanis|Öğrenilen dersler|Sorunların ve iyi uygulamaların sonraki projeler için kaydı|77
+@t kapanis|Fayda gerçekleştirme|Canlı kullanımda beklenen iş sonucunun ölçülmesi|73
+@l
+# Kazanılan değer analizi (EVA)|71
+**Kapsam, maliyet ve zaman çizelgesini** tek analizde birleştirir. Düzenli aralıklarla dört ölçüt karşılaştırılır:
+- Bugüne kadar gerçekleşen bütçe
+- Bugüne kadar gerçekleşen fiili harcama
+- Tamamlanacak tahmin
+- Tamamlanma süresi tahmini
+| Artısı | Eksisi (s. 72) |
+| Erken uyarı verir | Hesabı ve yorumu karmaşık olabilir |
+| Farklı ölçümleri birleştirir | Doğru ve güncel veri ister |
+| Karara veri sağlar | Ekibin öğrenmesi gerekir |
+> Yapılması gereken iş 100, yapılan iş 80, harcanan para 90 birim olsun. İş plandan 20 birim geride, harcama ise yapılan işin değerinden 10 birim fazladır.
+# Sapma varsa beş soru|71
+1. Sorun ne?
+2. Zamana, maliyete, performansa etkisi ne?
+3. Diğer işlere etkisi ne?
+4. Düzeltici hareket ne?
+5. Beklenen sonuç ne?
+# Kapanış|75
+Müşteri kabulü → belgeler ve açık sorunlar → kaynakların devri → sözleşme/kayıt kapanışı → dersler.
+Kapanış **resmi onay ve belge** ister. Fayda, canlı kullanım başladıktan sonra da izlenir (s. 73).
+# Denetçi|78
+Değişiklik kaydı, test sonucu, onay, yedek ve geri dönüş planı izlenebilir olmalıdır.
+@s
+D|EVA|EVA olası sapmaları erken fark etmeye yardım eder.|Erken uyarı sağlaması avantajlarındandır.|72
+Y|EVA|EVA yalnızca harcanan parayı ölçer, takvimle ilgilenmez.|Kapsam, maliyet ve zaman ölçümlerini bütünleştirir.|71
+D|EVA|EVA'nın güvenilir sonuç vermesi doğru ve güncel veriye bağlıdır.|Eksik veri analiz sonucunu bozar.|72
+Y|EVA|EVA büyük projelerde her zaman basit ve hızlı hesaplanır.|Büyük ve karmaşık projelerde hesap zaman alabilir.|72
+D|Kapanış|Müşteri kabulü kapanışta belgelenmelidir.|Teslimin beklentiyi karşıladığını gösterir.|76
+Y|Fayda|Projenin faydası kod yazımı bitince ölçülmeyi bırakır.|Canlı kullanımda izlenmelidir.|73
+D|Dersler|Öğrenilen dersler sonraki projelerin risklerini azaltabilir.|Sorunlar tekrarlanmayabilir.|77
+Y|Kapanış|Açık hatalar varsa kimseye devredilmeden proje kapatılabilir.|Açık konuların sorumlusu ve planı belirlenir.|76
+@q senaryo|3|EVA|71
+Proje yöneticisi yalnız harcama tutarını izliyor; işin takvimde nerede olduğunu ve ne kadarının bittiğini tek tabloda göremiyor. Hangi teknik bu ihtiyacı karşılar?
+* Kazanılan değer analizi ~ Kapsam, maliyet ve zamanı birleştirir.
+- Zaman kutulama yöntemi ~ Bitiş süresini sabitler, performansı ölçmez.
+- Benzer proje tahmini ~ Baştaki maliyet kestirimidir.
+- Nesne kırılım yapısı ~ Ürünün parçalarını gösterir.
+- Risk şiddet matrisi ~ Risklerin önceliğini gösterir.
+= EVA: iş, para ve takvim aynı tabloda.
+@q denetim|4|Kapanış|76
+Proje bitmiş sayılıyor; ancak müşteri kabul belgesi yok, üç kritik hata açık, bakım ekibine devir yapılmamış. Doğru değerlendirme hangisidir?
+* Kapanış koşulları tamamlanmamıştır ~ Onay, açık hata ve devir eksiktir.
+- Ekip dağıldıysa proje otomatik kapanmıştır ~ Resmi süreç tamamlanmalıdır.
+- Üç hata kapanışı hiçbir şekilde etkilemez ~ Sahipliği ve kabulü değerlendirilmelidir.
+- Bakım belgelerini müşteri hazırlamalıdır ~ Devir projenin sorumluluğudur.
+- Yalnız kabul belgesi eksiktir; hata ve devir normaldir ~ Üçü de sorundur.
+= Teslim et, kabul al, açık işi sahiplendir.
+@in p8
+@t kapanis|Maliyet kontrolü|Onaylı bütçedeki değişiklikleri zamanında ele alıp harcamayı izleme|74
+@t kapanis|Kabul onayı|Müşterinin teslimatı uygun bulduğunu imzayla belgelemesi|76

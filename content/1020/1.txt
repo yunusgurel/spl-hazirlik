@@ -1,0 +1,276 @@
+@topic y1|1|Strateji, misyon ve vizyon|7-13
+@t strateji|Misyon|İşletmenin varlık nedeni ve kuruluş amacı|8
+@t strateji|Vizyon|İşletmenin kendini gelecekte gördüğü yer ve rol|9
+@t strateji|Değerler|Çalışırken bağlı kalınacak etik ilkeler|9
+@t strateji|Strateji|Nihai amaca ulaşmak için belirlenen yol; ortalama 3-5 yıllık|10
+@t strateji|Temel yetkinlik|Müşteriye yarar sağlayan, rakipten ayıran, farklı alanlara uygulanabilen beceri|10
+@t strateji|Yeşil bilişim|Bilgi teknolojilerinin çevreye zararını en aza indirme anlayışı|9
+@l
+# Bilgi sistemi nedir?|7
+Planlama, kontrol, analiz ve karar için bilgiyi **toplayan, işleyen, saklayan, kullanan ve yayan** ilişkili unsurlar.
+# Misyon, vizyon, strateji|8
+| Kavram | Yanıtladığı soru |
+| Misyon | Neden varım? |
+| Vizyon | Gelecekte nerede olacağım? |
+| Değerler | Hangi ilkeye bağlıyım? |
+| Strateji | Oraya **nasıl** giderim? |
+Strateji uzun vadelidir (**3-5 yıl**), güncel duruma uyarlanır, "ne" ve "ne zaman" sorusuna odaklanır; uygulama ayrıntısı **içermez** (s. 10).
+# Bilgi sistemleri stratejisi|11
+Bir **fonksiyon stratejisidir**. Sorumluluğu yönetim kurulu ve **üst yönetimdedir**; performansı ölçülebilir olmalıdır.
+**Geliştirme sırası (s. 11-12):**
+1. İşletme stratejisini incele (**ön koşul**)
+2. Hedefleri gerçekleştiren iş süreçlerini anla
+3. Veri ihtiyacını belirle
+4. Her hedef için bilgi sistemlerinin ne yapabileceğini araştır
+! Bilgi sistemleri stratejisi işletme stratejisinin **dışına çıkamaz**.
+@s
+D|Bilgi sistemleri stratejisi|İşletme stratejisi yoksa bilgi sistemleri stratejisi bir kazanım sağlamaz.|İşletme stratejisi ön koşuldur.|12
+Y|Strateji|Strateji, işlerin günlük uygulama ayrıntılarını içermelidir.|Gerçekleştirim ayrıntılarını içermez.|10
+Y|Sorumluluk|Bilgi sistemleri stratejisinden yalnızca bilgi işlem müdürü sorumludur.|Yönetim kurulu ve üst yönetim sorumludur.|11
+D|Vizyon|İşletmenin gelecekte bulunmak istediği yer vizyondur.|Varlık nedeni ise misyondur.|9
+D|Strateji|Strateji değişen koşullara göre uyarlanabilecek kadar esnek olmalıdır.|Güncel duruma sürekli uyarlanır.|10
+Y|Misyon|Misyonu yalnızca üst yönetimin bilmesi yeterlidir.|Tüm çalışanların haberdar olması gerekir.|8
+D|Temel yetkinlik|Bir becerinin temel yetkinlik sayılması için farklı alanlarda uygulanabilir olması gerekir.|Müşteri yararı ve rakipten farklılaşma da aranır.|10
+Y|Strateji süresi|Strateji genellikle altı aylık dönemler için hazırlanır.|Ortalama 3-5 yılı kapsar.|10
+@q siralama|3|Bilgi sistemleri stratejisi|11
+Yeni kurulan bir şirkette bilgi sistemleri stratejisi hazırlanacak. İlk adım hangisidir?
+* İşletmenin stratejisini incelemek ~ Bilgi sistemleri stratejisinin ön koşuludur.
+- Satın alınacak sunucuları belirlemek ~ Ayrıntılar en sona kalır.
+- Dış kaynak firmasıyla sözleşme yapmak ~ İhtiyaç henüz bilinmiyor.
+- Bilgi sistemleri birimini kurmak ~ Yapı stratejiye göre kurulur.
+- Çalışanlara güvenlik eğitimi vermek ~ Strateji adımı değildir.
+= Önce işletme nereye gidiyor?
+@q senaryo|3|Misyon ve vizyon|8
+"Türkiye'nin her ilinde güvenli ödeme hizmeti vermek için varız. Beş yıl sonra bölgenin lider ödeme kuruluşu olacağız." cümleleri sırasıyla nedir?
+* Misyon – vizyon ~ İlki varlık nedeni, ikincisi gelecekteki yerdir.
+- Vizyon – misyon ~ Sıra terstir.
+- Strateji – değer ~ Yol ve etik ilke anlatılmıyor.
+- Değer – strateji ~ Etik ilke yer almıyor.
+- Misyon – strateji ~ İkinci cümle ulaşma yolunu değil, varılacak yeri söyler.
+= "Varız" misyon, "olacağız" vizyondur.
+@topic y2|1|BS yönetişimi ve iş uyumu|13-18
+@t yonetisim|Yönetişim|Paydaşların dahil olduğu, bugünle birlikte geleceğe bakan hesap verebilir yapı|13
+@t yonetisim|Yönetim|Günlük işleyişle ilgilenme|13
+@t yonetisim|Paydaş|İşletmenin işlerinden etkilenen ve bu işleri etkileyen tüm taraflar|13
+@t yonetisim|BS-iş uyumu|Bilgi sistemleri faaliyetlerinin iş hedeflerine katkı sağlaması|15
+@t yonetisim|BS strateji/yürütme komitesi|Planları gözden geçiren, projeleri onaylayan ve gözeten üst düzey yapı|15
+@l
+# Yönetim ile yönetişim|13
+| Yönetim | Yönetişim |
+| Günlük işleyiş | Bugün **ve gelecek** |
+| İşi yürütür | Yön verir, gözetir, hesap verir |
+Paydaşlar: yatırımcı, müşteri, çalışan, tedarikçi, iş ortağı, kamu.
+**Yönetişimin unsurları (s. 14-17):** bilgi güvenliği yönetişimi, komite, iş uyumu, risk yönetimi, performans yönetimi.
+# Komite|15
+**Teknoloji odaklı değildir.** Yönetim kurulu üyeleri ve uzmanlardan oluşur; planları inceler, önemli projeleri onaylar, kaynakları ve dış kaynak kullanımını gözetir. Görevleri **yazılıdır**.
+# Uyum bozulduğunda|16
+Önemli iş toplantılarında bilgi sistemleri temsilcisi yoktur, hep en yeni teknolojiye yönelinir, bütün işler "acildir".
+! "En iyi", "en hızlı" gibi hedefler **ölçülemez**, dolayısıyla iyileştirilemez.
+> "%99,5 çalışma" iş birimi için "ayda 3,6 saat işlem yapılamadı" diye anlatılırsa anlamlı olur.
+@s
+D|Yönetişim|Yönetişim, işletmenin geleceğiyle de ilgilenir.|Yönetim ise günlük işleyişe odaklanır.|13
+Y|Komite|Bilgi sistemleri komitesi teknoloji odaklı uzmanlardan oluşan teknik bir ekiptir.|Teknoloji odaklı değildir; yönetim kurulu üyeleri de bulunur.|15
+Y|Uyum|Bütün projelerin acil olması güçlü iş uyumunun göstergesidir.|Uyumsuzluk göstergesidir.|16
+D|Uyum|Bilgi sistemleri ölçümleri iş biriminin anlayacağı biçimde sunulmalıdır.|Yalnız teknik yüzde anlamlı olmayabilir.|16
+D|Bilgi güvenliği yönetişimi|Büyük veya riskli işletmelerde bilgi güvenliği yönetişimi ayrı ele alınabilir.|Yine de BS yönetişimiyle uyumlu olmalıdır.|14
+Y|Hedefler|"En ucuz sistemi kurmalıyız" ölçülebilir bir hedeftir.|Bu tür hedefler ölçülemez.|16
+D|Paydaş|Tedarikçiler ve kamu otoriteleri de paydaştır.|İşlerden etkilenirler ve onları etkilerler.|13
+Y|Yönetişim|Yönetişim ile yönetim aynı kavramdır.|Yönetişim yön verip gözetir, yönetim yürütür.|13
+@q karsilastirma|3|Yönetişim|13
+Hangisi yönetişim kapsamındaki bir faaliyettir?
+* Yönetim kurulunun bilgi sistemleri yatırımlarının değerini gözetmesi ~ Geleceğe dönük gözetimdir.
+- Yardım masasının açılan talebi aynı gün kapatması ~ Günlük operasyondur.
+- Sistem yöneticisinin sunucuyu yeniden başlatması ~ Teknik işletimdir.
+- Yazılımcının ekran hatasını düzeltmesi ~ Uygulama işidir.
+- Teknisyenin yazıcı kâğıdını değiştirmesi ~ Destek işidir.
+= Yön ver ve gözet: yönetişim.
+@q denetim|4|Uyum|16
+Denetçi, yeni ürün toplantılarına bilgi sistemlerinin çağrılmadığını ve her projenin "acil" etiketlendiğini görüyor. Temel bulgu hangisidir?
+* Bilgi sistemleri ile iş uyumu zayıftır ~ Kitaptaki tipik göstergelerdir.
+- Şirketin sunucu kapasitesi yetersizdir ~ Buna dair kanıt yok.
+- Görevler ayrılığı ihlal edilmiştir ~ Çatışan görev anlatılmıyor.
+- Şifreleme politikası bulunmamaktadır ~ Senaryoyla ilgisi yok.
+- Dış kaynak sözleşmesi yanlış yapılmıştır ~ Dış kaynak anlatılmıyor.
+= Masada yoklar ve hep yangın var: uyum sorunu.
+@topic y3|1|Kurumsal mimari ve kontrol ortamı|18-26
+@t mimari|Kurumsal mimari|İş stratejisi ile bilgi sistemlerinin nasıl destekleyeceğini gösteren belge|19
+@t mimari|Hedef mimari|İşletmenin 3-5 yıl içinde varmak istediği yapı|20
+@t mimari|Mevcut mimari|İşletmenin şu andaki iş, uygulama, veri ve altyapı durumu|19
+@t belge|Politika|Yönetimin beklentisini gösteren en üst düzey belge|24
+@t belge|Prosedür|Bir işin hangi adımlarla yapılacağını gösteren belge|24
+@t belge|Talimat|Bir işi en ayrıntılı biçimde adım adım açıklayan belge|25
+@t belge|Süreç|Girdiyi çıktıya dönüştüren birbirine bağlı işler|24
+@l
+# Kurumsal mimari|19
+**Araçtır, amaç değildir**; döngülerle geliştirilir ve değişir (s. 20). Ekipte **iş birimi temsilcisi** bulunur.
+**Dört bakış:** iş, işlevsel (uygulama), veri/bilgi, altyapı mimarisi.
+Sıra: kapsam → ekip → hedef → mevcut mimari → hedef mimari → geçiş. Örnek çerçeveler: Zachman, TOGAF.
+# Veri mimarisi|21
+Veri **ortak kaynaktır** ama herkes her veriye erişemez. Üç katman: **kavramsal** (iş), **mantıksal** (sistem), **fiziksel** (teknoloji) (s. 22). Kullanılmayan ama açık sistem **risktir**.
+# Kontrol ortamı|23
+COSO'nun 5 bileşeni: **kontrol ortamı, risk değerlendirme, kontrol faaliyetleri, bilgi ve iletişim, izleme**.
+Kontroller **%100 etkili çalışmaz** ve sonsuza kadar geçerli kalmaz (s. 24).
+| Belge | Ayrıntı |
+| Politika | Az: "ne istiyoruz?" |
+| Prosedür | Orta: "hangi adımlar?" |
+| Talimat | Çok: "tek tek nasıl?" |
+! Yazılmış ama **kullanılmayan** kontrol, denetimde yok gibidir (s. 26).
+@s
+Y|Kurumsal mimari|Kurumsal mimari bir kez hazırlanır ve değiştirilmez.|İhtiyaç, strateji ve hedefe göre güncellenir.|19
+D|Kurumsal mimari|Mimari ekibinde iş birimi temsilcileri bulunmalıdır.|Yalnız teknik ekiple hazırlanmaz.|19
+D|Veri mimarisi|Kavramsal model, veri mimarisinin iş düzeyindeki katmanıdır.|Ardından mantıksal ve fiziksel gelir.|22
+Y|Belgeler|Politika, talimattan daha ayrıntılıdır.|En ayrıntılı belge talimattır.|25
+D|Kontrol|İyi tasarlanmış kontrol bile zamanla yeniden değerlendirilmelidir.|%100 etkinlik beklenmez.|24
+Y|COSO|COSO iç kontrol bileşenlerinden biri pazarlama yönetimidir.|Beş bileşen arasında yer almaz.|23
+D|Kullanılmayan sistem|Kullanılmadığı halde açık tutulan sistem güvenlik riskidir.|Gereksiz saldırı yüzeyi oluşturur.|22
+Y|Hedef mimari|Hedef mimari yalnız gelecek ayı kapsar.|Genellikle 3-5 yılı kapsar.|20
+@q karsilastirma|3|Belgeler|24
+"Şirketimizde kişisel veriler şifrelenir" ve "1. Menüyü aç 2. Dosyayı seç 3. Şifreleye bas" ifadeleri sırasıyla hangi belgeye uygundur?
+* Politika – talimat ~ İlki yönetim beklentisi, ikincisi ayrıntılı adımdır.
+- Talimat – politika ~ Eşleşme terstir.
+- Prosedür – politika ~ İkincisi üst beyan değildir.
+- Politika – mimari ~ Mimari yapı belgesidir.
+- Süreç – strateji ~ İkisi de tanıma uymaz.
+= Beklenti politika, tıklama talimat.
+@q denetim|4|Kontrol ortamı|26
+Şirketin parola prosedürü yazılı ve onaylı. Ancak son bir yılda hiçbir hesapta uygulanmamış. Denetçinin sonucu ne olmalı?
+* Kontrol sahada işlemediği için etkin değildir ~ Belge tek başına kontrol değildir.
+- Yazılı prosedür olduğu için kontrol etkindir ~ Uygulama aranır.
+- Onaylı belge olduğu için bulgu yalnız biçimseldir ~ İşletim eksiktir.
+- Kontrol yalnız tasarım açısından zayıftır ~ Sorun tasarımda değil uygulamadadır.
+- Parola konusu denetimin kapsamı dışındadır ~ Erişim kontrolünün parçasıdır.
+= Yazılı ≠ çalışan kontrol.
+@topic y4|1|Yönetim fonksiyonları, BS birimi ve görevler ayrılığı|26-37
+@t fonksiyon|Planlama|Ne, ne zaman, nasıl ve kim sorularını yanıtlama|26
+@t fonksiyon|Örgütleme|İşleri, kişileri ve kaynakları düzenleme|27
+@t fonksiyon|Yöneltme|İşleri harekete geçirme, liderlik ve motivasyon|27
+@t fonksiyon|Denetim|Gerçekleşeni standartla karşılaştırıp düzeltme|28
+@t sod|Görevler ayrılığı (SoD)|Bir işin kötüye kullanımını önlemek için bölünmesi|33
+@t sod|SoD matrisi|Hangi görevin hangisiyle birlikte yürütülemeyeceğini gösteren tablo|37
+@t sod|Dengeleyici (telafi edici) kontrol|Asıl kontrol uygulanamadığında riski azaltan alternatif|35
+@l
+# Dört fonksiyon|26
+**Planlama → örgütleme → yöneltme → denetim** (sürekli döngü).
+Denetimin sırası (s. 28): standart belirle → durumu tespit et → karşılaştır → sapmayı yorumla → düzelt.
+# Yönetici rolleri|29
+İnsan ilişkileri: **temsil, liderlik, irtibat**. Bilgi: **gözetim, dağıtım, sözcülük**. Karar: **girişimcilik, sorun çözme, kaynak dağıtma, arabuluculuk**.
+Kademeler: üst (strateji), orta (birim planı), alt (günlük iş).
+# BS biriminin beş fonksiyonu|30
+Altyapı, yazılım/sistem geliştirme, güvenlik, veri, destek hizmetleri.
+# Görevler ayrılığı|33
+Geliştirici **üretim ortamına erişmez**; yetki talebini başka ve üst bir kişi onaylar.
+**Küçük birimde ayrılamıyorsa telafi edici kontrol (s. 34-35):** iz kaydı, gözetim, iş rotasyonu, geçici görev değişimi.
+! Telafi edici kontrolü, işi yapan kişinin **kendisi yürütemez**; gözetim **sık** yapılır.
+İz kaydı en az: sistem, tarih/saat/zaman dilimi, yapılan değişiklik, **tekil kullanıcı** (s. 34).
+@s
+D|Görevler ayrılığı|Yazılım geliştiricinin üretim ortamına erişimi olmamalıdır.|Kod yazma ile canlıya alma ayrılır.|33
+Y|Telafi edici kontrol|Telafi edici kontrolü kritik işi yapan kişi kendisi yürütmelidir.|Farklı kişiler yapmalıdır.|35
+D|SoD matrisi|Personel görev değiştirdiğinde SoD matrisi güncellenir.|Güncel olmayan tablo işe yaramaz.|34
+Y|Yönetim fonksiyonları|Yönetim fonksiyonları bir kez uygulanıp biter.|Birbirini sürekli takip eder.|28
+D|Denetim fonksiyonu|Denetimde önce standart belirlenir, ardından mevcut durum karşılaştırılır.|Sapmalar daha sonra yorumlanır.|28
+Y|Yönetici rolü|Kriz çözme, yöneticinin temsil rolüdür.|Sorun çözme rolüdür; temsil tören ve kurumsal temsile ilişkindir.|29
+D|İz kaydı|İz kaydında tekil kullanıcı bilgisi bulunmalıdır.|Hesap verebilirlik için gerekir.|34
+Y|Görevler ayrılığı|İki kişilik bilgi işlem ekibinde görevler ayrılığı yoksa yapılacak bir şey yoktur.|Telafi edici kontroller uygulanır.|34
+@q denetim|4|Telafi edici kontrol|35
+Tek yazılımcısı olan şirkette yazılımcı kodu canlıya kendisi alıyor. Yeni personel alınamıyor. En uygun öneri hangisidir?
+* Canlıya alma kayıtlarını başka bir yöneticinin sık aralıklarla incelemesi ~ Bağımsız telafi edici kontroldür.
+- Yazılımcının kendi işlemlerini yılda bir kendisinin gözden geçirmesi ~ Bağımsız değildir.
+- Kayıtların yer kaplamaması için canlıya alma loglarının kapatılması ~ İzlenebilirliği yok eder.
+- Kontrol konusunun küçük işletmede göz ardı edilmesi ~ Risk küçük şirkette de vardır.
+- Yazılımcıya ayrıca veritabanı yöneticisi yetkisi verilmesi ~ Yetki birikimini artırır.
+= Ayıramıyorsan, başkası sık sık kontrol etsin.
+@q senaryo|3|Yönetim fonksiyonları|28
+Müdür, projenin gerçekleşen süresini planla karşılaştırıyor ve gecikme için önlem alıyor. Hangi fonksiyondur?
+* Denetim ~ Karşılaştırma ve düzeltme içerir.
+- Planlama ~ Plan zaten hazırdır.
+- Örgütleme ~ Kişi ve kaynak düzenlemesidir.
+- Yöneltme ~ Harekete geçirme ve motivasyondur.
+- Temsil ~ Yönetici rolüdür, fonksiyon değildir.
+= Planla gerçeği kıyaslıyorsan denetim.
+@topic y5|1|Kaynak, risk, kalite ve performans yönetimi|37-47
+@t yonsurec|Risk iştahı|Kabul edilebilir risk seviyesi|40
+@t yonsurec|Risk kapasitesi|Finansal, ekonomik ve hukuki ortamda alınabilecek azami risk|41
+@t yonsurec|Risk limiti|İş birimlerine veya personele ayrılan risk miktarı|41
+@t yonsurec|Kalite güvencesi|Süreçlerin istenen niteliği sağlayacak biçimde düzenlenmesi|44
+@t yonsurec|Kalite kontrol|Çıkan ürünün gereksinime uygunluğunun doğrulanması|44
+@t yonsurec|BSC|Finansal, müşteri, iç süreç ve öğrenme boyutlarıyla ölçüm yapan kurumsal karne|45
+@t yonsurec|KPI|Hedefe ilerlemeyi gösteren anahtar gösterge|46
+@l
+# Kaynak planlaması|37
+Kaynak: insan, uygulama, teknoloji, tesis, veri, finans, zaman.
+! En sık hata, çalışanın zamanının **%100'ünü** projeye ayırabileceğini varsaymaktır (s. 38).
+Öncelik geliş sırasına değil **iş hedefine katkıya** göre verilir. İnsan kaynağı kontrolleri: zorunlu tatil, rotasyon, görevler ayrılığı, eğitim (s. 39).
+# Risk|40
+İştahı **üst yönetim** belirler. **Kapasite ≥ iştah**; limit birimlere dağıtılan paydır.
+Zafiyet veya tehdit **yoksa risk oluşmaz** (s. 41). Süreç: belirleme → analiz → değerlendirme → işleme → izleme. Değerlendirme **yılda en az bir kez** yapılır (s. 42).
+# Kalite|43
+**Kalite güvencesi süreci**, **kalite kontrol sonucu** denetler. Kalite yönetimi bir proje değildir; süreklidir (s. 44).
+# Performans|45
+**"Ölçülmeyen iyileştirilemez."** Ölçüm yöntemi strateji geliştirirken belirlenir. Ölçüm en az yılda bir, en fazla ayda bir önerilir (s. 47).
+@s
+Y|Kaynak planlama|Çalışanın zamanının tamamı projeye ayrılmış kabul edilmelidir.|Günlük ve acil işler nedeniyle bu varsayım yanlıştır.|38
+D|Risk kapasitesi|Risk kapasitesi alınabilecek azami riski gösterir.|İştah kabul edilen seviyedir.|41
+Y|Risk iştahı|Risk iştahını bilgi işlem personeli belirler.|Üst yönetim belirler.|40
+D|Risk oluşumu|Zafiyet yoksa risk oluşmaz.|Tehdit yoksa da oluşmaz.|41
+D|Kalite güvencesi|Kalite güvencesi ürünü ortaya çıkaran süreçle ilgilenir.|Kalite kontrol ürünü test eder.|44
+Y|Performans|Ölçüm yöntemi, ölçüm zamanı geldiğinde belirlenir.|Strateji geliştirilirken belirlenir.|45
+D|Önceliklendirme|İşler, iş hedeflerine katkısına göre önceliklendirilir.|Geliş sırası ölçüt olmamalıdır.|38
+Y|Kalite yönetimi|Kalite yönetimi bir defalık projedir.|Sürekli bir yönetim sürecidir.|44
+@q karsilastirma|3|Kalite|44
+Şirket yazılım geliştirme standardı yazıp ekibi eğitiyor; sürüm çıkınca da bağımsız ekip onu test ediyor. Bunlar sırasıyla nedir?
+* Kalite güvencesi – kalite kontrol ~ Süreç düzenleme ve ürün testi.
+- Kalite kontrol – kalite güvencesi ~ Eşleşme terstir.
+- Risk işleme – performans ölçümü ~ Kaliteyle ilgili çalışmalardır.
+- Kalite güvencesi – risk iştahı ~ Test risk iştahı değildir.
+- Kaynak planlama – kalite güvencesi ~ İlk iş süreci güvence altına alır.
+= Süreç güvence, ürün kontrol.
+@q senaryo|3|Risk kapasitesi|41
+Şirket en fazla 10 milyon TL zararı kaldırabiliyor; yönetim yıllık 4 milyon TL'ye kadar riski kabul ediyor; bu tutarın 1 milyonunu e-ticaret birimine ayırıyor. Sırasıyla nedir?
+* Kapasite – iştah – limit ~ Azami, kabul edilen, birime ayrılan.
+- İştah – kapasite – limit ~ İlk iki kavram ters eşleşmiştir.
+- Limit – iştah – kapasite ~ 1 milyon birim limitidir.
+- Kapasite – limit – iştah ~ Yönetimin kabulü iştahtır.
+- İştah – limit – kapasite ~ 10 milyon kapasitedir.
+= Kaldırabildiğin, razı olduğun, dağıttığın.
+@topic y6|1|Dış kaynak kullanımı|47-53
+@t diskaynak|Dış kaynak kullanımı|Uzmanlık dışı işleri uzman taraflara yaptırma|47
+@t diskaynak|Yakın dış kaynak (nearshore)|Aynı coğrafi bölgedeki başka ülkeden hizmet alma|51
+@t diskaynak|Uzak dış kaynak|Zaman ve kültür farkının büyük olduğu ülkeden hizmet alma|51
+@t diskaynak|Çıkış stratejisi|Hizmetin sona ermesi halinde uygulanacak B planı|51
+@t diskaynak|Sözleşme yönetimi|İmzadan sonra da sürdürülen izleme ve değişiklik süreci|52
+@l
+# Kontrol kaybını azaltma|48
+İşi dışarı vermek **sorumluluğu devretmez**. Sözleşmeye: iletişim noktası, rapor türü ve sıklığı, **ölçülebilir metrik**, denetim hakkı, teknik sorumlu yazılır.
+# Servis sağlayıcı seçimi|49
+Sektör deneyimi, mali yapı, personel havuzu ve hareketliliği, teknik kapasite, güvenlik olgunluğu.
+# Dört önemli risk|50
+Öngörülemeyen maliyet, işletmenin tecrübesizliği, konum (dil, kültür, zaman farkı), **tek sağlayıcıya bağımlılık**.
+> Yakın dış kaynakta iletişim kolaydır; uzak dış kaynakta iş gücü ucuz, iletişim zordur.
+# Mutlaka sözleşmede|52
+Düzenleyici otoritenin bilgi ve belgeye **erişim hakkı**. Çıkış stratejisi **yazılı** olur ve görevlileri belirler (s. 51).
+! Sözleşmenin imzalanması sürecin **sonu değil başlangıcıdır**.
+@s
+Y|Sözleşme yönetimi|Dış kaynak süreci sözleşme imzalanınca tamamlanır.|Sözleşme yönetimi imzadan sonra sürer.|52
+D|Kontrol kaybı|Hizmet için ölçülebilir metrik belirlemek kontrol kaybı riskini azaltır.|Performans izlenebilir hale gelir.|48
+Y|Sorumluluk|İş dışarı verilince yasal sorumluluk da sağlayıcıya geçer.|Sorumluluk işletmede kalır.|48
+D|Çıkış stratejisi|Çıkış stratejisi yazılı hazırlanmalı ve görevlileri belirlemelidir.|İzlenecek yol akılda tutulmaz.|51
+D|Yakın dış kaynak|Yakın dış kaynakta kültürel yakınlık iletişimi kolaylaştırır.|Aynı bölgeden sağlayıcı seçilir.|51
+Y|Uzak dış kaynak|Uzak dış kaynakta zaman farkı iletişimi kolaylaştırır.|Zaman ve kültür farkı iletişimi zorlaştırır.|51
+Y|Düzenleyici erişimi|Düzenleyicinin sağlayıcıdaki bilgiye erişimi sözleşmede yer almaz.|Sözleşmede mutlaka yer almalıdır.|52
+D|Seçim|Personel hareketliliği servis sağlayıcı seçiminde ölçüttür.|Sık ayrılma deneyim kaybı yaratır.|49
+@q denetim|4|Çıkış stratejisi|51
+Şirketin tüm sistemleri tek bir firmadadır. Sözleşmede başka bir firmaya geçiş, veri iadesi ve sorumlu kişiler yazmıyor. En kritik eksik hangisidir?
+* Çıkış stratejisi ~ Bağımlılık halinde B planı yoktur.
+- Yakın dış kaynak analizi ~ Sağlayıcının konumu anlatılmıyor.
+- Performans primi ~ Asıl risk geçiştir.
+- Marka kullanım izni ~ Bilgi sistemleri sürekliliğiyle ilgisizdir.
+- Personel servis planı ~ Senaryoyla ilgisi yoktur.
+= Tek sağlayıcı + geçiş yok = çıkış stratejisi eksik.
+@q senaryo|3|Kontrol kaybı|48
+Şirket bir çağrı merkezi hizmetini dışarı veriyor, ancak kaliteyi ölçemediğinden şikâyetçi. Sözleşmede hangi unsur eksiktir?
+* Ölçülebilir hizmet metrikleri ~ Kontrol için ölçüm gerekir.
+- Sağlayıcının tüm çalışanlarının isimleri ~ Kaliteyi ölçmez.
+- İşletmenin vizyon metni ~ Sözleşme performansını tanımlamaz.
+- Sağlayıcının tek firma olması ~ Bağımlılığı artırır.
+- Sözleşme süresinin sınırsız olması ~ Kontrolü güçlendirmez.
+= Ölçemiyorsan yönetemezsin.

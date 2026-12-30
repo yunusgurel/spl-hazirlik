@@ -1,0 +1,390 @@
+@topic m9|2|Özel Durumlar Tebliği (II-15.1)|65-76
+@t kap|İçsel bilgi|Araç değerini, fiyatını veya yatırım kararını etkileyebilecek, henüz kamuya açıklanmamış bilgi, olay ve gelişme|65
+@t kap|Sürekli bilgi|İçsel bilgi tanımı dışında kalan tüm bilgi, olay ve gelişmeler|70
+@t kap|Kamuyu Aydınlatma Platformu (KAP)|Özel durum açıklamalarının elektronik olarak yapıldığı ortam|69
+@t kap|İdari sorumluluğu bulunan kişi|İçsel bilgilere erişimi olduğu kabul edilen, işlemleri açıklamaya tabi yönetici|68
+@t kap|Geleceğe yönelik değerlendirme|Yapılması zorunlu olmayan, yılda en fazla dört kez açıklanabilen tahmin ve planlar|66
+@l
+# İçsel ve sürekli bilgi|65
+Özel durumlar iki türdür: **içsel bilgi** ve **sürekli bilgi**. Açıklamalar KAP'a yapılır; kural **derhal** açıklamadır (s. 75).
+Tebliğin amacı yatırımcının **zamanında, tam ve doğru** bilgilendirilmesidir.
+# Kim, ne zaman?|67
+| Konu | Açıklayan |
+| İçsel bilgi | İhraççı |
+| İhraççının bilgisi dışında içsel bilgiyi öğrenen **%10** ve üzeri ortak | O ortak |
+| Doğrudan payda %5, 10, 15, 20, 25, 33, 50, 67, 95 eşikleri | **MKK** |
+| Dolaylı/birlikte hareketle aynı eşikler | İlgili **kişi** |
+! Aynı eşik: **doğrudan** pay ise MKK, **dolaylı veya birlikte** ise kişinin kendisi açıklar (s. 70).
+# Erteleme ve gizlilik|68
+İçsel bilgi, ihraççının meşru çıkarı için ertelenebilir; erteleme sebebi açıklamada yazılır. Bilgiye erişenlerin listesi MKK'ya bildirilir; değişiklik **2 iş günü** içinde güncellenir.
+# Yönetici ve ana ortak işlemleri|69
+İşlem toplamı bir takvim yılında Kurulun belirlediği tutara ulaşmadıkça açıklama yapılmaz (**2026 için 15.000.000 TL**).
+# İnternet sitesi|76
+| | Sitede ilan süresi | Saklama |
+| Araçları borsada işlem gören | Sonraki **iş günü** | 5 yıl |
+| Borsada işlem görmeyen | **5 iş günü** | 5 yıl |
+Açıklama, **reklam amacıyla** kullanılamaz. Belirsizlik varsa belirsiz olduğu yazılarak açıklanır.
+@s
+D|Sürekli bilgi|İçsel bilgi dışındaki tüm gelişmeler sürekli bilgi sayılır.|Tebliğin iki türlü sınıflandırmasıdır.|70
+Y|Geleceğe yönelik değerlendirme|Geleceğe yönelik değerlendirmelerin açıklanması zorunludur.|Zorunlu tutulmamıştır; yılda en fazla dört kez yapılabilir.|65
+D|Pay eşikleri|Doğrudan payın %5'e ulaşması halinde açıklamayı MKK yapar.|Dolaylı sahiplikte ise yükümlülük ilgili kişidedir.|70
+Y|Pay eşikleri|Birlikte hareket edenlerin %10'a ulaşmasını MKK açıklar.|Birlikte hareket halinde yükümlülük ilgili kişilere aittir.|70
+D|İçsel bilgi listesi|İçsel bilgilere erişenler listesindeki değişiklik en geç iki iş günü içinde güncellenir.|Liste MKK'da saklanır.|68
+Y|Özel durum açıklaması|Şirket, özel durum açıklamasını ürün tanıtımı için kullanabilir.|Pazarlama ve reklam amacıyla kullanılamaz.|76
+Y|İnternet sitesi|Özel durum açıklamaları internet sitesinde on yıl tutulur.|Süre beş yıldır.|76
+D|Bölünmüş süreç|Henüz kesinleşmemiş özel durum, belirsizliği belirtilerek açıklanır.|Erteleme hükümleri saklıdır.|76
+@q senaryo|3|Pay eşikleri|70
+İki yatırımcı birlikte hareket ederek borsada işlem gören bir şirketin oy haklarının %15'ine ulaşıyor. Kamuya açıklamayı kim yapar?
+* Birlikte hareket eden yatırımcılar ~ MKK yalnız doğrudan pay sahipliğini açıklar.
+- Merkezi Kayıt Kuruluşu ~ Doğrudan sahiplikte MKK açıklar.
+- Şirketin yatırımcı ilişkileri bölümü ~ Bu eşik bildirimi ortağa aittir.
+- Borsa İstanbul ~ Borsanın böyle bir yükümlülüğü yoktur.
+- Sermaye Piyasası Kurulu ~ Kurul, düzenleyici konumdadır.
+= Doğrudan → MKK. Birlikte/dolaylı → kişi.
+@q denetim|4|Özel durum açıklaması|76
+Şirket, KAP'taki açıklamasında yeni ürününü överek kampanya duyuruyor; anlaşmanın henüz imzalanmadığını ise yazmıyor. Kaç aykırılık vardır?
+* İki: reklam amacı ve belirsizliğin belirtilmemesi ~ İkisi de Tebliğ'e aykırıdır.
+- Bir: yalnızca açıklamanın reklam amaçlı olması ~ Belirsizlik de belirtilmeliydi.
+- Bir: yalnızca belirsizliğin belirtilmemesi ~ Reklam yasağı da ihlal edilmiştir.
+- Sıfır: şirket KAP'ta dilediğini paylaşabilir ~ Açıklamalar belirli niteliklere tabidir.
+- Üç: ayrıca İngilizce yazılmamış olması ~ Senaryoda dil hakkında bilgi yok.
+= Açıklama: doğru, tam, dolaysız; reklam değil.
+@topic m10|2|Kurumsal yönetim: kavram, TTK ve ilişkili taraflar|77-100
+@t kyilke|Adillik|Yönetimin bütün hak sahiplerine eşit davranması ilkesi|79
+@t kyilke|Hesap verebilirlik|Yönetim kurulunun tüzel kişiliğe ve pay sahiplerine karşı, faaliyet sonrasını kapsayan sorumluluğu|79
+@t kyilke|Şeffaflık|Ticari sırlar dışında bilgilerin zamanında, doğru ve anlaşılır biçimde duyurulması|79
+@t kyilke|Sorumluluk|Şirket faaliyetlerinin mevzuata ve düzenlemelere uygunluğunun sağlanması|79
+@t kyilke|Uygula ya da açıkla|Zorunlu olmayan ilkeye uyulmuyorsa gerekçesinin kamuya duyurulması yaklaşımı|94
+@l
+# Dört ilke|78
+**Adillik, hesap verebilirlik, şeffaflık, sorumluluk.**
+! Hesap verebilirlik yalnız faaliyet **sonrasını** kapsar; şeffaflık için bu sınır yoktur (s. 79).
+Kontrol yapısına göre iki sistem anlatılır (s. 80): **Anglo-Sakson** (piyasa ağırlıklı) ve **Kıta Avrupası** (banka etkin). İngiltere'deki 1992 tarihli **Cadbury Raporu** başlangıçtır (s. 81).
+# TTK'daki yansımaları|82
+- Azlık: sermayenin en az **%10'u**, halka açıkta **%5'i**
+- Bir paya en çok **15 oy** tanınabilir (s. 85)
+- Yönetim kurulu üyesi en çok **3 yıl** için seçilir (s. 88)
+- Borsada işlem gören şirkette **riskin erken saptanması komitesi** zorunludur (s. 89)
+# Zorunlu ve gönüllü ilkeler|92
+Ortaklıklar piyasa değeri ve **fiili dolaşımdaki** payların değerine göre **üç gruba** ayrılır:
+| Grup | Piyasa değeri ort. | Fiili dolaşım ort. |
+| 1 | 3 milyar TL üzeri | 750 milyon TL üzeri |
+| 2 | 1 milyar TL üzeri | 250 milyon TL üzeri |
+| 3 | Kalanlar | Kalanlar |
+Zorunlu olmayan ilkelerde **"uygula ya da açıkla"** geçerlidir. Raporlar KAP'ta genel kuruldan **en az 3 hafta** önce yayımlanır (s. 95).
+# İlişkili taraf işlemleri|97
+%10'u aşan işlemde değerlemeye ek olarak **bağımsız üyelerin çoğunluğunun onayı** aranır. Onay yoksa konu KAP'ta açıklanır ve **genel kurula** gider; ilişkili taraflar oy kullanamaz.
+@s
+D|Kurumsal yönetim ilkeleri|Adillik, bütün hak sahiplerine eşit davranılmasını ifade eder.|Azınlık ve yabancı ortaklar da kapsamdadır.|79
+Y|Hesap verebilirlik|Hesap verebilirlik ilkesi yalnızca faaliyet öncesini kapsar.|Yalnızca faaliyet sonrasını kapsar.|79
+Y|Azlık|Halka açık şirkette azlık, sermayenin en az %10'una sahip pay sahipleridir.|Halka açıkta oran %5, diğer anonim şirketlerde %10'dur.|82
+D|Azlık|Halka açık olmayan anonim şirkette azlık oranı sermayenin en az onda biridir.|TTK'daki orandır.|82
+D|Oyda imtiyaz|Bir paya en çok on beş oy hakkı tanınabilir.|TTK md. 479'dur.|85
+Y|İlişkili taraf|Bağımsız üyeler onaylamazsa ilişkili taraf işlemi kesin olarak yapılamaz.|Açıklama yapılarak genel kurul onayına sunulur.|97
+D|Uyum raporu|Zorunlu olmayan ilkeye uyulmuyorsa gerekçesi kamuya açıklanır.|"Uygula ya da açıkla" yaklaşımıdır.|94
+Y|Gruplandırma|Ortaklıklar, çalışan sayısına göre üç gruba ayrılır.|Piyasa değeri ve fiili dolaşımdaki payların değeri esas alınır.|92
+@q karsilastirma|3|Hesap verebilirlik|79
+Bir yönetim kurulu, geçen yılın sonuçları hakkında genel kurulda pay sahiplerine açıklama yapıyor ve sorumluluğunu kabul ediyor. Hangi ilke öne çıkar?
+* Hesap verebilirlik ~ Faaliyet sonrası hesap vermeyi anlatır.
+- Şeffaflık ~ Bilgilerin kamuya duyurulmasıdır.
+- Adillik ~ Hak sahiplerine eşit davranılmasıdır.
+- Sürdürülebilirlik ~ Dört ana ilkeden biri değildir.
+- Bağımsızlık ~ Kitapta dört ana ilke arasında sayılmaz.
+= Sonuç için hesap: hesap verebilirlik.
+@q denetim|4|İlişkili taraf|97
+Bir halka açık ortaklık, hasılatının %14'ü tutarında bir varlığı ana ortağından alacak. Değerleme raporu hazır, bağımsız üyelerin çoğunluğu karşı. Şirket ne yapmalıdır?
+* Durumu KAP'ta açıklayıp işlemi genel kurula sunmalı ~ Tarafların oy kullanamadığı bir oylama yapılır.
+- Değerleme raporu bulunduğu için işlemi hemen yapmalı ~ Bağımsız üye onayı da gerekir.
+- Kararı yönetim kurulunun basit çoğunluğuyla kesinleştirmeli ~ Bağımsız çoğunluğun onayı yoktur.
+- Kararı yalnızca denetçinin görüşüne bağlamalı ~ Mevzuat böyle bir yol göstermez.
+- İşlemi iki parçaya bölerek oranı %10'un altına indirmeli ~ Bu, kuralı dolanmaktır.
+= Bağımsızlar hayır derse yol genel kurula çıkar.
+@topic m11|2|Kurumsal yönetim ilkeleri: bağımsız üye ve komiteler|101-112
+@t komite|Bağımsız yönetim kurulu üyesi|Görevini hiçbir etki altında kalmadan yapabilme niteliği taşıyan, icrada görevli olmayan üye|107
+@t komite|Denetimden sorumlu komite|Muhasebe sistemi, bağımsız denetim ve iç kontrolün gözetimini yapan komite|110
+@t komite|Riskin erken saptanması komitesi|Şirketin varlığını tehdit eden riskleri teşhis eden komite|110
+@t komite|Aday gösterme komitesi|Yönetim kurulu için uygun adayları belirleyen komite|110
+@t komite|Ücret komitesi|Yönetim kurulu üyeleri ile yöneticilerin mali hak ilkelerini belirleyen komite|111
+@l
+# İlkelerin dört bölümü|101
+**Pay sahipleri; kamuyu aydınlatma ve şeffaflık; menfaat sahipleri; yönetim kurulu.**
+- Genel kurulda cevaplanamayan soru **15 gün** içinde yazılı yanıtlanır (s. 102)
+- Soru ve cevaplar genel kuruldan sonra **30 gün** içinde sitede yayımlanır (s. 103)
+- Sitede en az **son 5 yılın** bilgisi bulunur (s. 104)
+# Bağımsız üye|107
+Sayısı toplam üyenin **1/3'ünden** ve her durumda **2'den** az olamaz; küsurat **yukarı** yuvarlanır. Görev süresi 3 yıla kadardır, yeniden seçilebilir. Çoğunluk **icrada görevli olmayan** üyelerden oluşur.
+> 7 üyeli kurulda 7/3 = 2,33 → **3** bağımsız üye gerekir.
+Son 10 yılda **6 yıldan fazla** üyelik yapmış olmak bağımsızlığa engeldir (s. 108). Ücretinde kâr payı, pay opsiyonu veya performans ödemesi **kullanılamaz** (s. 111).
+# Kadın üye|109
+Şirket **%25'ten az olmayan** bir hedef oran ve zaman belirler.
+# Komiteler|110
+En az **iki üye**; icra başkanı/genel müdür görev **alamaz**. Denetimden sorumlu komite **en az 3 ayda bir**, yılda en az 4 kez toplanır; bir üyesi denetim/muhasebe ve finansta **5 yıl** deneyimlidir (s. 109).
+! Denetim, risk ve ücret komiteleri **bankalarda aranmaz**. Aday ve ücret komitesi kurulamazsa görevi **kurumsal yönetim komitesi** yapar.
+@s
+D|Bağımsız üye|Bağımsız üye sayısı toplam üye sayısının üçte birinden az olamaz.|Her durumda en az iki olmalıdır.|107
+Y|Bağımsız üye|Bağımsız üye hesabında küsurat dikkate alınmaz.|Küsurat izleyen tam sayıya yükseltilir.|107
+Y|Ücret|Bağımsız üyelere kâr payına dayalı ücret verilebilir.|Kâr payı, opsiyon ve performansa dayalı ödeme kullanılamaz.|111
+D|Komiteler|Genel müdür, yönetim kurulu komitelerinde görev alamaz.|Komiteler en az iki üyeden oluşur.|110
+D|Denetim komitesi|Denetimden sorumlu komite yılda en az dört kez toplanır.|En az üç ayda bir toplanmalıdır.|110
+Y|Denetim komitesi|Uygun yönetim kurulu adaylarını belirlemek denetimden sorumlu komitenin görevidir.|Bu, aday gösterme komitesinin görevidir.|101
+D|Genel kurul soruları|Genel kurulda cevaplanamayan sorular en geç on beş gün içinde yazılı cevaplanır.|Yatırımcı İlişkileri Bölümü yanıtlar.|102
+Y|Kadın üye|Kadın üye için hedef oran en az %50 olarak belirlenmelidir.|Hedef oran %25'ten az olmamalıdır.|109
+@q senaryo|3|Bağımsız üye|107
+11 üyeli yönetim kurulu bulunan, borsada işlem gören bir ortaklıkta en az kaç bağımsız üye gerekir?
+* 4 ~ 11/3 = 3,67; yukarı yuvarlanır.
+- 2 ~ İki, mutlak alt sınırdır ama üçte bir kuralını karşılamaz.
+- 3 ~ Küsurat aşağı yuvarlanmaz.
+- 5 ~ Üçte bir hesabını aşar; asgari sayı değildir.
+- 6 ~ Salt çoğunluk şartı bağımsız üye için aranmaz.
+= Üçte bir, küsurat yukarı, en az iki.
+@q denetim|4|Komiteler|110
+Denetçi bir şirkette şunları görüyor: denetimden sorumlu komitede genel müdür var, komite yılda dört kez toplanıyor, komite iki üyeli. Hangisi bulgudur?
+* Yalnızca genel müdürün üyeliği ~ İcra başkanı/genel müdür komitede görev alamaz.
+- Yalnızca toplantı sayısı ~ Yılda en az dört toplantı yeterlidir.
+- Yalnızca üye sayısı ~ En az iki üye yeterlidir.
+- Üye sayısı ve toplantı sayısı ~ İkisi de asgari şartı karşılar.
+- Hiçbiri bulgu değildir ~ Genel müdürün üyeliği aykırıdır.
+= İki üye tamam, dört toplantı tamam, genel müdür hayır.
+@topic m12|2|Yatırım fonları: kuruluş ve fon türleri|112-122
+@t fon|Yatırım fonu|İnançlı mülkiyet esasına göre portföy yönetim şirketince içtüzükle kurulan, tüzel kişiliği olmayan malvarlığı|113
+@t fon|Şemsiye fon|Katılma payları tek içtüzük kapsamında ihraç edilen fonların tamamı|113
+@t fon|Hisse senedi yoğun fon|Portföyünün en az %80'i devamlı olarak BİAŞ'ta işlem gören paylardan oluşan fon|115
+@t fon|Fon sepeti fonu|En az %80'i diğer fonların ve borsa yatırım fonlarının paylarından oluşan fon|130
+@t fon|Serbest fon|Nitelikli yatırımcıya satılan, portföy sınırlamaları esnek fon|129
+@t fon|İçtüzük|Fonun kuruluşunu sağlayan, Kurulca onaylanıp ticaret siciline tescil edilen belge|118
+@t fon|Yatırımcı bilgi formu|En çok iki sayfa, 12 puntoyla hazırlanan kısa bilgilendirme formu|120
+@l
+# Fonun hukuki yapısı|113
+Tüzel kişiliği **yoktur**. **İnançlı mülkiyet** ve **malvarlığının ayrılığı** esastır. Şemsiye fondaki her fonun varlık ve yükümlülüğü **ayrıdır** ama şemsiye tasfiye olursa bağlı fonlar da olur (s. 114).
+# %80 kuralı|114
+Fonun türünü toplam değerinin en az **%80'inin** nereye yatırıldığı belirler: borçlanma aracı, hisse senedi, kıymetli maden, fon sepeti, katılım vb.
+> %80'i gümüşe yatırılan fonun adı "Gümüş Fonu"; %40 altın + %40 gümüş ise "Altın ve Gümüş Fonu" olabilir (s. 116-117).
+"Yabancı" ibaresi için de yabancı varlıkların en az **%80** olması gerekir; unvanında yazmayanlar en çok **%20** yabancı varlık alabilir (s. 116).
+# Kuruluş takvimi|119
+1. İçtüzük başvurusu **2 ay** içinde karara bağlanır
+2. Onaylanan içtüzük **6 iş günü** içinde tescil ettirilir
+3. İlk fonun ihraç başvurusu tescilden itibaren **3 ay** içinde yapılır (bir kez 3 ay uzayabilir)
+4. İzahname **20 iş günü** içinde incelenir; eksik varsa **10 iş günü** içinde bildirilir (s. 120)
+5. İzahname **10 iş günü** içinde KAP'ta yayımlanır; ticaret siciline tescil edilmez (s. 120)
+! İçtüzük **tescil edilir**, izahname **tescil edilmez**.
+# Katılma payı|121
+**İtibari değeri yoktur**, kayden izlenir. İçtüzük ve izahnamede yatırım kararını etkileyen değişiklik en az **10 iş günü** önceden duyurulur.
+@s
+D|Yatırım fonu|Yatırım fonu tüzel kişiliği bulunmayan bir malvarlığıdır.|İnançlı mülkiyet esasına göre işletilir.|113
+Y|Şemsiye fon|Şemsiye fona bağlı fonların borçlarından diğer bağlı fonlar da sorumludur.|Her bir fonun varlık ve yükümlülükleri ayrıdır.|113
+Y|Katılma payı|Katılma payının itibari değeri bir liradır.|İtibari değeri yoktur.|121
+D|Şemsiye fon|Şemsiye fon tasfiye edilirse ona bağlı fonların da tasfiye edilmesi gerekir.|Devir halinde de aynı kural geçerlidir.|114
+Y|İzahname|Fon izahnamesi ticaret siciline tescil edilir.|KAP'ta ve kurucunun sitesinde yayımlanır; tescil edilen içtüzüktür.|120
+D|Yatırımcı bilgi formu|Yatırımcı bilgi formu en çok iki sayfa olabilir.|12 puntoyla hazırlanır.|120
+Y|Fon unvanı|Unvanında yabancı ibaresi olmayan hisse fonu hiç yabancı varlık alamaz.|Fon toplam değerinin en fazla %20'si oranında alabilir.|116
+D|Kuruluş|Şemsiye fon kuruluş başvurusu iki ay içinde karara bağlanır.|Belgelerin eksiksiz sunulmasından itibaren işler.|119
+@q senaryo|3|Fon unvanı|117
+Bir fonun portföyü devamlı olarak %45 altın, %42 gümüş, %13 ters repodan oluşuyor. Unvanı için uygun olan hangisidir?
+* Altın ve Gümüş Fonu ~ İkisi de asgari %40'tır ve aynı varlık grubundadır.
+- Altın Fonu ~ Bunun için altın en az %80 olmalıdır.
+- Gümüş Fonu ~ Gümüş %80'e ulaşmaz.
+- Fon Sepeti Fonu ~ Portföyde fon katılma payı yoktur.
+- Hisse Senedi Yoğun Fon ~ Portföyde pay yoktur.
+= İki varlık %40 + %40: ikisi de unvana girebilir.
+@q coklu|4|Kuruluş|119
+Fon kuruluş süreciyle ilgili:
+I. İçtüzük Kurulca onaylanıp ticaret siciline tescil edilir.
+II. İzahname ticaret siciline tescil edilir.
+III. İzahname yirmi iş günü içinde incelenir.
+Hangileri doğrudur?
+* I ve III ~ İzahname tescil edilmez.
+- Yalnız I ~ III de doğrudur.
+- I ve II ~ II yanlıştır.
+- II ve III ~ II yanlış, I doğrudur.
+- I, II ve III ~ II yanlıştır.
+= Tescil içtüzüğün işidir.
+@topic m13|2|Yatırım fonları: portföy sınırlamaları|122-136
+@t sinir|Garantili fon|Yatırımın belirli kısmının veya tamamının garantör tarafından taahhüt edildiği fon|115
+@t sinir|Koruma amaçlı fon|Yatırımın geri ödenmesinin en iyi gayretle amaçlandığı, kesin taahhüt içermeyen fon|115
+@t sinir|Endeks fon|Endeksi izleyen ve korelasyonu en az %90 olması gereken fon|128
+@t sinir|Ödünç işlemi|Fondaki araçların sözleşmeyle ve teminat karşılığında geçici olarak verilmesi|125
+@t sinir|Ters repo|Geri satma vaadiyle alım işlemi|125
+@l
+# İhraççı sınırı|122
+Fonun en çok **%10'u** tek ihraççının araçlarına yatırılabilir. Varlık kiralama şirketlerinde **fon kullanıcısı** esas alınır; oran %25'tir (s. 123).
+| Kalem | Azami oran |
+| Mevduat/katılma hesabı (toplam) | %10 |
+| Tek bankadaki mevduat | %3 |
+| Varant ve sertifika (toplam) | %10 |
+| Tek ihraççının varantı | %5 |
+| Borsa dışı ters repo | %10 |
+| Ödünç verilen SPA | %50 |
+| Ödünç verilen kıymetli maden | %75 |
+Sınır, fiyat hareketi gibi **yönetici kontrolü dışındaki** nedenle aşılırsa **30 gün** içinde düzeltilir (s. 129).
+! Ödünç **verme** her fona açıktır; ödünç **alma** yalnız **serbest fonlara** (s. 126).
+# Borçlanma araçları fonunda vade|125
+25-90 gün **kısa**, 91-730 gün **orta**, 730 günden fazlası **uzun** vadelidir.
+# Fon sepeti|130
+Tek fona en çok **%20**; **diğer fon sepeti fonlarına yatırım yapılamaz**.
+# Garantili ≠ koruma amaçlı|130
+Garanti **koşula bağlanamaz, geri alınamaz** (s. 131). Vade en az **6 ay**. Serbest fon fiyatı ayda en az bir kez hesaplanır (s. 129).
+? Tablodaki oranlar genel kuraldır; Tebliğde fon türüne göre istisnalar vardır.
+@s
+Y|Serbest fon|Bütün yatırım fonları sermaye piyasası aracı ödünç alabilir.|Ödünç alma yalnızca serbest fonlara tanınmıştır.|126
+D|Ödünç verme|Fon, araçlarının piyasa değerinin en fazla yarısını ödünç verebilir.|En az %100 karşılığında teminat aranır.|125
+D|Fon sepeti|Fon sepeti fonu başka bir fon sepeti fonuna yatırım yapamaz.|Tek bir fona yatırım da %20 ile sınırlıdır.|130
+Y|Mevduat|Fon, toplam değerinin %10'unu tek bir bankada mevduatta tutabilir.|Tek bankada sınır %3'tür; %10 toplam sınırdır.|123
+Y|Vade|Vadesi 91-730 gün olan borçlanma araçları fonu uzun vadelidir.|Orta vadelidir; uzun vade 730 günden sonradır.|125
+D|Garantili fon|Garantili fonda verilen garanti hiçbir koşula bağlanamaz.|Garantiden cayılamaz; garanti fona aittir.|131
+Y|Garantili fon|Garantili ve koruma amaçlı fonların vadesi en az bir yıldır.|En az altı aydır.|130
+D|Sınır ihlali|Fiyat hareketiyle oluşan sınır aşımı en geç otuz gün içinde giderilir.|Yönetici kontrolü dışında oluşan ihlaller içindir.|129
+@q denetim|4|Mevduat|123
+Toplam değeri 200 milyon TL olan fonun mevduatı: A bankasında 5 milyon, B bankasında 8 milyon, C bankasında 6 milyon TL. Hangi sınır aşılmıştır?
+* Yalnızca B bankasındaki tek banka sınırı ~ Tek banka sınırı 6 milyondur; B 8 milyondur.
+- Yalnızca toplam mevduat sınırı ~ Toplam 19 milyondur, sınır 20 milyondur.
+- Hem toplam sınır hem B bankası sınırı ~ Toplam sınır aşılmamıştır.
+- B ve C bankalarındaki sınır ~ C tam sınırdadır, aşmamıştır.
+- Hiçbir sınır aşılmamıştır ~ B, %3'ü aşar.
+= Toplam %10, tek banka %3.
+@q karsilastirma|3|Garantili fon|130
+Bir yatırımcı "vade sonunda anaparam kesin olarak taahhüt edilsin" diyor. Garantili fon ile koruma amaçlı fon arasındaki farkı doğru söyleyen hangisidir?
+* Garantili fonda taahhüt garantöre dayanır, korumada en iyi gayret esastır ~ Ayrım taahhüdün niteliğindedir.
+- İkisinde de anapara Yatırımcı Tazmin Merkezi güvencesindedir ~ Fon değer kaybı tazmin kapsamında değildir.
+- Koruma amaçlı fonda taahhüt daha güçlüdür ~ Kesin taahhüt garantili fondadır.
+- Garantili fon yalnızca serbest fon olarak kurulabilir ~ Ayrı bir şemsiye fon türüdür.
+- Aralarında yalnızca vade farkı vardır ~ İkisinin de vadesi en az altı aydır.
+= Garanti söz verir, koruma çabalar.
+@topic m14|3|TSPB üyelerinin meslek kuralları|138-144
+@t mkural|Dürüst ve adil davranma|Müşteri çıkarını ve piyasa bütünlüğünü gözetme ilkesi|139
+@t mkural|Mesleki özen ve titizlik|Faaliyetlerin dikkatli ve basiretli yürütülmesi ilkesi|139
+@t mkural|Saydamlık|İlgili tarafların ve kamunun tam, doğru, hızlı ve eşit bilgilendirilmesi ilkesi|139
+@t mkural|Kaynakları etkin kullanma|İşgücü, sermaye ve sistemlerin verimli kullanılması ilkesi|139
+@t mkural|Müşteriyi tanıma kuralı|İşe başlamadan kimlik alınması, mali durum ve risk tercihlerinin öğrenilmesi|139
+@l
+# Hukuki dayanak|138
+Meslek kurallarını **TSPB Yönetim Kurulu hazırlar, Genel Kurul onaylar**. Üyeler Birlik kararlarına uymak zorundadır.
+# Genel ilkeler|139
+Dürüst ve adil davranma; bağımsızlık ve tarafsızlık; mesleki özen ve titizlik; kaynakları etkin kullanma; saydamlık; rekabet ve toplumsal yararı gözetme.
+# Müşteriyle ilişki|139
+- **Müşteriyi tanı:** kimlik, mali durum, amaç, süre, risk tercihi
+- Ürün **uygun değilse** müşteri uyarılır; bilgi vermezse uygunluğun tespit **edilemeyeceği** bildirilir
+- Çıkar çatışması önlenemezse müşterinin menfaati **önceliklidir** ve durum müşteriye bildirilir (s. 141)
+# Rekabet kuralları|142
+"En güvenilir", "en çok kazandıran" gibi öznel ifadelere dikkat edilir (s. 141). Rakipten **ekip halinde personel transferi** yapılmaz. Transfer olan personelin eski kurumunun müşterileriyle teması **en az 1 ay** engellenir.
+! Birinci derece akraba dışındaki müşteriyle **müşterek hesap** açılamaz (s. 143).
+@s
+D|Meslek kuralları|Meslek kurallarını TSPB Genel Kurulu onaylar.|Yönetim Kurulu hazırlar.|138
+Y|Uygunluk|Müşteri bilgi vermezse aracı kurum ona hizmet veremez.|Uygun ürünün tespit edilemeyeceği konusunda uyarılır.|140
+D|Çıkar çatışması|Önlenemeyen çıkar çatışmasında önce müşterinin menfaati gözetilir.|Durum müşteriye bildirilir.|141
+Y|Personel transferi|Üye, rakibinden ekip halinde personel alabilir.|Rakibin faaliyetini kesintiye uğratacak ekip transferi yasaktır.|142
+D|Personel transferi|Yeni personelin eski kurumunun müşterilerine ulaşması en az bir ay engellenir.|Haksız rekabeti önlemeye yöneliktir.|142
+Y|Müşterek hesap|Çalışan, üyenin bilgisi dahilinde de olsa hiçbir akrabasıyla müşterek hesap açamaz.|Birinci derece akrabalar istisnadır.|143
+D|Sır saklama|Müşteri bilgileri yalnız kanunen açıkça yetkili mercilere açıklanabilir.|Kendi menfaatine kullanmak da yasaktır.|141
+Y|Müşteriyi tanıma|Müşteri kimlik bilgileri iş ilişkisi kurulduktan sonra bir ay içinde alınır.|İş ilişkisi kurulmadan önce alınır.|139
+@q senaryo|3|Saydamlık|139
+Bir aracı kurum, ürün değişikliğini büyük müşterilerine hemen, küçük müşterilerine bir hafta sonra bildiriyor. En doğrudan ihlal edilen ilke hangisidir?
+* Saydamlık ~ Bilgilendirme tam, doğru, hızlı ve eşit olmalıdır.
+- Kaynakları etkin kullanma ~ Verimlilikle ilgilidir.
+- Bağımsızlık ve tarafsızlık ~ Kişisel çıkarlardan uzak durmayla ilgilidir.
+- Rekabet ve toplumsal yarar ~ Üyeler arası ilişkiyi düzenler.
+- Mesleki yeterlilik ~ Eğitim ve deneyimle ilgilidir.
+= Eşit ve hızlı bilgilendirme: saydamlık.
+@q denetim|3|Uygunluk|140
+Müşteri, uygunluk testinde gelirini söylemek istemiyor ama yüksek riskli ürün almak istiyor. Personel nasıl davranmalıdır?
+* Uygun ürünün belirlenemeyeceği konusunda müşteriyi uyarmalı ~ Kural bu uyarıyı öngörür.
+- Testi boş bırakıp işlemi hiçbir uyarı yapmadan gerçekleştirmeli ~ Uyarı yapılması gerekir.
+- Testi tahmini bilgiyle kendisi doldurmalı ~ Gerçeğe aykırı kayıt oluşur.
+- Müşteriye daha yüksek komisyon uygulamalı ~ Tarifenin üzerine çıkılamaz.
+- Müşterinin gelirini başka müşterilerden öğrenmeli ~ Gizlilik ihlalidir.
+= Bilgi yoksa uyarı var.
+@topic m15|3|Çalışanların etik ilkeleri ve davranış kuralları|144-172
+@t davranis|Gerçek dışı gösterim|Yetki, performans veya kaynak hakkında yanıltıcı beyanda bulunma|148
+@t davranis|Uygunluk kuralı|Müşterinin testlerini yapıp sürekli güncelleyerek önerileri buna göre verme|156
+@t davranis|Kayıtların saklanması|Analiz, çalışma notu ve görüşmelerin yazılı tutulması kuralı|168
+@t davranis|İşverene sadakat|Mevzuata aykırı olmadıkça iş sözleşmesinden doğan yükümlülüklere uyma|160
+@t davranis|Gizliliğin korunması|Müşteriye ait verilerin yasal zorunluluk olmadıkça paylaşılmaması|159
+@l
+# Finansın dördüncü "E"si|145
+Etkinlik gibi temel işlevlere dördüncü "E" olarak **Etik** eklenmiştir. Çalışan bağımsız, dürüst, adil, özenli davranır; mevzuatı **sunduğu hizmeti yerine getirecek kadar** bilir, uzman olması gerekmez (s. 146).
+# Tipik ihlaller|148
+| Davranış | İhlal edilen kural |
+| "%30 kazandırır, garanti ederim" | Gerçek dışı gösterim |
+| Hizmet yelpazesi hakkında yanlış beyan | Gerçek dışı gösterim |
+| Bir analizi kendi yapmış gibi anlatma | Gerçek dışı gösterim |
+| Müşteri listesini arkadaşına verme | Gizlilik |
+| Müşteri emrinden önce kendi hesabına alım | Piyasa bozucu eylem |
+! **İyi niyet ihlali ortadan kaldırmaz.** Kitaptaki örnekte müşteri bilgisi hastaneye bağış için paylaşılmış, yine de ihlal sayılmıştır (s. 160).
+# Bilgi ne zaman "içsel" olmaktan çıkar?|150
+Genel olarak piyasaya **yayılınca** veya erişilebilir olunca. KAP veya basın bülteni yayılma sayılır; **küçük bir gruba kapalı sunum sayılmaz**.
+# İşveren ve yönetici|160
+Sadakat, iş **ilişkisi bittikten sonra da** sürer (sırlar bakımından). Ancak piyasaya güven, işverene borcun **önündedir** (s. 162). Yönetici kurallara uyumu gözeten süreçleri kurar ve günceller; makul çabayı göstermişse her aksaklık ihlal sayılmaz (s. 164).
+@s
+Y|Mevzuat bilgisi|Çalışanın sermaye piyasası mevzuatında uzman olması zorunludur.|Sunduğu faaliyeti yetkin yapacak düzeyde bilmesi yeterlidir.|146
+D|Gerçek dışı gösterim|Belirli bir getiri oranını garanti etmek davranış kuralı ihlalidir.|Yatırımcı için yanıltıcıdır.|149
+Y|Gizlilik|Bağış toplamak için müşteri listesi paylaşmak iyi niyetli olduğu için ihlal sayılmaz.|İyi niyet eylemi meşru hale getirmez.|160
+D|İçsel bilgi|Küçük bir yatırımcı grubuna yapılan kapalı sunumdaki bilgi içsel kalmaya devam edebilir.|Kamuya yayıldığı kabul edilmeyebilir.|150
+Y|Sadakat|İşverene sadakat, her durumda sermaye piyasasına güvenden önce gelir.|Piyasaya güven, işverene borcun önündedir.|162
+D|Sadakat|Eski işverenin sırlarını korumak, iş ilişkisi bittikten sonra da sürer.|Kural hizmet ilişkisi sonrasında da geçerlidir.|160
+Y|Uygunluk testi|Uygunluk testi bir kez yapılır, yenilenmesi gerekmez.|Müşterinin durumu değiştikçe güncellenmelidir.|157
+D|Performans sunumu|Geçmiş getiri, gelecek performansın ölçütü gibi sunulamaz.|Geleceğe dönük getiri taahhüdü de verilemez.|158
+@q senaryo|3|Performans sunumu|158
+Danışman, müşteriye "Bu pay geçen yıl %40 kazandırdı, bu yıl da kazandıracak." diyor ve yıl içindeki dalgalanmadan söz etmiyor. Sorun nedir?
+* Geçmiş getiriyi gelecek için ölçüt gibi sunması ve riski gizlemesi ~ İkisi de davranış kurallarına aykırıdır.
+- Payın yalnızca geçen yılki getirisinden söz etmesi yasaktır ~ Geçmiş bilgi doğru bağlamda verilebilir.
+- Müşteriye pay önermesi hiçbir koşulda mümkün değildir ~ Yetkili danışman uygun ürünü önerebilir.
+- Oranı yüzde olarak vermesi yerine tutar olarak vermesi gerekir ~ Asıl sorun yanıltıcılıktır.
+- Dalgalanma bilgisinin yalnız Kurula bildirilmesi gerekir ~ Müşteriye eksiksiz bilgi verilmelidir.
+= Geçmiş, geleceğin sözü değildir.
+@q denetim|4|İçsel bilgi|151
+Bir müşteri temsilcisi, halka açık şirkette hizmetli olan annesinden toplantıda duyduğu açıklanmamış bilgiyi öğrenip pay alıyor. Değerlendirme hangisidir?
+* Hem suç hem davranış kuralı ihlali ~ Bilginin içsel olduğunu bilerek kullanmıştır.
+- Bilgiyi annesinden duyduğu için sorumluluğu yoktur ~ Kaynak önemli değildir.
+- Yalnızca işverene sadakat ihlali vardır ~ Asıl konu içsel bilgi kullanımıdır.
+- Annesi yönetici olmadığı için bilgi içsel sayılmaz ~ Bilginin niteliği kişiye bağlı değildir.
+- Kazancı bağışlarsa ihlal ortadan kalkar ~ Sonradan yapılan bağış fiili ortadan kaldırmaz.
+= Kimden duyduğun değil, bilginin niteliği önemlidir.
+@topic m16|3|TSPB Disiplin Yönetmeliği|172-177
+@t disiplin|Uyarı|Kayıtsız ve dikkatsiz davranışlara verilen en hafif ceza|173
+@t disiplin|Kınama|Aynı yükümlülükleri kusurlu veya kasıtlı ihlal edene verilen ceza|173
+@t disiplin|Üyelikten geçici çıkarma|Bilgi suistimali, piyasa dolandırıcılığı ve md. 109 suçlarında verilen ceza|174
+@t disiplin|Üyelikten sürekli çıkarma|Güveni kötüye kullanma ve sahtecilik suçlarında (md. 110) verilen ceza|174
+@t disiplin|Savunma süresi|Suçlamanın tebliğinden itibaren üyeye tanınan on iş günü|175
+@l
+# Ceza ile fiilin eşleşmesi|173
+| Fiil | Ceza |
+| **Kayıtsız, dikkatsiz** davranmak | Uyarı |
+| **Kusurlu veya kasıtlı** ihlal | Kınama |
+| SPKn **106, 107, 109** suçları | Geçici çıkarma |
+| SPKn **110** suçları | Sürekli çıkarma |
+Ayrıca idari para cezası verilebilir. "Faaliyetin geçici durdurulması" disiplin cezası **değildir** (s. 177).
+! Anahtar kelime: kayıtsız → uyarı, kasıtlı → kınama.
+# Disiplin komitesi|174
+**7 üye**, görev süresi **2 yıl**: aracı kurum 2, banka 1, portföy yönetim şirketi 1, yatırım ortaklığı 1, kripto varlık hizmet sağlayıcı 1, kitle fonlama platformu 1.
+# Süreler|175
+- İşleme başlama: **10 iş günü**
+- Savunma: **10 iş günü**
+- Rapor: **60 iş günü** (savunma süresi hariç)
+- Eksiklik giderme: **20 iş günü**
+- Kararın Kurula itiraz süresi: **10 iş günü** (s. 176)
+- Fiilden itibaren soruşturma zamanaşımı: **1 yıl** (s. 176)
+Aynı fiil için hem Kurul hem Birlik idari para cezası **veremez** (s. 176).
+@s
+D|Disiplin cezası|Müşteri talimatına kayıtsız davranmak uyarı cezasını gerektirir.|Kusurlu veya kasıtlı olursa kınamadır.|173
+Y|Disiplin cezası|Piyasa dolandırıcılığı suçu, Birlikten sürekli çıkarmayı gerektirir.|Geçici çıkarmayı gerektirir; sürekli çıkarma md. 110 içindir.|174
+D|Disiplin cezası|Güveni kötüye kullanma ve sahtecilik, sürekli çıkarma nedenidir.|SPKn md. 110'daki suçlardır.|174
+Y|Disiplin komitesi|Disiplin komitesi beş üyeden oluşur ve görev süresi üç yıldır.|Yedi üyelidir, görev süresi iki yıldır.|174
+D|Süreler|Üyeye savunma için on iş günü verilir.|Tebliğden itibaren işler.|175
+Y|İtiraz|Disiplin kararına karşı TSPB Genel Kuruluna itiraz edilir.|Kurul nezdinde, on iş günü içinde itiraz edilir.|176
+D|İdari para cezası|Kurulun idari para cezası verdiği fiil için Birlik ayrıca para cezası veremez.|Aynı fiile iki kez para cezası uygulanmaz.|176
+Y|Zamanaşımı|Fiilden itibaren beş yıl içinde soruşturmaya başlanabilir.|Bir yıldan fazla süre geçmemiş olmalıdır.|176
+@q karsilastirma|3|Disiplin cezası|173
+A kurumu müşteri talimatını dikkatsizlikle geç işliyor; B kurumu aynı talimatı bile bile yerine getirmiyor. Cezalar sırasıyla hangisidir?
+* Uyarı – kınama ~ Dikkatsizlik uyarı, kasıt kınama gerektirir.
+- Kınama – uyarı ~ Sıralama tersine çevrilmiştir.
+- Uyarı – geçici çıkarma ~ Geçici çıkarma belirli suçlar içindir.
+- Kınama – kınama ~ Dikkatsizlik için kınama verilmez.
+- Uyarı – sürekli çıkarma ~ Sürekli çıkarma md. 110 suçları içindir.
+= Aynı fiil, farklı kusur: farklı ceza.
+@q senaryo|3|İtiraz|176
+Birlik üyesi, disiplin kararını 3 Mart Pazartesi tebliğ alıyor. Resmî tatil olmadığını varsayarsanız Kurula itiraz için son gün hangisidir?
+* 17 Mart Pazartesi ~ Tebliği izleyen on iş günü 4 Mart'ta başlar.
+- 13 Mart Perşembe ~ Bu on takvim günüdür.
+- 14 Mart Cuma ~ Tebliğ günü sayılmıştır; oysa izleyen günden başlanır.
+- 2 Nisan Çarşamba ~ Yaklaşık otuz takvim günüdür.
+- 28 Mart Cuma ~ Bir iş günü eksiğiyle yirmi iş gününe yakındır.
+= Tebliğin ertesi gününden on iş günü say.

@@ -1,0 +1,161 @@
+@topic g15|6|Veri kavramları ve iz kayıtları|97-101
+@t dikw|Veri|Ham gerçek; hiyerarşinin en altı|97
+@t dikw|Enformasyon|İlişkiler kurulunca "ne olduğunu" anlatan düzey|97
+@t dikw|Bilgi|"Nasıl" sorusunu yanıtlayan düzey|97
+@t dikw|Bilgelik|"Neden" sorusunu yanıtlayan en üst düzey|97
+@t iz|Metaveri|Veri hakkında veri|97
+@t iz|İz kaydı (log)|Sistem ve ağda meydana gelen olayların kaydı|99
+@t iz|Zaman damgası|Elektronik verinin üretildiği veya değiştirildiği anı elektronik imzayla doğrulayan kayıt|99
+@t iz|SIEM|Farklı kaynaklardan gelen logları toplayıp ilişkilendiren sistem|100
+@t iz|Kişisel veri|Kimliği belirli veya belirlenebilir gerçek kişiye ait her türlü bilgi|97
+@l
+# DIKW piramidi|97
+**Veri (gerçek) → enformasyon (ne) → bilgi (nasıl) → bilgelik (neden).**
+# Yaşam döngüsü|98
+**Üretim, kullanım, saklama, taşıma, imha.** Her aşamada gizlilik, bütünlük, erişilebilirlik değerlendirilir. Örnek sınıflar: çok gizli, gizli, özel, hizmete özel, tasnif dışı.
+! "Değiştirme" yaşam döngüsünün ayrı bir aşaması **değildir**.
+# İz kaydı en az ne içerir?|99
+BSY Tebliği'ne göre: işlemin **türü ve niteliği**, işlemi yapan **uygulama/kişi**, **tarih ve saat**.
+Bütünlük için **özet (hash)** ve **zaman damgası** kullanılır. Yetkisiz erişim denemeleri de kaydedilir.
+# Önem dereceleri|100
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| Emergency | Alert | Critical | Error | Warning | Notice | Info | Debug |
+Sayı **küçüldükçe** önem **artar**. Çok fazla uyarı **iz kaydı yorgunluğu** yaratır.
+Kişisel veri içeren iz kaydı, KVKK süresi dolunca **imha edilir** (s. 100).
+@s
+D|DIKW|DIKW piramidinin en altında veri bulunur.|Ham durumu ifade eder.|97
+Y|Yaşam döngüsü|Veri yaşam döngüsünün beş aşamasından biri değiştirmedir.|Aşamalar üretim, kullanım, saklama, taşıma ve imhadır.|98
+Y|Önem derecesi|Seviye 7 (debug), sistemin kullanım dışı olduğunu gösterir.|Bu 0 numaralı emergency seviyesidir.|100
+D|SIEM|SIEM farklı sistemlerin iz kayıtlarını ilişkilendirebilir.|Tek kaynaktan görülemeyen olay ortaya çıkar.|100
+D|İz kaydı|İz kaydının bütünlüğü için özet değer ve zaman damgası kullanılabilir.|Sonradan değişiklik anlaşılır.|99
+Y|İz kaydı|İz kaydı yalnızca başarılı işlemleri tutmalıdır.|Yetkisiz erişim denemeleri de kaydedilir.|99
+Y|Metaveri|Metaveri, verinin şifrelenmiş halidir.|Veri hakkında veridir.|97
+D|Saklama|Kişisel veri içeren iz kaydı, saklama süresi bitince imha edilmelidir.|Süre KVKK çerçevesinde belirlenir.|100
+@q senaryo|3|SIEM|100
+Güvenlik duvarında bir uyarı, sunucuda başarısız oturumlar, veritabanında gece sorgusu var. Bunların tek saldırıya ait olduğunu bulmak için ne kullanılır?
+* SIEM ~ Farklı logları toplar ve ilişkilendirir.
+- Balküpü ~ Tuzak sistemdir.
+- Zaman damgası ~ Kaydın anını doğrular, ilişki kurmaz.
+- Metaveri ~ Veri hakkındaki veridir.
+- VLAN ~ Yayın alanını böler.
+= Dağınık loglardan bütün resmi SIEM çıkarır.
+@q denetim|4|İz kaydı|99
+Bir uygulamanın logunda işlem türü ve yapan kullanıcı yazıyor. BSY Tebliği'nin asgari içeriği açısından hangisi eksiktir?
+* Tarih ve saat bilgisi ~ Asgari zorunlu alandır.
+- Kullanıcının parolası ~ Loga yazılması güvenlik açığıdır.
+- İşlemin maliyeti ~ Asgari içerikte yer almaz.
+- Kullanıcının fotoğrafı ~ Aranmaz.
+- Sunucunun marka bilgisi ~ Asgari içerikte yer almaz.
+= Ne yapıldı, kim yaptı, ne zaman?
+@topic g16|6|Şifreleme, özet ve açık anahtar altyapısı|101-108
+@t kripto|Özet (hash)|Anahtarsız, her boyuttaki metinden sabit uzunlukta değer üreten yöntem|101
+@t kripto|Simetrik şifreleme|Aynı anahtarla şifreleme ve çözme|102
+@t kripto|Asimetrik şifreleme|Açık anahtarla şifreleyip gizli anahtarla çözme|103
+@t kripto|Tek kullanımlık şerit|Kırılması mümkün olmayan ama dağıtımı zor yapı|101
+@t pki|CA|Sertifikayı üreten otorite|106
+@t pki|RA|Talep sahibinin kimliğini doğrulayıp talebi ileten kayıt birimi|106
+@t pki|CRL|İptal edilen sertifikaların listesi|107
+@t pki|X.509|Açık anahtar sertifikalarının uyduğu standart|106
+@t ozet|Öngörüntü direnci|Özetten asıl metni bulmanın zor olması|102
+@t ozet|İkinci öngörüntü direnci|Bir metnin özetiyle aynı özeti veren başka metni bulmanın zor olması|102
+@t ozet|Çakışma direnci|Aynı özeti veren herhangi iki metni bulmanın zor olması|102
+@l
+# Üç yöntem|101
+| | Anahtar | Geri döner mi? | Kullanım |
+| Özet | **Yok** | Hayır | Bütünlük |
+| Simetrik | Tek | Evet | Hızlı şifreleme |
+| Asimetrik | Açık + gizli | Evet | Anahtar değişimi, imza |
+# Hangi algoritma hangi grupta?|102
+- **Özet:** MD5, SHA-1 (kritik işte kullanılmaz), SHA-256, SHA-3
+- **Simetrik:** DES, 3DES (bırakılmalı), AES, Twofish, Blowfish, Serpent
+- **Asimetrik:** RSA, ECC (daha **kısa anahtarla** benzer güvenlik)
+! RSA ve ECC asimetrik, AES simetriktir. SHA bir **şifreleme değil özettir**.
+# Anahtar paylaşma sorunu|104
+Simetrikte sorun anahtarın **güvenli paylaşılmasıdır**. Uygulamada asimetrikle anahtar değişilir, asıl veri **daha hızlı simetrikle** şifrelenir (TLS) (s. 105).
+# Açık anahtar altyapısı|106
+1. Şirket **RA**'ya başvurur
+2. RA kimliği doğrular ve **CA**'ya iletir
+3. CA sertifikayı üretir
+4. Kullanıcı sertifikayı CA sertifikasıyla doğrular
+Sorunları: merkezi otoriteye güven, **CRL'nin herkese dağıtılamaması** (s. 107).
+@s
+Y|Özet|SHA-256, simetrik şifreleme algoritmasıdır.|Anahtarsız özet fonksiyonudur.|102
+D|Asimetrik|Asimetrik şifrelemede açık anahtarla şifrelenen veri gizli anahtarla çözülür.|Açık anahtar herkesçe bilinebilir.|103
+D|ECC|ECC, RSA'ya göre daha kısa anahtarla benzer güvenlik sağlar.|Asimetrik yöntemdir.|104
+Y|Özet|MD5 kritik işlemlerde önerilen güncel özet fonksiyonudur.|Çakışmaları bulunduğundan önerilmez.|102
+Y|PKI|Talep sahibinin kimliğini CA yerine son kullanıcı doğrular.|Kimliği RA doğrular, CA sertifikayı üretir.|106
+D|Simetrik|Simetrik şifrelemenin temel sorunu anahtarın güvenli paylaşılmasıdır.|Asimetrik yöntem bunun için geliştirilmiştir.|103
+D|CRL|İptal listesinin tüm kullanıcılara ulaştırılamaması PKI'nin sorunudur.|İptal edilen sertifika geçerli sanılabilir.|107
+Y|Algoritma|Kurumun kendi şifreleme algoritmasını geliştirmesi daha güvenlidir.|Bilinen ve doğru uygulanan algoritma daha güvenlidir.|101
+@q karsilastirma|3|Şifreleme|102
+AES, RSA ve SHA-256 sırasıyla hangi gruptadır?
+* Simetrik – asimetrik – özet ~ Tek anahtar, anahtar çifti, anahtarsız.
+- Asimetrik – simetrik – özet ~ AES simetriktir.
+- Simetrik – özet – asimetrik ~ RSA asimetriktir.
+- Özet – asimetrik – simetrik ~ AES özet değildir.
+- Simetrik – simetrik – özet ~ RSA anahtar çifti kullanır.
+= Anahtar sayısı: tek, iki, sıfır.
+@q senaryo|4|Asimetrik|105
+Ayşe, büyük bir dosyayı internet üzerinden Ali'ye hızlı ve güvenli göndermek istiyor; ortak bir anahtarları yok. En uygun yöntem hangisidir?
+* Asimetrikle anahtar paylaşıp dosyayı simetrikle şifrelemek ~ Hız ve güvenli paylaşım birleşir.
+- Dosyanın yalnızca özetini alıp şifresiz göndermek ~ Gizlilik sağlanmaz.
+- Simetrik anahtarı e-postaya açık yazmak ~ Anahtar ele geçirilebilir.
+- Dosyayı MD5 ile şifreleyip Ali'nin çözmesini beklemek ~ Özet geri çevrilemez.
+- Büyük dosyayı tümüyle asimetrikle şifrelemek ~ Mümkündür ama simetrikten yavaştır.
+= Önce anahtar için asimetrik, sonra veri için simetrik.
+@q siralama|3|PKI|106
+Sertifika sürecinde doğru sıra hangisidir?
+* Başvuru → RA kimlik doğrulaması → CA üretimi → kullanıma alma ~ Kitaptaki akıştır.
+- Başvuru → CA üretimi → RA kimlik doğrulaması → kullanıma alma ~ Kimlik önce doğrulanır.
+- CA üretimi → başvuru → RA kimlik doğrulaması → kullanıma alma ~ Başvuru ilk adımdır.
+- RA kimlik doğrulaması → başvuru → kullanıma alma → CA üretimi ~ Sertifika üretilmeden kullanılamaz.
+- Başvuru → kullanıma alma → CA üretimi → RA kimlik doğrulaması ~ Sıra bozuktur.
+= Başvur, kimlik, üret, kullan.
+@topic g17|7|Üçüncü taraf güvenliği ve renkli takımlar|109-114
+@t takim|Kırmızı takım|Gerçek saldırıya benzer senaryolarla savunmayı deneyen ofansif ekip|110
+@t takim|Mavi takım|Sistemi koruyan, olaya müdahale eden ve tehdit avlayan ekip|110
+@t takim|Mor takım|Saldıran ve savunan ekiplerin iş birliğini sağlayan yaklaşım|111
+@t takim|Beyaz takım|Teste katılmadan kuralları denetleyen hakem ekip|111
+@t takim|Sarı takım|Güvenli uygulama geliştiren yapıcılar|112
+@t takim|Turuncu takım|Yazılımcılara saldırı bakışı ve güvenlik farkındalığı kazandıran ekip|112
+@t takim|Yeşil takım|Yazılımcılarla savunmacılar arasında bilgi ve eğitim köprüsü kuran ekip|112
+@l
+# Üç aşama|109
+**Başlama → sürdürme → sonlandırma.**
+| Aşama | Örnek işler |
+| Başlama | Hizmet seviyesi, veri gizliliği, fiziksel ve erişim güvenliği |
+| Sürdürme | İzleme, varlık yönetimi, **düzenli rapor ve testler** |
+| Sonlandırma | Yetki kaldırma, iade, gizliliğin sürdürülmesi |
+Üçüncü taraf: kurum ve müşteriler dışında kalan gerçek veya tüzel kişi. Erişim **verilmeden önce** gereksinimler belirlenir.
+BSY Tebliği kapsamında **birincil ve ikincil sistemler yurt içinde** bulunur (s. 109).
+# Renkli takımlar|110
+Kırmızı saldırır, mavi savunur. **Mor** birlikte çalışır, **beyaz** hakemlik eder.
+! Mor takım testte **aktif çalışır**; beyaz takım saldırı ve savunmaya **katılmaz** (s. 111).
+Sarı yazar, turuncu sarıyı saldırı konusunda bilinçlendirir, yeşil sarı ile maviyi buluşturur.
+# Sonlandırma|113
+Hesap, uzak erişim, sertifika ve **SSH anahtarları** kaldırılır; güvenlik görevlisi gibi ilgililere haber verilir. Kart ve token gibi fiziksel eşyalar **iade alınır**.
+@s
+D|Aşamalar|Düzenli testler, üçüncü taraf ilişkisinin sürdürme aşamasındadır.|Başlama aşamasında hizmet seviyesi ve gizlilik belirlenir.|113
+Y|Beyaz takım|Beyaz takım, savunma ekibiyle birlikte saldırıları durdurur.|Tarafsız hakemdir; saldırı ve savunmaya katılmaz.|111
+Y|Mor takım|Mor takım yalnızca test sonuçlarını belgeleyen gözlemcidir.|Saldıran ve savunan ekiplerle aktif çalışır.|111
+D|Sonlandırma|Sözleşme bitince üçüncü tarafın uzak erişim yetkileri kaldırılır.|Fiziksel erişim ve sertifikalar da kapsamdadır.|113
+D|Veri konumu|BSY Tebliği kapsamında birincil ve ikincil sistemler yurt içinde barındırılır.|Veri konumu gizlilik açısından incelenir.|109
+Y|Yeşil takım|Yeşil takımın görevi kuruma saldırı düzenlemektir.|Sarı ve mavi takım arasında eğitim köprüsüdür.|112
+Y|Erişim|Üçüncü tarafa önce erişim verilir, güvenlik gereksinimleri sonra tanımlanır.|Gereksinimler erişimden önce belirlenir.|109
+D|Personel değişikliği|Tedarikçinin ilgili personeli değişirse kuruma hemen bildirilmelidir.|Eski personelin yetkileri kapatılır.|112
+@q senaryo|3|Renkli takımlar|111
+Bir tatbikatta uzmanlardan biri testin kurallara uygunluğunu izleyip kayıtları kontrol ediyor; saldırı veya savunma yapmıyor. Hangi takımdadır?
+* Beyaz ~ Hakem ve gözlemcidir.
+- Mor ~ Ekiplerle aktif çalışır.
+- Mavi ~ Savunma yapar.
+- Turuncu ~ Farkındalık kazandırır.
+- Kırmızı ~ Saldırı senaryosu yürütür.
+= Düdük beyaz takımda.
+@q denetim|4|Sonlandırma|113
+Tedarikçi sözleşmesi üç ay önce bitmiş. Kartlar iade alınmış fakat VPN hesabı açık, SSH anahtarı sunucuda duruyor. En doğru sonuç hangisidir?
+* Sonlandırma eksiktir; mantıksal erişimler de kaldırılmalıdır ~ Uzak erişim ve anahtarlar kapatılmalıdır.
+- Kartlar alındığı için sonlandırma tamamlanmıştır ~ Fiziksel iade yetmez.
+- VPN hesabı yeni sözleşme ihtimaline karşı açık tutulmalıdır ~ Gereksiz erişim risk oluşturur.
+- SSH anahtarını tedarikçinin sunucudan silmesi beklenmelidir ~ Kaldırma işlemi kurumundur.
+- Eksiklik yalnızca varlık envanterinin güncellenmemesidir ~ Asıl risk açık kalan erişimdir.
+= Sözleşme bittiyse kapı da tünel de kapanır.

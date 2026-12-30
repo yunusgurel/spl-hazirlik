@@ -1,0 +1,652 @@
+@topic b1|2|Hizmet yönetimi, hizmet masası ve talep|68-71
+@t hizmet|Hizmet kataloğu|Yalnızca cari durumda sunulan BT hizmetlerinin envanteri|69
+@t hizmet|Hizmet portföyü|Geçmişte sunulan, şu anda sunulan ve gelecekte planlanan tüm hizmetlerin envanteri|69
+@t hizmet|Hizmet masası|Tüm olay, sorun ve istekler için tek iletişim noktası (SPOC)|70
+@t hizmet|Yardım masası|Günümüzde olay yönetimi altında düşünülen, küçük kurumlarda yaygın olan destek birimi|70
+@t hizmet|Operasyon yönetimi|Bir kurumun tüm BT altyapısının yönetimi; hizmetlerin teknik gerçekleştirimi|68
+@t hizmet|Talep yönetimi|İç veya dış müşteri isteklerinin proje olup olmadığına bakılarak değerlendirilip önceliklendirilmesi|71
+@t aracrapor|Yanıt süresi raporu|Kullanıcı komutunun ana sistemce cevaplanmasına kadar geçen süreyi gösteren rapor|71
+@t aracrapor|Kesinti raporu|Haberleşme hatlarının ve sistemlerin kullanılabilirliğini izleyen rapor|71
+@t aracrapor|Çevrimiçi monitör|Veri iletimlerini ve oluşan hataları kontrol eden araç|71
+@t aracrapor|Ağ analizörü|Protokol, trafik hacmi, donanım ve yazılım sorunlarını gösteren araç|71
+@t aracrapor|SNMP|Ağdaki değişkenleri inceleyen, performans ve güvenlik bilgisi toplayan protokol|71
+@l
+# Operasyon ve hizmet yönetimi|68
+| Operasyon yönetimi | Hizmet yönetimi |
+| Tüm BT altyapısı, daha geniş | Müşteri/kullanıcı odaklı |
+| "Buzdağının görünmeyen kısmı" | Görünen kısım |
+Hizmet sunumunun özellikleri: **süreklilik, çeviklik, kapasite, maliyet, iyileştirme.** İyileştirmek için önce ölçmek gerekir.
+# Katalog ve portföy|69
+| Hizmet kataloğu | Hizmet portföyü |
+| Yalnız **şu an** sunulanlar | Geçmiş + şu an + **planlanan** |
+| Etkin yönetim için elzem | Zorunlu değil, olgun kurumlar için gerekli |
+Dış kaynakla verilen hizmetler de katalogda yer alır.
+! Hizmet seviyesini **BS değil, iş tarafı belirler** (s. 70).
+# Hizmet masası|70
+**SPOC**: tüm olay, sorun ve istekler için tek iletişim noktası. Yardım masası tarihsel olarak önce doğdu; bugün hizmet masasının **alt kümesidir**.
+İki pratik sorun: kullanıcıların personele doğrudan gitmesi ve **işlemlerin kayda alınmaması**. Sonuç: önceliklendirme yapılamaz, kök neden bulunamaz, kurumsal hafıza oluşmaz.
+# Talep mi, proje mi?|71
+İstek önce ayrılır: **talep** ise hizmet masasından, **proje** ise proje yönetim sürecinden yürütülür. İkisi de izlenir ve raporlanır.
+> Bir şubenin yeni yazıcı isteği taleptir; yeni bir mobil bankacılık modülü projedir.
+@s
+D|Katalog ve portföy|Hizmet kataloğu yalnızca cari durumda sunulan hizmetleri içerir.|Geçmiş ve planlanan hizmetler portföydedir.|69
+Y|Katalog ve portföy|Dış kaynak kullanılarak verilen hizmetler hizmet kataloğunda yer almaz.|Kimin verdiğine bakılmaksızın tüm hizmetler yer almalıdır.|69
+Y|Hizmet seviyesi|Hizmet seviyesini BS birimi belirler, iş tarafı buna uyar.|Hizmet seviyesini iş tarafı belirler; belirleme rasyonel olmalıdır.|70
+D|Hizmet masası|Yardım masası günümüzde hizmet masasının alt kümesi olarak düşünülebilir.|Olay yönetimi süreci altında değerlendirilir.|70
+Y|Operasyon yönetimi|Hizmet yönetimi, operasyon yönetiminden daha geniş bir perspektife sahiptir.|Daha geniş olan operasyon yönetimidir.|68
+D|Hizmet masası|İşlemlerin kayda alınmaması, sorunların kök sebebinin belirlenmesini engeller.|Önceliklendirme ve bilgi havuzu da oluşamaz.|70
+D|Talep yönetimi|Proje kategorisine alınan istekler proje yönetim süreçleriyle takip edilir.|Talep kategorisindekiler hizmet masası üzerinden yönetilir.|71
+Y|Hizmet yönetimi|Hizmet yönetimi yalnızca donanım tabanlı hizmetleri kapsar.|Kullanıcıya sunulan her yazılım ve uygulama da hizmettir.|69
+Y|Katalog ve portföy|Hizmet portföyü oluşturmak, hizmet sunan her işletme için zorunludur.|Zorunlu değildir; belli olgunluğa gelmiş işletmeler için gereklidir. Elzem olan katalogdur.|69
+@q karsilastirma|3|Katalog ve portföy|69
+Bir BS yöneticisi; kaldırılmış faks hizmetini, kullanımdaki e-postayı ve gelecek yıl açılacak sohbet robotunu tek listede görmek istiyor. Hangi envantere bakmalıdır?
+* Hizmet portföyü ~ Geçmiş, mevcut ve planlanan hizmetleri birlikte içerir.
+- Hizmet kataloğu ~ Yalnız cari hizmetleri içerir.
+- CMDB ~ Yapılandırma öğeleri ve ilişkilerini tutar.
+- Hizmet seviyesi anlaşması ~ Beklenen hizmet düzeyini belirler.
+- Yardım masası raporu ~ Problem ve çözüm tarihçesidir.
+= Geçmiş + bugün + gelecek = portföy.
+@q denetim|4|Hizmet masası|70
+Denetçi, şube çalışanlarının sorunlarını tanıdıkları BT personeline telefonla ilettiğini, kayıt açılmadığını görüyor. Bu durumun en doğrudan sonucu hangisidir?
+* Sorunların kök nedenleri belirlenemez ~ Kayıt olmadan ölçüm, önceliklendirme ve hafıza mümkün değildir.
+- Hizmet portföyü kendiliğinden kataloğa dönüşür ~ Kayıtla ilgisi yoktur.
+- Hizmet seviyelerini iş tarafı belirleyemez ~ Belirleme yetkisi iş tarafında kalır.
+- Talep yönetimi proje yönetimiyle birleşir ~ Böyle bir sonuç doğmaz.
+- Yanıt süresi raporu gereksiz hale gelir ~ Raporlara duyulan ihtiyaç artar.
+= Tek iletişim noktası ve kayıt yoksa yönetilecek veri de yoktur.
+@q senaryo|3|Hizmet masası araçları|71
+Kullanıcılar uygulamanın komutlara geç cevap verdiğini söylüyor. Ekip, CPU kapasitesi ve bant genişliğini araştırmaya hangi raporla başlamalıdır?
+* Yanıt süresi raporu ~ Süre uzunsa CPU ve bant genişliği araştırılır.
+- Kesinti raporu ~ Kullanılabilirliği izler; sistem burada çalışmaktadır.
+- Operatör çalışma çizelgesi ~ Personel planlaması içindir.
+- Yardım masası raporu ~ Problem ve çözüm tarihçesidir.
+- Varlık yönetimi raporu ~ Donanım envanteridir.
+= Yavaşlık yanıt süresi raporuyla, erişilememe kesinti raporuyla izlenir.
+@topic b2|2|Olay yönetimi|71-75
+@t olayrol|Son kullanıcı|Olay kaydını başlatan, hizmetin geri geldiğini paylaşan ve anketi yanıtlayan rol|72
+@t olayrol|Katman 1 hizmet masası|Parola sıfırlama ve Wi-Fi gibi genel sorunların ilk başvuru noktası|73
+@t olayrol|Katman 2 hizmet masası|Karmaşık olayları çözen, adımları belgeleyen ve olay kaydını sorun kaydına dönüştüren ekip|73
+@t olayrol|Katman 3 hizmet masası|Sunucu desteği gibi belirli alanlarda ileri bilgiye sahip uzmanlar|73
+@t olayrol|Olay yöneticisi|Tüm büyük olayların başvuru noktası; etkinlikleri planlayan ve SLA uyumunu sağlayan rol|73
+@t olayrol|Olay sorumlusu|KPI'ları tanımlayıp kritik başarı etmenlerine uyarlayan, süreci tasarlayan ve iyileştiren rol|74
+@t surec|Olay yönetimi|Hizmeti en kısa sürede normale döndürmeyi hedefleyen, gerçek zamanlı süreç|71
+@t surec|Eskalasyon|Büyük veya çözülemeyen olayın bir üst merciye taşınması|72
+@l
+# Amaç|71
+**Hizmeti en kısa sürede normale döndürmek** ve SLA içinde sürekliliği sağlamak. Arıza, hata, sorun, çalışmama olay sayılır. Yaşam döngüsü kullanıcının bildirimiyle başlar.
+Öncelik, **aciliyet ve etki** parametrelerine göre belirlenir.
+# Beş adım|72
+1. Tanımlama, iz kaydı ve sınıflandırma
+2. Bildirim ve eskalasyon
+3. Araştırma ve teşhis
+4. Çözüm ve kurtarma
+5. Kapatma
+# Roller|72
+| Rol | Anahtar kelime |
+| Son kullanıcı | Kaydı başlatır, onaylar, anket doldurur |
+| Katman 1 | İlk başvuru, parola, Wi-Fi |
+| Katman 2 | Karmaşık olay; olayı **sorun kaydına dönüştürür** |
+| Katman 3 | Dar alanda ileri uzmanlık |
+| Olay **yöneticisi** | Büyük olaylar, koordinasyon, SLA uyumu |
+| Olay **sorumlusu** | KPI, CSF, süreç tasarımı ve sürekli iyileştirme |
+! Yönetici **günlük işleyişi** yürütür, sorumlu **sürecin kendisinden** hesap verir. En çok karışan ikili budur.
+# Anormal koşullar ve görevler ayrılığı|74
+Hata kaydını **açan** ile **kapatan** kişi farklı olmalıdır. Kayıtlarda değişiklik hakkı kısıtlı, güncellemeler izlenebilir olmalıdır. Süresiz çözümsüz kalan problem **kabul edilemez**; en büyük riski iş operasyonunun kesintiye uğramasıdır.
+> Denetçi hem çözümün zamanında olduğuna hem de çözen kişinin **yetkin ve yetkili** olduğuna bakar (s. 75).
+@s
+D|Olay yönetiminin amacı|Olay yönetiminin ilk amacı, normal hizmeti en kısa sürede geri yüklemektir.|Kök nedeni ortadan kaldırmak problem yönetiminin işidir.|71
+Y|Olay rolleri|Anahtar performans göstergelerini tanımlamak olay yöneticisinin görevidir.|Bu, olay sorumlusunun görevidir.|74
+D|Olay rolleri|Katman 2, bir olay sorun olduğunda olay kaydını sorun kaydına dönüştürür.|Çözüm adımlarını da bilgi tabanına ekler.|73
+Y|Görevler ayrılığı|Hata kaydını açan personelin aynı kaydı kapatması beklenir.|Görevler ayrılığı gereği farklı kişiler olmalıdır.|74
+D|Olay önceliği|Olayın önceliği aciliyet ve etki parametrelerine göre belirlenir.|Kategorileştirme ve önceliklendirme yaşam döngüsü adımlarıdır.|71
+Y|Olay adımları|Olay kapatma adımı yalnızca kaydın kapatılmasından ibarettir.|Değerlendirme, raporlama ve kurumsal hafıza oluşturma da bu adımdadır.|72
+D|Olay rolleri|Katman 1 hizmet masası, çözümü son kullanıcıyla doğrular ve geri bildirim toplar.|İlk başvuru noktasıdır.|73
+Y|Eskalasyon|Süresiz çözümsüz kalan problemler, düşük öncelikliyse kabul edilebilir.|Kabul edilebilir değildir; iş kesintisi riski taşır.|74
+@q siralama|2|Olay adımları|72
+Olay çözüm sürecinin beş adımı hangi seçenekte doğru sıralanmıştır?
+* Tanımlama ve sınıflandırma – bildirim ve eskalasyon – araştırma ve teşhis – çözüm ve kurtarma – kapatma ~ Kaynaktaki standart sıra budur.
+- Bildirim ve eskalasyon – tanımlama ve sınıflandırma – araştırma ve teşhis – çözüm ve kurtarma – kapatma ~ Önce tanımlama ve kayıt gelir.
+- Tanımlama ve sınıflandırma – araştırma ve teşhis – bildirim ve eskalasyon – çözüm ve kurtarma – kapatma ~ Bildirim teşhisten öncedir.
+- Tanımlama ve sınıflandırma – bildirim ve eskalasyon – çözüm ve kurtarma – araştırma ve teşhis – kapatma ~ Teşhis edilmeden çözüm uygulanmaz.
+- Araştırma ve teşhis – tanımlama ve sınıflandırma – bildirim ve eskalasyon – kapatma – çözüm ve kurtarma ~ Kapatma son adımdır.
+= Tanımla, bildir, araştır, çöz, kapat.
+@q karsilastirma|4|Olay rolleri|74
+Bir bankada A, büyük olaylarda ekipleri koordine edip SLA uyumunu takip ediyor. B ise sürecin KPI'larını belirleyip kritik başarı etmenleriyle ilişkilendiriyor ve süreci iyileştiriyor. A ve B'nin rolleri sırasıyla nedir?
+* Olay yöneticisi – olay sorumlusu ~ Koordinasyon yöneticinin, süreç tasarımı ve KPI sorumlunundur.
+- Olay sorumlusu – olay yöneticisi ~ Roller ters yazılmıştır.
+- Katman 3 – olay yöneticisi ~ Katman 3 teknik uzmandır.
+- Olay yöneticisi – Katman 2 ~ Katman 2 olayları çözer, KPI tanımlamaz.
+- Son kullanıcı – olay sorumlusu ~ Son kullanıcı kaydı başlatır.
+= KPI ve CSF görürseniz olay sorumlusunu düşünün.
+@q denetim|4|Görevler ayrılığı|74
+Hata kayıtlarını inceleyen denetçi; kayıtların aynı operatörce açılıp kapatıldığını ve geçmiş kayıtların iz bırakmadan değiştirilebildiğini görüyor. Hangi iki ilke ihlal edilmiştir?
+* Görevler ayrılığı ve izlenebilirlik ~ Açan ile kapatan farklı olmalı, tüm güncellemeler izlenebilmelidir.
+- En az ayrıcalık ve veri nesnelliği ~ Nesnellik veri kalitesi kriteridir.
+- Tek iletişim noktası ve eskalasyon ~ Senaryoda bunlara dair bulgu yoktur.
+- İnkâr edilemezlik ve normalleştirme ~ Normalleştirme veri modelleme tekniğidir.
+- Hizmet seviyesi ve kapasite dengesi ~ Senaryoyla ilgisi yoktur.
+= Açan kapatmamalı, değiştiren iz bırakmalıdır.
+@topic b3|2|Problem yönetimi|75-76
+@t surec|Problem yönetimi|Olayların kök nedenini bulup kalıcı olarak ortadan kaldırmayı hedefleyen, gerçek zamanlı olmayan süreç|75
+@t surec|Bilinen arıza (known error)|Kök nedeni ve geçici çözümü saptanmış problem|75
+@t surec|Geçici çözüm (workaround)|Kalıcı çözüm bulunana kadar etkiyi gideren veya hafifleten, önceden tanımlı önlem|75
+@t surec|Balık kılçığı (Ishikawa)|Ana başlık ve alt sebepleri omurga üzerinde gösteren sebep-sonuç diyagramı|75
+@t surec|5 Neden analizi|Aynı soruyu tekrar tekrar sorarak temel sebebe geriye dönük ulaşma yöntemi|76
+@l
+# Olay ve problem|75
+| | Olay yönetimi | Problem yönetimi |
+| Hedef | Hizmeti hızla geri getirmek | Kök nedeni yok etmek |
+| Zaman | Gerçek zamanlı | Gerçek zamanlı değil |
+| Soru | Nasıl çalıştırırız? | Neden oluyor? |
+> İnternet şubesi her pazartesi çöküyor. Sunucuyu yeniden başlatmak **olay yönetimi**, çökmenin nedeninin bellek sızıntısı olduğunu bulup düzeltmek **problem yönetimidir**.
+# Kavramlar|75
+**Bilinen arıza** = kök neden + geçici çözüm saptanmış problem. **Geçici çözüm** kalıcı çözüme kadar uygulanır. İkisi de problem veri tabanına kaydedilir.
+**Proaktif** problem yönetimi, sorunları oluşmadan çözmeyi hedefler.
+**Girdiler:** olay yönetiminden olay ayrıntıları, **CMDB'den** konfigürasyon ayrıntıları.
+# Kök neden teknikleri|75
+**Balık kılçığı (Ishikawa)** görsel sebep-sonuç; **5 Neden** art arda soru. İkisi yakından ilişkilidir.
+# Raporların denetimi|76
+Denetçi (1) operasyon personeliyle görüşür, (2) prosedür ve belgeleri kontrol eder, (3) performans, hata ve **yardım masası kayıtlarını** inceler; yönetime bildirilmeyen tekrarlı sorun arar.
+! Geçici çözüm tek başına "bilinen arıza" değildir; kök nedenin de saptanmış olması gerekir.
+@s
+D|Olay ve problem|Problem yönetimi gerçek zamanlı bir aktivite değildir.|Olay yönetimi ise gerçek zamanlıdır.|75
+Y|Olay ve problem|Problem yönetiminin önceliği, hizmeti mümkün olan en kısa sürede normale döndürmektir.|Bu olay yönetiminin hedefidir; problem yönetimi kök nedeni hedefler.|75
+D|Bilinen arıza|Kök nedeni ve geçici çözümü saptanmış probleme bilinen arıza denir.|Problem veri tabanına kaydedilir.|75
+Y|Geçici çözüm|Geçici çözüm uygulandığında problem kalıcı olarak kapanmış sayılır.|Kalıcı çözüm bulununcaya kadar etkiyi hafifletir.|75
+D|Problem girdileri|CMDB'den gelen konfigürasyon ayrıntıları problem yönetiminin girdisi olabilir.|Olay yönetiminden gelen ayrıntılar da girdidir.|75
+Y|Kök neden teknikleri|Balık kılçığı diyagramı, olayları öncelik sırasına koymak için kullanılır.|Bir problemin olası sebeplerini bulmak için kullanılır.|75
+D|Proaktif problem yönetimi|Proaktif problem yönetimi, sorunlar oluşmadan çözmeyi hedefler.|BS gözetim faaliyetleri bu yüzden değerlidir.|75
+Y|Olay ve problem|Yalnızca bir kez yaşanan ve tek kullanıcıyı etkileyen aksaklık problem tanımının tipik örneğidir.|Tipik örnek, tekrarlayan ya da çok kullanıcıyı etkileyen olaylardır.|75
+@q senaryo|3|Olay ve problem|75
+Bir aracı kurumda emir ekranı aynı saatte dördüncü kez donuyor. Destek ekibi her seferinde servisi yeniden başlatıp hizmeti açıyor. Kalıcı çözüm için hangi süreç işletilmelidir?
+* Problem yönetimi ~ Tekrarlayan olayların kök nedenini araştırıp ortadan kaldırır.
+- Olay yönetimi ~ Yeniden başlatma zaten bu süreçtir; nedeni gidermez.
+- Talep yönetimi ~ Yeni istekleri değerlendirir.
+- Sürüm yönetimi ~ Değişikliklerin dağıtımını koordine eder.
+- Kaynak yönetimi ~ Kaynakların yeterliliğiyle ilgilidir.
+= Tekrar ediyorsa problem yönetimi devreye girer.
+@q coklu|4|Bilinen arıza|75
+Ekip, ödeme sisteminin çökmesine hatalı bir sürücünün yol açtığını saptamış; yeni sürücü gelene kadar servisin gece yeniden başlatılmasına karar vermiştir. Bu durumda problem ve gece işlemi sırasıyla nasıl adlandırılır?
+* Bilinen arıza – geçici çözüm ~ Kök neden bellidir; gece işlemi kalıcı çözüme kadar etkiyi hafifletir.
+- Geçici çözüm – bilinen arıza ~ Kavramlar ters yazılmıştır.
+- Olay – kalıcı çözüm ~ Kök neden saptanmıştır ve çözüm kalıcı değildir.
+- Bilinen arıza – acil değişiklik ~ Gece yeniden başlatma bir değişiklik türü olarak tanımlanmamıştır.
+- Talep – eskalasyon ~ Senaryoyla ilgisi yoktur.
+= Kök neden + geçici çözüm bilindiğinde problem "bilinen arıza" olur.
+@q denetim|3|Problem denetimi|76
+Problem yönetimi raporlarını inceleyen denetçinin aradığı kanıtlardan hangisi en ciddi zafiyeti gösterir?
+* Tekrarlı sorunların yönetime bildirilmemesi ~ Kaynak bu durumun özellikle aranmasını ister.
+- Problemlerin yardım masası günlüğünde de görünmesi ~ Beklenen bir durumdur.
+- Analizde balık kılçığı diyagramı kullanılması ~ Önerilen tekniktir.
+- Prosedürlerin dokümante edilmiş olması ~ Olması gerekendir.
+- Çözümlerin problem veri tabanına kaydedilmesi ~ Olması gerekendir.
+= Raporlanmayan tekrarlı sorun, sürecin çalışmadığını gösterir.
+@topic b4|2|Değişiklik yönetimi|77-79
+@t degisiklik|Standart değişiklik|Etkisi düşük, bilinen ve önceden onaylanmış; sonraki uygulamalarda risk ve izin adımı atlanan değişiklik|78
+@t degisiklik|Normal değişiklik|Risk değerlendirmesi ve onay sürecinin her defasında işletildiği değişiklik|78
+@t degisiklik|Acil değişiklik|Yüksek etkili ve öncelikli; hızlandırılmış değerlendirme ve onaydan geçen değişiklik|78
+@t degisiklik|Geri dönüş planı|Değişiklik başarısız olursa eski duruma nasıl dönüleceğini belirleyen plan|79
+@t degisiklik|Değişiklik yönetimi|Hizmetleri etkileyebilecek ekleme, değiştirme ve kaldırmaları riski en aza indirerek yöneten süreç|77
+@l
+# Amaç|77
+Hizmetleri etkileyebilecek her şeyin eklenmesi, değiştirilmesi veya kaldırılmasını **riski en aza indirerek** yönetmek.
+**Adımlar:** kayıt → planlama → onay → uygulama → gözden geçirme → kapatma (başarılı / başarısız / tamamlanmadı).
+# Üç değişiklik türü|78
+| | Standart | Normal | Acil |
+| Etki | Düşük, bilinen | Küçük veya yüksek | Yüksek |
+| Onay | Önceden verilmiş | **Her defasında** | **Hızlandırılmış** |
+| Risk değerlendirmesi | İlk uygulamada | Her defasında | Hızlandırılmış |
+| Örnek | Rutin, tekrarlı iş | Planlı güncelleme | Birincil sunucu arızası, güvenlik yaması |
+! Acil değişiklik **onaysız değildir**; onay hızlandırılır. Standart değişiklik de **ilk seferinde** risk değerlendirmesi ve izin ister. **Her tür için değişiklik yetkisi** atanır (s. 87).
+# Kayda alınacaklar|78
+Kaynak ve sebep, fayda, öncelik, risk, etkilenen sistemler, kapsam, sınıf, zaman, ekip, onay, süre-maliyet ve **geri dönüş planı**.
+> Gece yapılan ana bankacılık güncellemesi hata verirse geri dönüş planı sayesinde sabah şubeler eski sürümle açılır.
+# Yönetilmezse|78
+Beklenen kazanım elde edilemez, veri/gizlilik kaybı olur, eski duruma dönülemez, yan etkiler aylar sonra ortaya çıkabilir.
+@s
+Y|Değişiklik türleri|Acil değişiklikler herhangi bir onay alınmadan uygulanabilir.|Onay süreci kaldırılmaz, hızlandırılır.|78
+D|Değişiklik türleri|Standart değişiklik ilk uygulandığında risk değerlendirmesi ve izin gerektirir.|Değişiklik aynı kaldığı sürece sonrakilerde bu adımlar atlanır.|78
+Y|Değişiklik türleri|Normal değişikliklerde onay yalnızca ilk uygulamada alınır.|Risk değerlendirmesi ve onay her defasında işletilir.|78
+D|Değişiklik yetkisi|Her değişiklik türü için değişiklik yetkisi atanmalıdır.|Tek bir yetkinin her türe bakması gerekmez.|87
+D|Geri dönüş|Başarısız değişiklikte eski duruma dönebilmek için geri dönüş planı kayıt altına alınmalıdır.|Değişim kaydında bulunması gereken bilgilerdendir.|79
+Y|Değişiklik kaynağı|Değişiklik ihtiyacı yalnızca kullanıcı taleplerinden doğar.|Hatalar, mevzuat ve BS'nin kendi gözetimi de değişiklik doğurabilir.|77
+D|Değişiklik adımları|Değişiklik kaydı kapatılmadan önce tüm sorunların düzeltildiğinden emin olunmalıdır.|Bu kontrol gözden geçirme adımında yapılır.|77
+Y|Değişiklik riski|İyi planlanmış bir değişikliğin riski yoktur.|Her değişiklik belirli bir risk barındırır; amaç riski en aza indirmektir.|77
+@q senaryo|3|Değişiklik türleri|78
+Bir bankada her ay aynı adımlarla yapılan, etkisi düşük ve iki yıl önce risk değerlendirmesinden geçip onaylanan bir sertifika yenileme işlemi var. İşlem adımları değişmemiştir. Bu ay ne yapılmalıdır?
+* Standart değişiklik olarak yeniden onaysız uygulanmalıdır ~ Değişiklik aynı kaldığı sürece bu adımlar atlanır.
+- Acil değişiklik olarak hızlandırılmış onaya sunulmalıdır ~ Yüksek etki ve aciliyet yoktur.
+- Normal değişiklik olarak her ay yeniden onaylanmalıdır ~ Önceden onaylanmış ve değişmemiştir.
+- Kayıt açılmadan uygulanmalıdır ~ Onay adımının atlanması kaydın atlanması değildir.
+- Proje olarak ele alınmalıdır ~ Rutin ve düşük etkilidir.
+= Bilinen + düşük etkili + önceden onaylı = standart.
+@q denetim|4|Değişiklik türleri|78
+Denetçi, son çeyrekteki 60 değişikliğin 45'inin "acil" olarak açıldığını; çoğunun güvenlik veya kesintiyle ilgisi olmayan özellik güncellemeleri olduğunu görüyor. En isabetli değerlendirme hangisidir?
+* Acil kategorisi normal onayı aşmak için kullanılıyor olabilir ~ Acil kategori kesinti veya kritik zafiyet gibi yüksek etkili durumlar içindir.
+- Acil sayısının yüksekliği sürecin çevik ve olgun olduğunu gösterir ~ Planlama zafiyetine işaret eder.
+- Acil değişiklikler onay gerektirmediği için bulgu yazılmaz ~ Acil değişiklikler de onaydan geçer.
+- Özellik güncellemeleri standart değişiklik sayılıp onaysız yapılmalıdır ~ Önceden onaylı değillerdir.
+- Tüm kategoriler kaldırılıp tek onay süreci kurulmalıdır ~ Kaynak kategorileştirmeyi önerir.
+= Acil etiketi yalnızca yüksek etkili ve öncelikli durumlara aittir.
+@q siralama|3|Değişiklik adımları|77
+Değişiklik yönetimi adımlarının doğru sırası hangisidir?
+* Kayıt – planlama – onay – uygulama – gözden geçirme – kapatma ~ Kaynaktaki akış budur.
+- Planlama – kayıt – uygulama – onay – gözden geçirme – kapatma ~ Süreç kayıtla başlar, onay uygulamadan öncedir.
+- Kayıt – onay – planlama – uygulama – kapatma – gözden geçirme ~ Plan paydaşlara iletildikten sonra onay alınır.
+- Kayıt – planlama – uygulama – onay – gözden geçirme – kapatma ~ Onaysız uygulama yapılmaz.
+- Onay – kayıt – planlama – uygulama – gözden geçirme – kapatma ~ Onaylanacak kayıt henüz yoktur.
+= Onay uygulamadan önce, gözden geçirme kapatmadan öncedir.
+@q senaryo|4|Geri dönüş|78
+Yeni sürüm canlıya alındıktan sonra müşteri bakiyeleri hatalı görünüyor. Ekip eski sürüme dönmek istiyor, ancak nasıl dönüleceği daha önce düşünülmemiştir. Süreçte hangi unsur eksiktir?
+* Geri dönüş (geri alma) planı ~ Başarısız değişiklikte eski duruma dönülebilmesini sağlar.
+- Hizmet portföyü ~ Hizmet envanteridir.
+- Beş neden analizi ~ Kök neden bulma tekniğidir, geri dönüş sağlamaz.
+- Operatör çalışma çizelgesi ~ Personel planlaması içindir.
+- Kullanıcı memnuniyet anketi ~ Geri bildirim aracıdır.
+= Geri dönüş planı olmayan değişiklik uygulanmaya hazır değildir.
+@topic b5|2|Sürüm, test ve yama yönetimi|79-81
+@t surum|Sürüm yönetimi|Büyük ölçekli yazılım ve donanım değişikliklerinin gerçek ortama sunulmasını planlayan ve koordine eden süreç|79
+@t surum|Delta sürüm|Son sürümden o ana kadarki değişiklikleri içeren kısmi sürüm|79
+@t surum|Anlık paket (snapshot)|Geliştirme sırasında gidişatı izlemek için oluşturulan yazılım paketi|79
+@t surum|Sürüm adayı|Test edilip onaylandığında yayına dönüşen paket|79
+@t surum|Eser terfisi|Paketlerin adımlardan geçerek sürüm haline gelme süreci|79
+@t surum|Yama yönetimi|Güvenlik açığına karşı ve performans için yazılım ve sürücülere güncelleme yükleme süreci|81
+@t test|Regresyon testi|Yeni kodun mevcut bir işlevi bozup bozmadığını kontrol eden test|80
+@t test|Yük testi|Belirli iş yükü altında performansı spesifikasyon limitlerine yakın seviyede ölçen test|80
+@t test|Fonksiyonel test|Yazılımın analize ve kullanıcı ihtiyacına uygunluğunu girdi-çıktı üzerinden kontrol eden test|80
+@t test|Kullanıcı kabul testi|Ekip testleri başarılı olduktan sonra proje sahibinin senaryolarla yaptığı ve onay verdiği test|80
+@t test|Entegrasyon testi|Yeni özelliklerin birbiriyle doğru etkileşip etkileşmediğini kontrol eden test|80
+@t test|Performans optimizasyon testi|Ortalama yüklenme süresi ve erişilebilirliği kontrol eden test|80
+@l
+# Sürüm yönetimi|79
+Büyük ölçekli değişiklikleri **gerçek ortama** sunar, dağıtır ve izler. Önceki sürümler yedeklenir; sorun çıkarsa geri dönülür.
+**Snapshot → ara sürüm → sürüm adayı → sürüm** (bu ilerleyiş "eser terfisi"dir).
+**Delta sürüm**, son sürümden bu yana olan değişiklikleri içerir.
+DevOps çıkışı hızlandırır, ancak kapsamlı risk yönetimi ister.
+# Test türleri|80
+| Test | Sorusu |
+| Regresyon | Eski işlev bozuldu mu? |
+| Yük | Limitlere yakın yükte nasıl? |
+| Fonksiyonel | Analize uygun mu? |
+| Kullanıcı kabul | Kullanıcı onaylıyor mu? |
+| Performans optimizasyon | Ne kadar hızlı yükleniyor? |
+| Entegrasyon | Parçalar birlikte çalışıyor mu? |
+Kullanıcı kabul testine, ekip testleri **başarılı olduktan sonra** Proje Teknik Lideri onayıyla çıkılır. Beta testinde bir grup kullanıcı geri bildirim verir.
+# Yama yönetimi|81
+Yamadan önce: **yedek al, benzer sistemde test et, mesai dışı planla, kesintiyi duyur, geri dönüşü hazır tut.** Canlıya alındıktan sonra da test sürer.
+| Otomatik güncelleştirme | Merkezi dağıtım |
+| Her makine ayrı indirir; bant genişliği israfı | Merkeze çekilir, dağıtılır; **takip edilebilir** |
+> 800 bilgisayarlı bankada merkezi dağıtım, hangi cihazın yamasız kaldığını tek ekrandan gösterir.
+@s
+D|Yama yönetimi|Merkezi dağıtımda hangi cihazlara yama yapıldığı izlenebilir.|Yamalar tek makineye çekilir ve oradan dağıtılır.|81
+Y|Yama yönetimi|Yama canlı ortama alındıktan sonra test yapılmasına gerek yoktur.|Gerçek ortamda da test ve izleme sürmelidir.|81
+D|Test türleri|Regresyon testi, yeni kodun mevcut işlevleri bozup bozmadığını kontrol eder.|Yük testi ise yük altındaki performansı ölçer.|80
+Y|Test türleri|Kullanıcı kabul testi, proje ekibinin kendi testlerinden önce yapılır.|Ekip testleri başarıyla sonuçlandıktan sonra yapılır.|80
+D|Sürüm kavramları|Sürüm adayı, test edilip onaylandıktan sonra sürüme dönüşür.|Geliştirme sırasında oluşan paketlere snapshot denir.|79
+Y|Sürüm kavramları|Delta sürüm, yazılımın tüm bileşenlerini içeren tam sürümdür.|Son sürümden sonraki değişiklikleri içeren kısmi sürümdür.|79
+D|Yama yönetimi|Yama uygulanmadan önce veri yedeklemesi yapılmış olmalıdır.|Aksi durumda yedekten dönüş mümkün olmalıdır.|81
+Y|Sürüm yönetimi|DevOps modeli benimsendiğinde risk yönetimi stratejisine ihtiyaç kalmaz.|Hızlı dağıtım nedeniyle kapsamlı risk yönetimi daha da gereklidir.|79
+D|Test türleri|Test, sürüm sürecinin her aşamasında sürekli yapılmalıdır.|"Sürekli test" yaklaşımı bunu ifade eder.|80
+@q senaryo|3|Test türleri|80
+Mobil bankacılığa QR ile ödeme eklendi. Ekip, bu ekleme sonrasında daha önce sorunsuz çalışan havale ekranının hâlâ doğru çalıştığını doğrulamak istiyor. Hangi test yapılmalıdır?
+* Regresyon testi ~ Yeni kodun mevcut işlevleri bozup bozmadığına bakar.
+- Yük testi ~ Yük altındaki performansı ölçer.
+- Kullanıcı kabul testi ~ Kullanıcı onayı içindir.
+- Performans optimizasyon testi ~ Yüklenme süresine bakar.
+- Entegrasyon testi ~ Yeni özelliklerin birbiriyle etkileşimine bakar.
+= Yeni ekleme eskiyi bozdu mu? Regresyon.
+@q denetim|4|Yama yönetimi|81
+Bir kurum kritik güvenlik yamasını iş saatinde, yedek almadan ve test etmeden tüm sunuculara yüklemiş; işlem sonrası uygulama açılmamıştır. Denetçi ilk olarak hangi eksikliği vurgulamalıdır?
+* Yedeksiz ve testsiz canlıya geçilmesi ~ Geri dönüş imkânı ortadan kalkmıştır; ikisi de yamanın ön koşuludur.
+- Yamanın gereksiz yere uygulanmış olması ~ Güvenlik yaması gereklidir; sorun yöntemdedir.
+- Yamaların merkezi dağıtılmış olması ~ Merkezi dağıtım takibi kolaylaştırır.
+- Yama içeriğinin kaydedilmiş olması ~ Sürüm ve içerik bilgisi tutulmalıdır.
+- Uygulamanın hizmet kataloğunda bulunması ~ Bulunması gerekir.
+= Yamada sıra: yedekle, test et, duyur, uygula, izle.
+@q siralama|3|Sürüm kavramları|79
+Bir yazılım paketinin sürüme dönüşme sürecinde doğru sıra hangisidir?
+* Anlık paket (snapshot) – ara sürüm – sürüm adayı – sürüm ~ Geliştirmedeki paketten onaylı sürüme doğru ilerler.
+- Sürüm adayı – anlık paket (snapshot) – ara sürüm – sürüm ~ Aday, geliştirme paketinden sonra oluşur.
+- Ara sürüm – sürüm – sürüm adayı – anlık paket (snapshot) ~ Sürüm son halkadır.
+- Anlık paket (snapshot) – sürüm – ara sürüm – sürüm adayı ~ Test ve onay adımları sürümden öncedir.
+- Sürüm – sürüm adayı – ara sürüm – anlık paket (snapshot) ~ Tam tersidir.
+= Snapshot geliştirmede, aday testte, sürüm onaydan sonra.
+@topic b6|2|Konfigürasyon yönetimi ve CMDB|81-83
+@t konfig|CMDB|Donanım ve yazılım bileşenleri ile aralarındaki ilişkileri tutan veri tabanı|82
+@t konfig|Yapılandırma öğesi (CI)|Bilgi sisteminin CMDB'de izlenen bileşeni|82
+@t konfig|Konfigürasyon yönetimi denetim raporu|Kayıtlar ile gerçekte kurulu öğeler arasındaki farkları gösteren rapor|82
+@t konfig|Değişiklik politikası|Konfigürasyon yönetim sisteminin yapısını kimin değiştirebileceğini tanımlayan kurallar|82
+@t konfig|Ağ konfigürasyonu yönetimi|Her ağ cihazının ömrü boyunca bulunması, yedeklenmesi ve izlenmesi süreci|82
+@l
+# Amaç|81
+Hizmetlerle ilgili takip edilmek istenen **her parçayı kayıt altına almak**. Değişiklik ve sürüm yönetimiyle **birlikte** planlanır.
+# CMDB|82
+BT bileşenlerini (**CI**) ve **aralarındaki ilişkileri** tutar. Kesintide "kim etkilenecek?" sorusunu yanıtlar, gereksiz kaynakları gösterir.
+> Kredi sistemi sunucusu durdu. CMDB ilişkileri, mobil şube ve çağrı merkezinin de etkileneceğini anında gösterir.
+**ITIL'a göre dört görev:**
+| Görev | Anlamı |
+| Discovery | CI'ların tanımlanması |
+| Security | Yalnız yetkililerin değiştirmesi |
+| Reporting | Mevcut durumun güncel tutulması |
+| Audit | Doğruluğun sürekli denetlenmesi |
+# İki belge|82
+**Değişiklik politikası:** sistemi kim değiştirebilir? **Denetim raporu:** kayıt ile gerçek arasındaki fark nedir?
+# Ağ konfigürasyonu yönetimi|82
+Cihaz bulma, konfigürasyon yedekleme, konfigürasyon değişikliği takibi, karmaşık işlemleri **merkezi** yürütme (tüm cihazlarda parola değiştirmek gibi).
+! CMDB basit bir envanter değildir; ayırt edici yönü **ilişkileri** tutmasıdır.
+@s
+D|CMDB|CMDB, bileşenler arasındaki ilişkiler hakkında da bilgi sağlar.|Kesintide kimin etkileneceği bu ilişkilerden anlaşılır.|82
+Y|CMDB|CMDB yalnızca donanım bileşenlerini kapsar, yazılımlar ayrı tutulur.|Hem donanım hem yazılım bileşenlerini içerir.|82
+D|Konfigürasyon denetimi|Konfigürasyon yönetimi denetim raporu, kayıtlar ile gerçekte kurulu öğeler arasındaki farkı gösterir.|Kaydın güvenilirliği böyle anlaşılır.|82
+Y|Konfigürasyon süreci|Konfigürasyon yönetimi, değişiklik yönetiminden bağımsız planlanmalıdır.|Değişiklik ve sürüm yönetimiyle birlikte planlanmalıdır.|81
+Y|CMDB görevleri|ITIL'a göre "discovery", verilerin doğruluğunun sürekli denetlenmesidir.|Bu "audit" görevidir; discovery öğelerin tanımlanmasıdır.|82
+D|Ağ konfigürasyonu|Ağ konfigürasyon yedekleri, hatalı güncelleme sonrasında güvenilir sürüme dönmeyi sağlar.|İş sürekliliğine katkısı buradandır.|82
+D|Ağ konfigürasyonu|Tüm cihazlarda parola değişikliği konfigürasyon araçlarıyla merkezi yapılabilir.|Karmaşık ağ işlemlerini yürütme kapsamındadır.|83
+Y|CMDB|CMDB'nin maliyetlerin azaltılmasına bir katkısı yoktur.|Gereksiz kaynakları göstererek tasarruf sağlayabilir.|82
+@q senaryo|3|CMDB|82
+Bir bankada depolama ünitesi arızalanıyor. Yönetim, hangi uygulama ve birimlerin etkileneceğini dakikalar içinde öğrenmek istiyor. Hangi kaynağa bakılmalıdır?
+* CMDB'deki yapılandırma öğeleri ve ilişkileri ~ Bağımlılıkları gösterdiği için etkiyi ortaya koyar.
+- Hizmet kataloğundaki kategoriler ve sorumlu birimler ~ Sunulan hizmetleri listeler, bileşen ilişkisi vermez.
+- Operatör çalışma çizelgesi ~ Personel planıdır.
+- Sürüm takvimi ~ Yayın planıdır.
+- Kullanıcı memnuniyet anketi ~ Geri bildirim aracıdır.
+= Etki analizi için bileşenler arası ilişki gerekir; o da CMDB'dedir.
+@q denetim|4|Konfigürasyon denetimi|82
+Denetçi CMDB'de kayıtlı 300 sunucuyu sahada sayıyor; 280'i bulunuyor, ayrıca kayıtta olmayan 15 sunucu tespit ediliyor. ITIL'ın hangi konfigürasyon görevi en açık biçimde işlemiyor?
+* Verilerin doğruluğunun sürekli denetlenmesi (audit) ~ Kayıt ile gerçek arasındaki fark düzenli denetimle yakalanmalıydı.
+- Hizmet seviyelerinin müşteriyle müzakeresi ~ Konfigürasyon görevi değildir.
+- Acil değişiklik onayının hızlandırılması ~ Değişiklik yönetimi konusudur.
+- Kök nedenin beş soruyla araştırılması ~ Problem yönetimi tekniğidir.
+- Yeni özelliklerin regresyon testinden geçirilmesi ~ Sürüm yönetimi konusudur.
+= CMDB, gerçekle uyuşmuyorsa karar için kullanılamaz.
+@q karsilastirma|3|Konfigürasyon süreci|81
+"Konfigürasyon kayıtlarının yapısını değiştirmeye kim yetkilidir?" ve "Kayıtlar gerçekle uyuşuyor mu?" sorularını sırasıyla hangi belgeler yanıtlar?
+* Değişiklik politikası – denetim raporu ~ Politika yetkiyi, rapor farkı gösterir.
+- Denetim raporu – değişiklik politikası ~ Belgeler ters yazılmıştır.
+- Hizmet kataloğu – SLA ~ Hizmetlerle ilgilidir.
+- OLA – istisna raporu ~ İç destek anlaşması ve başarısız uygulamalarla ilgilidir.
+- Kesinti raporu – yanıt süresi raporu ~ Hizmet masası raporlarıdır.
+= Politika yetkiyi, denetim raporu tutarlılığı gösterir.
+@topic b7|2|SLA, OLA, kaynak yönetimi ve yığın işler|83-85
+@t sla|SLA|Hizmet sağlayıcı ile müşteri arasında beklenen hizmet düzeyini belirleyen sözleşme|83
+@t sla|OLA|Kurumun iç destek gruplarının birbirine karşı sorumluluklarını tanımlayan, teknik detay içeren anlaşma|84
+@t sla|İstisna raporu|Başarıyla tamamlanmayan veya çalışmayan tüm uygulamaları gösteren rapor|83
+@t sla|Operatör problem raporu|İşlem sorunlarının ve çözümlerinin manuel olarak kaydedildiği rapor|83
+@t sla|Operatör çalışma çizelgesi|İnsan kaynağı planlamasına yardımcı olan, manuel hazırlanan doküman|83
+@t sla|Sistem ve uygulama günlüğü|Sistem sorunlarını tanımlamak için düzenli incelenen, manuel kontrolü zor kayıtlar|83
+@t sla|Yığın (batch) iş|Belirli zamanda çalışması planlanan, çoğunlukla kullanıcı etkileşimi gerektirmeyen iş|84
+@t sla|Kaynak yönetimi|İnsan, zaman, finansman ve teknolojinin bir görev için yeterli ve verimli olmasını sağlama süreci|84
+@l
+# SLA ve OLA|83
+| | SLA | OLA |
+| Taraflar | Sağlayıcı ↔ **müşteri** | **İç destek grupları** arasında |
+| Odak | Hizmetin kendisi | Bakım ve teknik ayrıntı |
+| İlişki | Dışa verilen söz | O sözü tutmak için iç taahhüt |
+> Banka müşteriye "internet şubesi %99,9 açık" der (SLA). Bunun için ağ ekibi, uygulama ekibine 15 dakikada müdahale sözü verir (OLA).
+SLA içeriği: kapsam, öncelik, sorumluluk ve garantiler, ölçülebilir seviyeler, fesih şartları, felaket kurtarma prosedürleri.
+# İzleme araçları|83
+**İstisna raporu** (tamamlanmayan işler), **günlükler** (otomatik, büyük), **operatör problem raporu** (manuel), **operatör çizelgesi** (manuel).
+Çok sayıda istisna; kötü tasarım, yetersiz test, eğitim veya kapasiteye işaret edebilir.
+# Dış kaynak|84
+Hizmette dış kaynak varsa seviye izleme **çok daha kritiktir**. Teknikler: anket, yerinde ziyaret, üçüncü taraf güvence raporu.
+# Kaynak yönetimi ve batch|84
+Kaynaklar: insan, zaman, finansman, teknoloji. Eksik kaynak dışarıdan sağlanabilir.
+**Batch** örnekleri: mesai sonrası yedek alma, Windows zamanlanmış görevler, DOS .bat ve autoexec.bat, Unix "at" komutu (s. 85).
+@s
+D|SLA ve OLA|OLA, kurumun iç destek grupları arasında yapılan anlaşmadır.|Amacı SLA'da verilen sözün tutulmasına yardımcı olmaktır.|84
+Y|SLA ve OLA|SLA, teknik bakım ayrıntılarına; OLA ise müşteriye verilen hizmete odaklanır.|Tersi doğrudur.|84
+D|Hizmet izleme araçları|İstisna raporları, başarıyla tamamlanmayan uygulamaları tanımlar.|Çok istisna, kötü tasarım veya yetersiz teste işaret edebilir.|83
+Y|Hizmet izleme araçları|Operatör problem raporları sistem tarafından otomatik üretilir.|Bu raporlar manueldir.|83
+Y|Dış kaynak|Hizmette dış kaynak kullanımı, hizmet seviyelerini izleme ihtiyacını azaltır.|İzleme çok daha kritik hale gelir.|84
+D|Yığın işler|Yığın işlemler çoğunlukla kullanıcı etkileşimi gerektirmez.|İş başına düşen sistem giderini azaltmayı amaçlar.|84
+D|SLA içeriği|SLA, sözleşme fesih şartlarını ve felaket kurtarma prosedürlerini içerebilir.|Kapsam, garanti ve sorumluluklar da yer alır.|83
+Y|Yığın işler|Unix sistemlerde belirli zamanda çalışacak iş tanımlanamaz.|"at" komutuyla tanımlanabilir.|85
+Y|Kaynak yönetimi|Kaynak yönetimi yalnızca insan kaynağının planlanmasını kapsar.|Zaman, finansman ve teknoloji de kaynaktır.|84
+@q karsilastirma|3|SLA ve OLA|84
+Bir aracı kurumun müşteriye verdiği hizmet düzeyi sözü sık sık aşılıyor. İnceleme, ağ ve veri tabanı ekiplerinin birbirine ne sürede destek vereceğinin hiç yazılmadığını gösteriyor. Hangi belge eksiktir?
+* OLA ~ İç destek gruplarının birbirine karşı sorumluluğunu tanımlar.
+- SLA ~ Müşteriyle yapılan anlaşma zaten vardır.
+- Hizmet portföyü ~ Hizmet envanteridir.
+- Değişiklik politikası ~ Konfigürasyon sistemini kimin değiştireceğini belirler.
+- Operatör çizelgesi ~ Personel vardiya planıdır.
+= Müşteriye söz SLA, içerideki söz OLA.
+@q denetim|4|Dış kaynak|84
+Bir bankanın çağrı merkezi dış firmaca işletiliyor. Banka, hizmet seviyesini yalnızca firmanın gönderdiği aylık özetten izliyor. Denetçinin önereceği en uygun geliştirme hangisidir?
+* Yerinde ziyaret ve güvence raporuyla doğrulama yapılması ~ Dış kaynakta izleme daha kritiktir; bağımsız doğrulama gerekir.
+- Dış firma sorumlu olduğu için izlemenin sonlandırılması ~ Sorumluluk ve etki bankada kalır.
+- SLA'nın kaldırılıp yerine OLA imzalanması ~ OLA iç destek grupları arasındadır.
+- Hizmetin katalogdan çıkarılması ~ Dış kaynakla verilen hizmet de katalogda yer alır.
+- Yalnızca maliyet ölçümüne geçilmesi ~ Risk, güvenlik ve etkinlik ölçümleri de gerekir.
+= Dış kaynakta tek yönlü beyan yetmez; doğrulama gerekir.
+@q senaryo|2|Yığın işler|85
+Bir finans kuruluşu, her gece 02.00'de tüm sunucuların yedeğini kullanıcı müdahalesi olmadan almak istiyor. Uygun çözüm hangisidir?
+* Zamanlanmış batch iş tanımlamak ~ Belirli zamanda, etkileşim gerektirmeden çalışır.
+- Acil değişiklik kaydı açmak ~ Rutin bir iştir.
+- Kullanıcı kabul testi planlamak ~ Yazılım onayı içindir.
+- Olay kaydı oluşturmak ~ Arıza yoktur.
+- Hizmet portföyünü güncellemek ~ İşi çalıştırmaz.
+= Zamanlı + etkileşimsiz = batch.
+@topic b8|2|Yedekleme, RAID ve depolama|88-94
+@t yedek|Tam yedekleme|Yapılandırılan verinin bütün kopyasının alınması|88
+@t yedek|Artımlı yedekleme|Daha önce yapılan (son) yedeklemeden sonra değişen verinin alınması|88
+@t yedek|Diferansiyel yedekleme|En son tam yedekten sonra değişen verinin alınması|88
+@t yedek|Sentetik yedekleme|Tam yedek ile artımlı yedeklerin sonradan birleştirilmesi|88
+@t yedek|Ayna yedeklemesi|Tam yedeğin bir kopyasının başka bir yere alınması|88
+@t yedek|Sürekli yedekleme|Verinin gerçek zamanlı izlenip değişiklikte hemen yedeklenmesi|88
+@t yedek|Büyükbaba-Baba-Oğul|Günlük, haftalık ve aylık yedeklerin rotasyonla saklandığı yöntem|93
+@t raid|RAID 0|En az 2 diskle verinin dağıtıldığı, eşlik bilgisi olmayan ve hızlı seviye|89
+@t raid|RAID 1|2 diskle verinin birebir kopyalandığı (mirror) seviye|89
+@t raid|RAID 3|Verinin byte seviyesinde yazıldığı, eşliğin atanmış bir diskte tutulduğu seviye|91
+@t raid|RAID 4|Verinin blok seviyesinde yazıldığı, eşliğin atanmış bir diskte tutulduğu seviye|91
+@t raid|RAID 5|En az 3 diskle eşlik verisinin disklere dağıtıldığı, en çok kullanılan seviye|90
+@t raid|RAID 6|En az 4 diskle çift eşlik kullanan ve iki disk arızasını tolere eden seviye|92
+@t raid|RAID 10|En az 4 diskle verinin hem dağıtılıp hem kopyalandığı seviye|90
+@t depo|DAS|Ağ olmadan sunucuya doğrudan bağlanan, düşük maliyetli depolama|92
+@t depo|NAS|Atanmış bir ağ adresinden erişilen özel depolama cihazı|92
+@t depo|SAN|Sunucular ile depolama arasında blok düzeyinde aktarım yapan yüksek performanslı ağ|92
+@l
+# Yedekleme ve felaket kurtarma|88
+**Yedekleme** verinin kopyasını almak, **felaket kurtarma** kesintiden sonra uygulama, veri ve BT kaynaklarına erişimi hızla geri sağlamaktır.
+| Tür | Neyi alır? |
+| Tam | Her şeyi |
+| Artımlı | **Son yedekten** beri değişeni |
+| Diferansiyel | **Son tam yedekten** beri değişeni |
+| Sentetik | Tam + artımlıları birleştirir |
+| Ayna | Tam yedeğin kopyasını başka yere |
+| Sürekli | Her değişikliği anında |
+> Pazar tam yedek alındı. Çarşamba **artımlı** yedek yalnız salıdan beri, **diferansiyel** yedek ise pazardan beri değişeni alır.
+# RAID|89
+| Seviye | En az disk | Özellik |
+| 0 | 2 | Şeritleme, eşlik yok, hızlı, **koruma yok** |
+| 1 | 2 | Birebir ayna |
+| 3 | 3 | **Byte** düzeyi, atanmış eşlik diski |
+| 4 | 3 | **Blok** düzeyi, atanmış eşlik diski |
+| 5 | 3 | Dağıtılmış eşlik, en yaygın |
+| 6 | 4 | **Çift** eşlik, 2 disk arızası; yazma RAID 5'ten yavaş |
+| 10 | 4 | Şeritleme + ayna |
+Donanımsal RAID daha performanslı olduğu için daha çok tercih edilir (s. 88).
+# DAS, NAS, SAN|92
+**DAS** doğrudan bağlı, **NAS** ağ adresinden erişilir, **SAN** blok düzeyinde ve yüksek performanslıdır.
+# Yedekleme yönetimi|93
+Periyot **RPO'ya göre**, uygulama bazında belirlenir. Kapasite için verinin **en az iki katı** alan gerekir. Teknoloji seçimi: standartlaştırma, kapasite, hız, maliyet.
+Yedek üzerindeki kontroller (s. 92): fiziksel erişim, şifreleme, çevresel güvenlik, **coğrafi yedeklilik**, saklama süresi, envanter.
+# Büyükbaba-Baba-Oğul|93
+Günlük = oğul, haftalık = baba, aylık = büyükbaba. Oğul medyası ertesi hafta **yeniden kullanılır**; bu yüzden geri dönüş testinde rotasyona dikkat edilir (s. 94).
+! Yedeğin varlığı değil, **geri dönebilmesi** güvencedir. Test; ön test, test ve son test raporuyla belgelenir.
+@s
+D|Yedekleme türleri|Diferansiyel yedekleme, en son tam yedekten sonra değişen verileri alır.|Artımlı ise son yedeklemeden sonra değişenleri alır.|88
+Y|Yedekleme türleri|Artımlı yedekleme her seferinde verinin tamamının kopyasını alır.|Bu tam yedeklemedir.|88
+Y|RAID|RAID 0, bir disk arızalandığında veriyi eşlik bilgisi sayesinde kurtarır.|RAID 0'da eşlik yazılmaz; veri yalnızca dağıtılır.|89
+D|RAID|RAID 6, aynı anda iki diskin arızalanmasını tolere eder.|İki ayrı eşlik bilgisi kullanır.|92
+Y|RAID|RAID 3 veriyi blok, RAID 4 ise byte düzeyinde yazar.|RAID 3 byte, RAID 4 blok düzeyindedir.|91
+Y|RAID|RAID 6'nın yazma hızı, çift eşlik sayesinde RAID 5'ten yüksektir.|Çift eşlik yazmayı yavaşlatır.|92
+D|Yedekleme sıklığı|Yedekleme döngüsü her uygulama için tanımlanan RPO değerine göre belirlenir.|Saklama süresi de uygulama bazında belirlenir.|93
+Y|Depolama türleri|DAS, bir ağ adresi üzerinden birden çok bilgisayarın eriştiği depolamadır.|Bu NAS'tır; DAS doğrudan bağlanır.|92
+D|Yedek rotasyonu|Büyükbaba-Baba-Oğul yönteminde günlük yedekler "oğul" olarak adlandırılır.|Haftalık baba, aylık büyükbabadır.|93
+D|Geri dönüş testi|Yedekten geri dönüş testleri ön test, test ve son test raporlarıyla belgelenmelidir.|Belirli dönemlerde planlanmalıdır.|94
+@q senaryo|3|Yedekleme türleri|88
+Bir kurum pazar günü tam yedek, hafta içi her gece aynı tür kısmi yedek alıyor. Perşembe gecesi alınan yedek, pazardan beri değişen tüm verileri içeriyor. Hafta içi hangi yedekleme kullanılmaktadır?
+* Diferansiyel ~ Referans noktası her gece son tam yedektir.
+- Artımlı ~ Perşembe yedeği yalnız çarşambadan sonrasını içerirdi.
+- Tam ~ Değişmeyen veriler de alınırdı.
+- Ayna ~ Tam yedeğin kopyasıdır.
+- Sürekli ~ Değişiklikler anında yedeklenirdi.
+= Referans son tam yedekse diferansiyel, son yedekse artımlı.
+@q senaryo|4|RAID|92
+Bir finans kuruluşu, iki diskin aynı anda arızalanmasında bile veri kaybetmemek istiyor; yazma hızında bir miktar kaybı kabul ediyor. Dağıtılmış eşlik kullanılacaktır. Uygun seviye ve en az disk sayısı hangisidir?
+* RAID 6 – 4 disk ~ Çift dağıtılmış eşlik iki disk arızasını tolere eder.
+- RAID 5 – 3 disk ~ Tek eşlik vardır; iki arızayı karşılamaz.
+- RAID 0 – 2 disk ~ Hata toleransı yoktur.
+- RAID 3 – 3 disk ~ Eşlik dağıtılmaz, atanmış disktedir.
+- RAID 1 – 2 disk ~ Aynalama yapar; iki diskin kaybında veri gider.
+= İki disk arızası = RAID 6, en az 4 disk.
+@q denetim|4|Geri dönüş testi|94
+Bir işletme günlük yedek medyasını ertesi hafta yeniden kullanıyor. Geri dönüş testini ayın üçüncü haftasında, ilk haftanın yedeğiyle yapıyor. Denetçi hangi riske dikkat çekmelidir?
+* Rotasyon nedeniyle yedeğin riskli kullanımı ~ Test, rotasyon ve ay sonu yedeğinin güvenliği gözetilerek planlanmalıdır.
+- Yedekleme sunucusunda donanımsal RAID kullanılmaması ~ Senaryoda böyle bir bilgi yoktur ve test riskini açıklamaz.
+- Testin prosedüre bağlanmış olması ~ Olması gereken budur.
+- Tam yedeğin kısmi yedekten büyük olması ~ Doğal bir durumdur.
+- Canlı sistem sürümünün eski kalması ~ Senaryo sürümden söz etmez.
+= Geri dönüş testinde yedek rotasyonu mutlaka hesaba katılır.
+@q karsilastirma|3|Depolama türleri|92
+"Sunucuya ağ olmadan bağlı disk", "ağ adresinden erişilen depolama cihazı" ve "blok düzeyinde aktarım yapan yüksek performanslı depolama ağı" sırasıyla nedir?
+* DAS – NAS – SAN ~ Üç tanım sırasıyla eşleşir.
+- NAS – DAS – SAN ~ İlk iki kavram yer değiştirmiştir.
+- SAN – NAS – DAS ~ Birinci ve üçüncü yer değiştirmiştir.
+- DAS – SAN – NAS ~ Son ikisi yer değiştirmiştir.
+- NAS – SAN – DAS ~ Üçü de yanlış eşleşmiştir.
+= Direct = doğrudan, Network Attached = ağ adresi, Storage Area Network = blok düzeyi ağ.
+@topic b9|2|Sürekli iyileştirme ve kapasite yönetimi|94-99
+@t iyilestirme|Planla|Problemin tanımlandığı, hedef ve yöntemlerin belirlendiği PUKÖ aşaması|94
+@t iyilestirme|Uygula|Yöntemlerin hayata geçirilip sonuçların kaydedildiği PUKÖ aşaması|94
+@t iyilestirme|Kontrol et|Standartlara uyulup uyulmadığının ve nelerin çalıştığının incelendiği PUKÖ aşaması|94
+@t iyilestirme|Önlem al|Sorunları engelleyip çalışan çözümlerin tekrarlandığı son PUKÖ aşaması|95
+@t iyilestirme|Kıyaslama|Süreçlerin "en iyi uygulama" kabul edilen benzerleriyle karşılaştırılması|95
+@t iyilestirme|Boşluk analizi|Organizasyonun şu anki yeri ile olmak istediği yer arasındaki farkın belirlenmesi|95
+@t iyilestirme|Dengelenmiş skor kartı|Performansa müşteri, süreç, büyüme-öğrenme ve finans açısından bakan yöntem|95
+@t iyilestirme|SWOT analizi|Güçlü ve zayıf yönler ile fırsat ve tehditlerin değerlendirilmesi|95
+@t kapasite|İş kapasite yönetimi|Gelecekteki iş gereksinimlerini zamanında öngörüp planlayan alt süreç|96
+@t kapasite|Hizmet kapasite yönetimi|Kullanıcının günlük işinde kullandığı canlı sistemlerin uçtan uca performansına odaklanan alt süreç|96
+@t kapasite|Kaynak kapasite yönetimi|Altyapı bileşenlerini tek tek izleyen ve ölçen alt süreç|96
+@t kapasite|Modelleme|Hizmetlerin belirli iş hacmi altındaki davranışının öngörülmesi|98
+@t kapasite|Uygulama büyüklüğü|Yeni veya değişen bir uygulama için gereken kaynağın tahmin edilmesi|98
+@t kapasite|Ayarlama|Mevcut kaynakların en verimli kullanımı için yapılan optimizasyon|96
+@l
+# Sürekli iyileştirme|94
+Bir **program değildir**; çünkü programın başlangıcı ve bitişi vardır. Kuruluşta **herkesin sorumluluğundadır** (s. 86).
+**PUKÖ:** Planla → Uygula → Kontrol et → Önlem al. Kökeni Walter **Shewhart** (1939), bugünkü hali **Deming**.
+! "Bu problem neden ortaya çıktı?" sorusu ve kaynak ataması **Planla** aşamasındadır. Sonuçların kaydı **Uygula**dadır.
+**Teknikler (s. 95):** gözden geçirme, değerlendirme, kıyaslama, boşluk analizi, skor kartı, SWOT, swim-lane.
+# Kapasite yönetimi|95
+Mevcut ve gelecekteki ihtiyacı **uygun maliyetle** karşılamak. İlk hedef yeni donanım almak değil, **mevcut kaynağın etkin kullanıldığını garanti etmektir**.
+| Alt süreç | Odağı |
+| İş | Gelecekteki iş ihtiyacı |
+| Hizmet | Uçtan uca canlı hizmet |
+| Kaynak | Tek tek altyapı bileşeni |
+> "Kampanyada müşteri iki katına çıkacak" iş kapasitesi, "internet şubesi yavaş" hizmet kapasitesi, "3. sunucunun CPU'su %95" kaynak kapasitesidir.
+# İzle, analiz et, tahmin et|97
+**İzlenenler:** CPU, bellek, G/Ç, depolama, paket kaybı, cevap süresi, bant genişliği.
+**İşlem hacmi** kapasiteyi, **yanıt süresi** performansı gösterir; karar için ikisi de gerekir.
+Tahmin kaynak artışı gösteriyorsa **BS bütçe döngüsüne** girdi olur (s. 98).
+# Sorunlar|99
+Olgunlaşmamış süreçler, sahipsizlik, yetkisiz süreç sahibi, mevcut seviyenin baştan "iyi" sayılması ve **çok geniş kapsam**.
+@s
+Y|Sürekli iyileştirme|Sürekli iyileştirme, başlangıcı ve bitişi olan bir program olarak tasarlanmalıdır.|Program olarak algılanmamalıdır; süreklidir.|94
+D|PUKÖ|Hedeflerin belirlenmesi ve kullanılacak yöntemlerin seçilmesi Planla aşamasındadır.|Kimin hangi işi yapacağı da burada belirlenir.|94
+Y|PUKÖ|Döngünün ilk hali Deming'e, günümüzdeki hali Shewhart'a aittir.|Shewhart 1939'da ortaya koymuş, Deming geliştirmiştir.|94
+D|Kapasite alt süreçleri|Hizmet kapasite yönetimi, tek tek bileşenlerden çok uçtan uca hizmete odaklanır.|Bileşenlere odaklanan kaynak kapasite yönetimidir.|96
+Y|Kapasite yaklaşımı|Kapasite yönetiminde ilk adım yeni donanım satın almaktır.|İlk hedef mevcut kaynaklardan en etkin şekilde yararlanmaktır.|95
+D|Kapasite tahmini|Tahmin, kaynakların artırılması gerektiğini gösterirse BS bütçe döngüsüne girdi olur.|Satın alma kararını iş tarafı bu bilgiyle verir.|98
+Y|Kapasite kapsamı|Kapasite yönetiminde kapsamın olabildiğince geniş tutulması süreci kolaylaştırır.|Çok büyük kapsam süreci işlemez hale getirebilir.|99
+D|İyileştirme teknikleri|Dengelenmiş skor kartı müşteri, süreç, büyüme-öğrenme ve finans bakış açılarını içerir.|Dört bakış açısı vardır.|95
+Y|Kapasite ölçütleri|İşlem hacmi performansı, yanıt süresi kapasiteyi gösterir.|Kaynakta tersidir: işlem hacmi kapasite, yanıt süresi performans içindir.|97
+@q senaryo|3|Kapasite alt süreçleri|96
+Bir banka üç ay sonra başlatacağı kampanyayla mobil kullanıcı sayısının iki katına çıkmasını bekliyor ve bunun altyapı gereksinimini şimdiden planlıyor. Bu çalışma hangi alt sürecin konusudur?
+* İş kapasite yönetimi ~ Gelecekteki iş gereksinimlerini zamanında öngörür ve planlar.
+- Kaynak kapasite yönetimi ~ Bileşenleri tek tek izler.
+- Hizmet kapasite yönetimi ~ Canlı hizmetin performansını yönetir.
+- Kullanılabilirlik yönetimi ~ Hizmetin çalışır durumda olmasıyla ilgilidir.
+- Sürüm yönetimi ~ Değişikliğin dağıtımıyla ilgilidir.
+= Gelecek + iş planı = iş kapasitesi.
+@q denetim|4|Kapasite yaklaşımı|95
+Bir aracı kurum, yavaşlık şikâyeti üzerine analiz yapmadan yeni sunucu almış; sorun sürmüştür. Sonradan yavaşlığın hatalı bir yapılandırmadan kaynaklandığı anlaşılmıştır. Kapasite yönetimi açısından asıl hata nedir?
+* Mevcut kaynağın analiz edilmemesi ~ Önce mevcut kaynağın etkin kullanımı sağlanmalıdır.
+- Alınan sunucunun yeterince güçlü olmaması ~ Kök neden kapasite değil yapılandırmadır.
+- Yavaşlığın problem yönetimine bildirilmesi ~ Bildirim doğru olurdu.
+- Şikâyetlerin kayda alınmış olması ~ Olması gerekendir.
+- Yanıt sürelerinin ölçülmesi ~ Ölçüm yapılması hata değildir.
+= Önce izle, analiz et, ayarla; sonra satın almayı düşün.
+@q coklu|3|PUKÖ|94
+Bir ekip (1) yedekleme hatalarının neden çıktığını sorup sorumluları belirliyor, (2) yeni yöntemi devreye alıp sonuçları kaydediyor, (3) standartlara uyumu inceliyor. Bunlar sırasıyla hangi PUKÖ aşamalarıdır?
+* Planla – Uygula – Kontrol et ~ Problem ve kaynak plana, hayata geçirme uygulamaya, uyum incelemesi kontrole aittir.
+- Planla – Kontrol et – Önlem al ~ Hayata geçirme kontrol değildir.
+- Uygula – Planla – Kontrol et ~ Problemin tanımlanması ilk aşamadır.
+- Kontrol et – Uygula – Önlem al ~ Süreç planlamayla başlar.
+- Planla – Uygula – Önlem al ~ Standartlara uyum incelemesi kontrol aşamasıdır.
+= P: tanımla, U: yap, K: incele, Ö: düzelt ve sürdür.
+@topic b10|2|Kullanılabilirlik yönetimi|99-101
+@t analiz|Bileşen başarısızlık etki analizi (CFIA)|Önemli bileşenleri ve her hizmetteki rollerini tespit eden yöntem|100
+@t analiz|Hata ağaç analizi (FTA)|Başarısızlığa neden olan olaylar zincirini tespit eden yöntem|100
+@t analiz|CRAMM|Hizmetleri performans ve güvenlik ihlallerine karşı korumak için karşı önlemleri belirleyen risk yöntemi|100
+@t analiz|Hizmet kesintisi analizi (SOA)|Hataların nedenlerini, BS verimliliğini ve iyileştirme önerilerini (RFC) ortaya koyan teknik|100
+@t analiz|Teknik gözlem mevki (TOP)|Rutin bilgi yetersizken kullanılabilirliğin tek bir yönünü uzmanlarla araştırma yöntemi|100
+@t olcu|Kullanılabilirlik|Belirli zaman dilimindeki toplam kesinti süresi|99
+@t olcu|Güvenilirlik|Kesintinin süresi|99
+@t olcu|Sürdürülebilirlik|Organizasyonun BS hizmetlerini çalışabilir durumda tutabilmesi|99
+@t olcu|Kullanışlılık|Hizmetleri çalışır tutma ölçüsünün, harici sistemlerin izlenmesini de kapsayan hali|99
+@t olcu|Kullanılabilirlik yönetimi|Hizmetlerin tanımlı seviyede ve verimli maliyetle çalışır olmasını hedefleyen süreç|99
+@l
+# Amaç|99
+İşletmenin amaçlarına ulaşmasını sağlayan, **maliyet açısından verimli** ve tanımlı hizmet seviyesinde kullanılabilirlik.
+**Anahtar faaliyetler:** izleme → etki hesaplama → analiz → esneklik ve güvenlik.
+# Dört ölçü|99
+| Ölçü | Kaynağın tanımı |
+| Kullanılabilirlik | Belirli dilimde **toplam** kesinti süresi |
+| Güvenilirlik | Kesintinin süresi |
+| Sürdürülebilirlik | Hizmetleri çalışır tutabilme |
+| Kullanışlılık | Sürdürülebilirlik + **harici** sistemler |
+? Bu tanımlar günlük kullanımdan farklıdır (kullanılabilirlik genellikle "çalışma yüzdesi" diye bilinir). Sınavda kaynağın tanımını esas alın.
+# Analiz yöntemleri|100
+| Yöntem | Neye bakar? |
+| CFIA | Bileşenler ve rolleri |
+| FTA | Olaylar **zinciri** |
+| CRAMM | Karşı önlem ve koruma |
+| SOA | Hata nedeni + **RFC** önerisi |
+| TOP | Tek bir yönü uzmanla inceleme |
+# Algı sorunu|101
+**Sistemin** kullanılabilirliği ile **hizmetin** kullanılabilirliği farklıdır.
+> Sunucu %99 açık olabilir, ama ekstre basımı %80 çalışıyorsa müşteri "sistem kötü" der. İşletmeye ham BS verisi değil, **hizmet** ölçümü sunulmalıdır.
+Tedarikçi ilişkileri **mutlaka SLA** içermelidir (s. 100). Optimizasyon ancak hizmet seviyesi yönetimiyle entegrasyonla mümkündür.
+@s
+D|Sistem ve hizmet|Sistemlerin kullanılabilirlik seviyesi ile hizmetlerin kullanılabilirlik seviyesi farklı olabilir.|En yaygın algı sorunu budur.|101
+Y|Sistem ve hizmet|İşletmeye yalnızca ham BS kullanılabilirlik verilerinin sunulması yeterlidir.|Uygun, hizmet odaklı ölçümler sunulmalıdır.|101
+D|Analiz yöntemleri|Hata ağaç analizi, başarısızlığa neden olan olaylar zincirini tespit eder.|CFIA ise bileşenlere ve rollerine bakar.|100
+Y|Analiz yöntemleri|CFIA, hizmet kesintilerinden sonra iyileştirme önerisi (RFC) üretir.|RFC üreten teknik SOA'dır.|100
+D|Tedarikçi ve SLA|Tedarikçi ilişkileri hizmet seviyesi anlaşması içermelidir.|Aksi halde kullanılamamanın etkisi anlaşılamaz.|100
+Y|Kullanılabilirlik ölçüleri|Kaynağa göre kullanışlılık, yalnız iç sistemlerin izlenmesini kapsar.|Harici sistemlerin izlenmesini de kapsar.|99
+D|Kullanılabilirlik süreci|Kullanılabilirlik yönetimi, hizmetin o anki durumunu izleyerek başlar.|Sonra etki hesaplama ve analiz gelir.|99
+Y|Kullanılabilirlik süreci|Kullanılabilirlik yönetimi, maliyetten bağımsız olarak kesintisiz hizmet sağlamayı hedefler.|Maliyet açısından verimli ve tanımlı seviyede kullanılabilirlik hedefler.|99
+@q senaryo|4|Sistem ve hizmet|101
+BS birimi, sunucuların %99,5 ve ağın %99,8 kullanılabilir olduğunu raporluyor. Müşteriler ise e-ekstre hizmetine beş denemeden birinde ulaşamıyor. Bu çelişkiyi en iyi açıklayan nedir?
+* Sistem ve hizmet ölçümünün karıştırılması ~ Bileşenler çalışsa da uçtan uca hizmet düşük kalabilir.
+- Kapasite yönetiminin gereğinden iyi çalışması ~ Çelişkiyi açıklamaz.
+- Müşterilerin SLA'yı imzalamamış olması ~ Ölçüm farkını açıklamaz.
+- Yedeklerin şifrelenmemesi ~ Erişilebilirlik ölçümüyle ilgisi yoktur.
+- Olayların fazla hızlı kapatılması ~ Senaryoda böyle bir bilgi yoktur.
+= İşletme bileşeni değil, hizmeti görür.
+@q karsilastirma|3|Analiz yöntemleri|100
+Bir ekip, ödeme hizmetinin çökmesine hangi olayların art arda yol açtığını zincir halinde çıkarmak istiyor. Hangi yöntem uygundur?
+* FTA ~ Başarısızlığa neden olan olaylar zincirini tespit eder.
+- CFIA ~ Bileşenlerin hizmetteki rollerini tespit eder.
+- TOP ~ Kullanılabilirliğin tek bir yönünü uzmanla araştırır.
+- CRAMM ~ Karşı önlemleri belirlemeye yarar.
+- SWOT ~ Güçlü-zayıf yön ve fırsat-tehdit analizidir.
+= Olaylar zinciri = hata ağacı.
+@q denetim|3|Tedarikçi ve SLA|100
+Bir ödeme kuruluşunun veri hattı sağlayıcısıyla yazılı hizmet seviyesi anlaşması yoktur. Kullanılabilirlik yönetimi açısından en doğrudan sonuç hangisidir?
+* Kesinti etkisinin ölçülememesi ~ Etkinin anlaşılması SLA değerleriyle mümkündür.
+- Kuruluşun RAID kullanamaması ~ İlgisizdir.
+- Konfigürasyon kayıtlarının silinmesi ~ SLA eksikliğinden doğmaz.
+- İç destek gruplarının OLA yapamaması ~ OLA iç gruplar arasındadır, yapılabilir.
+- Hizmetin kapasite planına alınamaması ~ Alınabilir.
+= Tedarikçiyle SLA yoksa kesinti ne ölçülür ne talep edilir.

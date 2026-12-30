@@ -1,0 +1,355 @@
+@in a1
+@q kavram|2|CPU birimleri|2
+Bir işlemcide komutların hangi sırayla işletileceğini düzenleyen, veriyi hesaplama birimine gönderip sonucu geri alan alt birim hangisidir?
+* Kontrol birimi ~ Komut ve veri trafiğini yönetir, sonuçları alır.
+- Aritmetik mantık birimi ~ Hesabı yapar, trafiği yönetmez.
+- Ön bellek ~ İşletilen komut ve veriyi geçici olarak tutar.
+- Ana bellek ~ İşlemcinin alt birimi değildir.
+- Grafik işleme birimi ~ Ayrı bir işlem birimidir.
+= ALU hesaplar, kontrol birimi yönetir.
+@in a2
+@q senaryo|3|Dizüstü riskleri|4
+Bir denetim şirketi sahadaki personeline dizüstü bilgisayar veriyor. Kaynağa göre bu cihaz türünün en belirgin güvenlik zayıflığı hangisidir?
+* Çalınarak veriye ve yerel ağa erişilmesi ~ Taşınabilirlik hırsızlığa açık hale getirir.
+- Elektrik kesintisinde hemen kapanması ~ Pil sayesinde kesintiye dayanıklıdır.
+- Kendi diskinin bulunmaması ~ Bu, ince istemcinin özelliğidir.
+- Masaüstünden çok daha zayıf işlemci taşıması ~ Yetenekleri masaüstüne benzerdir.
+- Ağa bağlanamaması ~ Ağa bağlanabilir; risk de buradan doğar.
+= Dizüstünün gücü taşınabilirliği, zayıflığı da aynı nedenle çalınabilirliğidir.
+@in a3
+@q senaryo|3|Vekil sunucu|9
+Bir banka, çalışanların web trafiğini kayda almak, filtrelemek ve dışarıya tek bir kaynaktan çıkıyormuş gibi göstermek istiyor. Hangi sunucu kullanılmalıdır?
+* Vekil (proxy) sunucu ~ Aracı olur, filtreler, log tutar ve kaynağı maskeler.
+- Alan adı (DNS) sunucusu ~ Alan adını IP'ye çevirir.
+- Atlama (jump) sunucusu ~ Güvenlik bölgeleri arasında yönetim erişimi sağlar.
+- Kimlik doğrulama sunucusu ~ Kullanıcı kimliğini doğrular.
+- Dosya aktarım (FTP) sunucusu ~ Dosya alışverişi içindir.
+= Filtrele + kaydet + maskele = proxy.
+@q coklu|3|Portlar|6
+Güvenlik duvarında yalnızca şifreli web, güvenli SMTP ve sFTP trafiğine izin verilecektir. Hangi portlar açılmalıdır?
+* 443, 587, 22 ~ HTTPS 443, güvenli SMTP 587, sFTP 22'dir.
+- 80, 25, 21 ~ Üçü de şifresiz karşılıklardır.
+- 443, 25, 21 ~ 25 düz SMTP, 21 düz FTP'dir.
+- 80, 587, 22 ~ 80 şifresiz HTTP'dir.
+- 443, 110, 67 ~ 110 POP3, 67 DHCP'dir.
+= Güvenli karşılıklar: 443, 587, 22.
+@in a5
+@q senaryo|3|HSM|12
+Bir ödeme kuruluşu, elektronik imza için kullandığı kök anahtarın kopyalanmasını önlemek istiyor. Kaynağa göre en yüksek güvenliği sağlayan çözüm hangisidir?
+* Anahtarın donanım güvenlik modülünde tutulması ~ HSM, anahtarları oluşturur, saklar ve korur.
+- Anahtarın yazılım güvenlik modülünde tutulması ~ Mümkündür ama donanım daha güvenlidir.
+- Anahtarın parola korumalı dosya sunucusunda tutulması ~ Kriptografik anahtar koruması sağlamaz.
+- Anahtarın aktif RFID etiketine yazılması ~ Etiketler nesne tanımlama içindir.
+- Anahtarın yöneticinin dizüstü bilgisayarında tutulması ~ Hırsızlık riski yüksektir.
+= Kritik anahtarın yeri HSM'dir.
+@q karsilastirma|2|Bakım türleri|14
+Bir veri merkezinde klima filtreleri her çeyrekte arıza beklenmeden değiştiriliyor; bozulan güç kaynağı ise arızalandığı gün onarılıyor. Bu bakımlar sırasıyla hangi türdedir?
+* Önleyici – düzeltici ~ İlki arıza öncesi rutin, ikincisi arıza sonrasıdır.
+- Düzeltici – önleyici ~ Sıra terstir.
+- Önleyici – önleyici ~ İkincisi arıza çıktıktan sonra yapılmıştır.
+- Düzeltici – düzeltici ~ İlkinde henüz arıza yoktur.
+- Önleyici – kestirimci ~ Onarım tahmine değil arızaya dayanmaktadır.
+= Arızadan önce önleyici, sonra düzeltici.
+@in a7
+@q karsilastirma|3|Veri kalitesi|24
+Bir raporda 12 aylık analiz için yalnızca 2 aylık kayıt bulunuyor; bulunan kayıtlarda ise doğum tarihi alanı boş. Bu iki sorun sırasıyla hangi kriterlerle ilgilidir?
+* Yeterlilik – tamlık ~ Hacim yetersizliği yeterlilik, eksik alan tamlıktır.
+- Tamlık – yeterlilik ~ Kavramlar ters eşleşmiştir.
+- Geçerlilik – nesnellik ~ Güncellik veya tarafsızlık sorunu belirtilmemiştir.
+- İtibar – kesinlik ~ Kaynak itibarı veya doğruluk sorunu yoktur.
+- Özlülük – tutarlılık ~ Sunum kısalığı veya format sorunu yoktur.
+= Az veri yeterlilik, eksik veri tamlık sorunudur.
+@in a8
+@q denetim|4|Veri tabanı yedekleme|29
+Bir kurum veri tabanını her gece yedekliyor, ancak son iki yılda hiçbir yedeği geri yüklemeyi denememiş. Denetçinin görüşü ne olmalıdır?
+* Geri dönüş testi yapılmadığından yedeklerin işe yarayacağı güvence altında değildir ~ Kaynağa göre yedeğin geri dönüşü kendiliğinden garanti edilemez.
+- Her gece yedek alındığı için veri kaybı riski tümüyle ortadan kalkmıştır ~ Yedek almak geri dönüşü garanti etmez.
+- Yedekleme sıklığı yüksek olduğu için geri dönüş testine gerek kalmamıştır ~ Sıklık, testin yerini tutmaz.
+- Yedekler veri tabanının dışında tutulduğu için denetim kapsamına girmez ~ Yedeklerin güvenliği ayrıca denetlenir.
+- Testin yapılmaması yalnızca kapasite yönetimi açısından değerlendirilmelidir ~ Konu yedekleme sürecinin işlerliğidir.
+= Denenmemiş yedek, yedek sayılmaz.
+@in a10
+@q karsilastirma|3|Hizmet modelleri|39
+Bir yazılım ekibi, sağlayıcının desteklediği dil ve araçlarla geliştirdiği uygulamasını buluta yüklüyor. İşletim sistemini ve depolamayı ise sağlayıcı yönetiyor. Kullanılan model hangisidir?
+* PaaS ~ Tüketici uygulamasını dağıtır, alt katmanları sağlayıcı yönetir.
+- IaaS ~ Bu modelde işletim sistemini tüketici yönetir.
+- SaaS ~ Uygulama sağlayıcıya aittir.
+- Özel bulut ~ Dağıtım modelidir.
+- Dış kaynak kullanımı ~ Bulutun özelliklerini taşımayan hizmettir.
+= Uygulama senin, işletim sistemi onlarınsa PaaS.
+@q senaryo|3|Bulut tanımı|38
+Bir kurum yılbaşı kampanyasında sunucu kapasitesini dakikalar içinde beş katına çıkarıyor, kampanya bitince düşürüyor. Ay sonunda yalnız kullandığını ödüyor. Hangi iki özellikten yararlanmıştır?
+* Hızlı esneklik ve ölçülü hizmet ~ Artırıp azaltma esneklik, kullanım kadar ödeme ölçümdür.
+- Geniş ağ erişimi ve kaynak havuzu ~ Farklı cihazdan erişim veya çok kiracılık anlatılmamıştır.
+- Ölçülü hizmet ve geniş ağ erişimi ~ Erişim kanalı anlatılmamıştır.
+- Kaynak havuzu ve özel bulut ~ Özel bulut temel özellik değildir.
+- Hızlı esneklik ve hibrit bulut ~ Hibrit bulut dağıtım modelidir.
+= Büyüyüp küçülme esneklik, kullandığın kadar öde ölçülü hizmettir.
+@in a12
+@q coklu|3|YZ etiği|48
+Bir robo-danışman yatırımcıya öneri sunuyor ama önerinin gerekçesini kimse açıklayamıyor. IOSCO kapsamında hangi etik beklenti karşılanmamaktadır?
+* Önerilerin yorumlanabilmesi ve sonuçların rasyonalize edilebilmesi ~ Etik çerçevede açıkça sayılan hususlardır.
+- Önerilerin yalnızca kural bazlı algoritmalarla üretilmesi ~ Böyle bir zorunluluk yoktur.
+- Sistemin her durumda dış kaynaktan temin edilmesi ~ Dış kaynak bir risk alanıdır, etik beklenti değildir.
+- Müşterilere danışmanlık hizmetinin ücretsiz sunulması ~ Kaynakta böyle bir ilke yoktur.
+- Karar sürecinden insan gücünün tamamen çıkarılması ~ Tersine, son karar mercii insandır.
+= Açıklanamayan karar savunulamaz.
+@in a13
+@q denetim|4|Değişmezlik|51
+Bir ekip arkadaşınız "Blok zincirde geçmişteki bir kaydı değiştirirsek yalnızca o blok etkilenir." diyor. Bu ifadenin yanlışlığını en iyi açıklayan nedir?
+* Değişen bloğun özet değeri değişir ve sonraki tüm bloklar geçersiz kalır ~ Her blok bir öncekinin özet değerini taşır.
+- Değişiklik yalnız cüzdan adreslerini geçersiz kılar, bloklar etkilenmez ~ Etki bloklar arasındaki özet zinciri üzerindedir.
+- Değişen blok merkezi otorite tarafından onaylanınca geçerli sayılır ~ Merkezi otorite yoktur.
+- Hafif düğümler değişikliği kendi başlarına zincire işleyebilir ~ Hafif düğümler blok yaratmaz ve onaylamaz.
+- Blok silinirse zincir kendiliğinden yeni bir genesis blok üretir ~ Böyle bir mekanizma yoktur.
+= Bir halka değişirse sonraki bütün halkalar kopar.
+@in a14
+@q karsilastirma|3|CEX ve DEX|57
+Bir yatırımcı işlemlerinin düzenlenen bir kurumca, hızlı ve zincir dışında yapılmasını tercih ediyor; saldırı hedefi olma riskini kabul ediyor. Tercih ettiği yapı hangisidir?
+* Merkezi kripto varlık platformu ~ Düzenlenir, zincir dışı çalıştığı için hızlıdır.
+- Merkeziyetsiz borsa (DEX) ~ Her işlem zincire işlenir, düzenlemeye tabi değildir.
+- Köprü uygulaması ~ Zincirler arası transfer sağlar.
+- Soğuk cüzdan ~ Anahtar saklama yöntemidir.
+- Konsorsiyum blok zinciri ~ Ağ türüdür, alım satım platformu değildir.
+= Hız ve düzenleme CEX'i, zincir üzerinde doğrudan işlem DEX'i gösterir.
+@q senaryo|3|Ağ türleri|60
+Beş banka, izne bağlı katılım olan ve kısmen kamuya açılabilen bir blok zinciri ortaklaşa işletmek istiyor. Uygun ağ türü hangisidir?
+* Konsorsiyum ağı ~ Hibrit yapının birden çok kurumca işletilen türüdür.
+- Herkese açık ağ ~ Katılım izni gerektirmez.
+- Özel ağ ~ Genelde tek bir kurumca işletilir.
+- Hibrit ağ ~ Benzerdir ama tek kurumun işlettiği türdür.
+- Tam düğüm ~ Ağ türü değil, düğüm türüdür.
+= Hibrit + çok kurum = konsorsiyum.
+@q senaryo|4|Cüzdanlar|58
+Bir kurumsal yatırımcı kripto varlığını yıllarca tutacak, nadiren işlem yapacaktır. İnternet kaynaklı saldırı riskini en aza indirmek istiyor. Hangi saklama yöntemi ve kalan risk doğru eşleştirilmiştir?
+* Soğuk cüzdan – cihazın kaybolması veya çalınması ~ İnternete kapalıdır; kalan risk fizikseldir ve telafi mercii yoktur.
+- Sıcak cüzdan – cihazın elektrik kesintisinde kapanması ~ Sürekli bağlı olduğu için saldırıya açıktır.
+- Yazılımsal cüzdan – anahtarın kâğıtta solması ~ Sıcak cüzdan sınıfındadır.
+- Soğuk cüzdan – sürekli internet saldırısına maruz kalma ~ İnternete bağlı değildir.
+- Ilık cüzdan – hiçbir risk kalmaması ~ Aslında sıcak cüzdandır, risksiz değildir.
+= Soğuk cüzdan çevrimiçi riski azaltır, fiziksel riski artırır.
+@in b1
+@q senaryo|3|Hizmet yönetimi|68
+Bir BS birimi, yöneticilerin "hizmetlerimiz iyileşiyor mu?" sorusuna yanıt veremiyor; çünkü hiçbir hizmet için ölçüt belirlenmemiş. Kaynağa göre doğru sıra hangisidir?
+* Kriter belirleme – ölçüm – iyileştirme ~ İyileştirme için ölçüm, ölçüm için kriter gerekir.
+- Ölçüm – kriter belirleme – iyileştirme ~ Neyin ölçüleceği önce belirlenmelidir.
+- İyileştirme – ölçüm – kriter belirleme ~ Ölçüm yapılmadan iyileştirme gösterilemez.
+- Kriter belirleme – iyileştirme – ölçüm ~ Önce mevcut durum ölçülmelidir.
+- İyileştirme – kriter belirleme – ölçüm ~ Başlangıç noktası kriterdir.
+= Önce ölçüt, sonra ölçüm, sonra iyileştirme.
+@in b2
+@q senaryo|3|Olay rolleri|73
+Bir çalışan parolasını unutuyor, başka bir çalışan ise nadir görülen bir uygulama hatası bildiriyor. İkinci kayıt ilk seviyede çözülemiyor ve daha ileri bilgiye sahip ekibe aktarılıyor. Bu iki kayıt sırasıyla nerede çözülür?
+* Katman 1 – Katman 2 ~ Parola genel sorundur; karmaşık olay Katman 2'ye iletilir.
+- Katman 2 – Katman 1 ~ Sıra terstir.
+- Katman 3 – Katman 2 ~ Parola için dar uzmanlık gerekmez.
+- Katman 1 – olay sorumlusu ~ Olay sorumlusu süreci tasarlar, kayıt çözmez.
+- Son kullanıcı – Katman 3 ~ Kullanıcı kaydı açar; aktarım önce Katman 2'yedir.
+= Basit ve sık olan Katman 1, karmaşık olan Katman 2.
+@q denetim|4|Eskalasyon|75
+Bir kurumda kritik problemler haftalarca çözümsüz bekliyor; personel kime ileteceğini bilmiyor. Eskalasyon prosedüründe mutlaka bulunması gereken bilgi hangisidir?
+* Problem türlerine göre ilgili personel ve iletişim bilgileri ~ Hangi problemle kimin ilgileneceği prosedürün içeriğindendir.
+- Son beş yılda satın alınan tüm donanımların maliyet dökümü ~ Tedarik kayıtlarının konusudur.
+- Kullanılan tüm uygulamaların kaynak kodları ve sürüm notları ~ Sürüm yönetiminin konusudur.
+- Tüm çalışanların yıllık performans ve ücret değerlendirmeleri ~ İnsan kaynakları konusudur.
+- Gelecek yıl sunulması planlanan hizmetlerin ayrıntılı listesi ~ Hizmet portföyünün konusudur.
+= Eskalasyon prosedürü "kim, hangi durumda, nasıl aranır" sorusunu yanıtlar.
+@in b3
+@q karsilastirma|3|Kök neden teknikleri|75
+Bir ekip, yedekleme hatasının olası sebeplerini "insan, yazılım, donanım, süreç" başlıkları altında dallandırarak tek şemada göstermek istiyor. Uygun teknik hangisidir?
+* Balık kılçığı diyagramı ~ Ana başlık ve alt sebepleri görsel olarak gösterir.
+- 5 Neden analizi ~ Tek bir hat üzerinde art arda soru sorar.
+- Hata ağaç analizi ~ Olaylar zincirini tespit eder.
+- Dengelenmiş skor kartı ~ Performansa dört açıdan bakar.
+- Veri akış şeması ~ Verinin akışını gösterir.
+= Başlık + dallar = balık kılçığı; art arda soru = 5 Neden.
+@in b4
+@q senaryo|4|Değişiklik türleri|78
+Gece 03.00'te birincil ödeme sunucusu arızalanıyor. Ekip yedek sunucuyu devreye almak için yapılandırmayı değiştirecektir. En uygun yaklaşım hangisidir?
+* Acil değişiklik; hızlandırılmış değerlendirme ve onayla uygulama ~ Birincil sunucu arızası acil değişikliğe örnek verilir.
+- Normal değişiklik; bir sonraki haftalık onay toplantısını bekleme ~ Hizmet kesintisi uzar.
+- Standart değişiklik; önceden onaylı olduğu için kaydı kapatma ~ Etkisi yüksektir, önceden onaylı değildir.
+- Acil değişiklik; onay ve kayıt olmadan doğrudan uygulama ~ Onay kaldırılmaz, hızlandırılır.
+- Proje; kapsam belgesi hazırlandıktan sonra uygulama ~ Acil duruma uygun değildir.
+= Acilde süreç kısalır ama yok olmaz.
+@in b5
+@q senaryo|3|Test türleri|80
+Halka arz günü işlem sayısının normalin sekiz katına çıkması bekleniyor. Ekip, uygulamanın bu seviyede yanıt süresini koruyup korumadığını önceden görmek istiyor. Hangi test yapılmalıdır?
+* Yük testi ~ Limitlere yakın iş yükünde performansı ölçer.
+- Regresyon testi ~ Eski işlevlerin bozulup bozulmadığına bakar.
+- Fonksiyonel test ~ Analize uygunluğu denetler.
+- Entegrasyon testi ~ Bileşenlerin etkileşimine bakar.
+- Kullanıcı kabul testi ~ Kullanıcı onayı içindir.
+= Çok kullanıcı + yanıt süresi = yük testi.
+@in b6
+@q coklu|3|CMDB görevleri|82
+Bir kurum CMDB'ye yeni sunucuları ekliyor, değişiklik yetkisini üç kişiyle sınırlıyor ve kayıtları her ay sahayla karşılaştırıyor. Bunlar sırasıyla hangi ITIL görevleridir?
+* Discovery – security – audit ~ Tanımlama, yetki kontrolü ve doğruluk denetimidir.
+- Reporting – discovery – audit ~ Yetki sınırlaması tanımlama değildir.
+- Discovery – audit – security ~ Son iki görev yer değiştirmiştir.
+- Security – reporting – discovery ~ Üçü de yanlış eşleşmiştir.
+- Audit – security – reporting ~ Yeni öğe eklemek denetim değildir.
+= Bul, koru, güncel tut, denetle.
+@in b7
+@q senaryo|3|Hizmet izleme araçları|83
+Bir bankanın gece işlerinden 40'ı son ayda başarısız tamamlanmıştır. Yönetim bunların listesini ve olası nedenlerini görmek istiyor. Hangi araçla başlanmalıdır?
+* İstisna raporları ~ Başarılı tamamlanmayan uygulamaları tanımlar.
+- Operatör çalışma çizelgeleri ~ Vardiya planlaması içindir.
+- Hizmet portföyü ~ Hizmetlerin envanteridir.
+- Varlık yönetimi raporları ~ Donanım envanteridir.
+- Kullanıcı kabul testi kayıtları ~ Yazılımın onay sürecine aittir.
+= Tamamlanamayan iş istisna raporunda görünür.
+@in b8
+@q karsilastirma|4|RAID|91
+RAID 3, RAID 4 ve RAID 5'i ayıran özellikler hangi seçenekte doğru verilmiştir?
+* RAID 3 byte, RAID 4 blok düzeyinde ve atanmış eşlik diskli; RAID 5 dağıtılmış eşlikli ~ Kaynaktaki ayrım budur.
+- RAID 3 blok, RAID 4 byte düzeyinde ve atanmış eşlik diskli; RAID 5 eşlik bilgisiz ~ Byte/blok terstir, RAID 5'te eşlik vardır.
+- RAID 3 ve RAID 4 dağıtılmış eşlikli; RAID 5 atanmış eşlik diskli ve blok düzeyinde ~ Dağıtılmış ve atanmış yer değiştirmiştir.
+- RAID 3 ve RAID 5 aynalama yapar; RAID 4 veriyi yalnız dağıtır ve eşlik tutmaz ~ Aynalama RAID 1 ve 10'dadır.
+- RAID 3, 4 ve 5'in üçü de çift eşlik kullanır; farkları yalnız disk sayısıdır ~ Çift eşlik RAID 6'dadır.
+= 3 byte, 4 blok, 5 dağıtılmış eşlik.
+@q denetim|4|Yedek kontrolleri|93
+Bir bankanın yedekleri şifreli, envanterli ve fiziksel olarak korunuyor. Ancak asıl veri ile yedekler aynı binanın farklı katlarındadır. Hangi kontrol eksiktir?
+* Coğrafi yedeklilik ~ Asıl ve yedek verinin bölgeleri ayrı olmalıdır.
+- Gizlilik ~ Yedekler şifrelidir.
+- Fiziksel erişim kontrolü ~ Fiziksel koruma vardır.
+- Envanter kaydı ~ Envanter tutulmaktadır.
+- Donanımsal RAID ~ Yedek saklama kontrolü olarak sayılmaz.
+= Aynı bina, aynı felaket demektir.
+@q senaryo|3|Yedekleme sıklığı|93
+Bir kurumda ödeme uygulamasının RPO'su 15 dakika, arşiv uygulamasının RPO'su 1 haftadır. İkisi de günde bir kez yedeklenmektedir. Doğru değerlendirme hangisidir?
+* Ödeme için yetersiz, arşiv için gereğinden sıktır ~ Yedekleme döngüsü uygulama bazında RPO'ya göre belirlenir.
+- İkisi için de uygundur, çünkü tek politika uygulanmıştır ~ RPO'lar farklı olduğu için tek sıklık uymaz.
+- Ödeme için gereğinden sık, arşiv için yetersizdir ~ Tam tersidir.
+- RPO sıklığı değil, yalnızca kurtarma süresini etkiler ~ Kurtarma süresi RTO ile ilgilidir.
+- İkisi için de yetersizdir, sürekli yedekleme zorunludur ~ Arşiv için gereksiz maliyettir.
+= Yedekleme sıklığı RPO'yu aşmamalıdır.
+@in b9
+@q karsilastirma|3|İyileştirme teknikleri|95
+Bir aracı kurum, olay çözüm sürelerini sektörde "en iyi uygulama" kabul edilen kurumların süreleriyle karşılaştırıyor. Kullanılan teknik hangisidir?
+* Kıyaslama ~ Aynı tip süreçler en iyi uygulamalarla karşılaştırılır.
+- Boşluk analizi ~ Mevcut yer ile hedeflenen yer arasındaki farka bakar.
+- SWOT analizi ~ Güçlü-zayıf yön, fırsat ve tehditleri inceler.
+- Dengelenmiş skor kartı ~ Performansa dört açıdan bakar.
+- Swim-lane diyagramı ~ Süreç ve birim sorumluluklarını görselleştirir.
+= En iyi uygulamayla karşılaştırma kıyaslamadır.
+@q denetim|4|Kapasite kapsamı|99
+Bir işletmede kapasite yönetimi için sorumlu atanmıştır. Ancak bu kişi diğer ekiplerden veri isteyememekte, önerileri de dikkate alınmamaktadır. Bu, kaynaktaki hangi soruna karşılık gelir?
+* Süreç sahibinin uygun yetkiye sahip olmaması ~ Atama yapılsa da yetki yoksa amaca ulaşılamaz.
+- Sürecin kadro eksikliği nedeniyle sahipsiz kalması ~ Sorumlu atanmıştır; sahipsizlik yoktur.
+- Kapsamın gereğinden geniş belirlenmiş olması ~ Kapsama dair bilgi verilmemiştir.
+- Mevcut kapasitenin baştan "iyi" kabul edilmesi ~ Böyle bir kabul belirtilmemiştir.
+- Yanlış izleme teknolojisinin seçilmiş olması ~ Teknolojiye dair bilgi yoktur.
+= Sorumluluk vermek yetmez, yetki de gerekir.
+@in b10
+@q siralama|2|Kullanılabilirlik süreci|99
+Kullanılabilirlik yönetiminin anahtar faaliyetleri hangi sırayla verilir?
+* İzleme – etki hesaplama – analiz – esneklik ve güvenlik ~ Süreç o anki durumun izlenmesiyle başlar.
+- Analiz – izleme – etki hesaplama – esneklik ve güvenlik ~ Analiz, izlenen veriye dayanır.
+- Etki hesaplama – analiz – izleme – esneklik ve güvenlik ~ İzlenmeyen kesintinin etkisi hesaplanamaz.
+- İzleme – esneklik ve güvenlik – analiz – etki hesaplama ~ Esneklik analizden sonra gelir.
+- Esneklik ve güvenlik – izleme – analiz – etki hesaplama ~ İlk adım izlemedir.
+= İzle, etkisini hesapla, analiz et, güçlendir.
+@in c1
+@q karsilastirma|2|BS sürekliliği|104
+BS sürekliliği ile iş sürekliliği arasındaki ilişkiyi en doğru anlatan ifade hangisidir?
+* BS sürekliliği, genel iş sürekliliği stratejisinin bir bileşenidir ~ Genel stratejiyi destekler.
+- İş sürekliliği, BS sürekliliğinin teknik bir alt başlığıdır ~ Kapsayan iş sürekliliğidir.
+- İki kavram birbirinden bağımsız iki ayrı yönetim sürecidir ~ BS sürekliliği iş sürekliliğinin parçasıdır.
+- BS sürekliliği yalnızca donanım arızalarıyla sınırlı bir plandır ~ Hizmet kesintilerinin tümünü kapsar.
+- İş sürekliliği yalnızca BS birimi bulunmayan işletmeler içindir ~ Her işletme için geçerlidir.
+= İş sürekliliği bütün, BS sürekliliği parçadır.
+@in c2
+@q denetim|4|İtibar|108
+Bir bankada iki saatlik kesinti sonrası sosyal medyada "banka battı" söylentisi yayılıyor. Bankanın kamuoyuna kimin, nasıl açıklama yapacağını belirleyen bir belgesi yok. Asıl eksiklik nedir?
+* Etkili iletişim stratejisi ve halkla ilişkiler protokolü ~ Söylentiler maddi zarardan daha maliyetli olabilir.
+- Daha hızlı donanım ve ek yedekleme kapasitesi yatırımı ~ Söylentiyi yönetmez.
+- Tüm sosyal medya kanallarını engelleyen erişim kuralı ~ Kamuoyunu yönetmenin yolu değildir.
+- Olay kayıtlarının daha uzun süre saklanması politikası ~ İletişim eksikliğini gidermez.
+- Müşteri sözleşmelerine eklenecek sorumsuzluk maddesi ~ İtibar kaybını önlemez.
+= Krizde iletişim planı itibarı korur.
+@in c3
+@q karsilastirma|3|Kritiklik|109
+Bir bankada takas süreci için MTPoD 1 saat, eğitim kayıt süreci için 10 gün belirlenmiştir. Bundan çıkarılacak doğru sonuç hangisidir?
+* Takas süreci daha kritiktir ve kurtarma maliyeti daha yüksek olur ~ Kritiklik arttıkça tahammül süresi kısalır, kısa süre pahalıdır.
+- Eğitim kaydı süreci daha kritiktir, çünkü süresi daha uzundur ~ Uzun süre düşük kritiklik gösterir.
+- İki sürece de aynı kurtarma stratejisi uygulanması gerekir ~ Strateji sürecin değerlerine göre seçilir.
+- Takas sürecinde veri kaybına mutlaka izin verilmektedir ~ MTPoD veri kaybını değil süreyi gösterir.
+- Eğitim kayıt süreci iş etki analizinin dışında tutulmalıdır ~ Analiz tüm süreçleri kapsar.
+= Kısa MTPoD = yüksek kritiklik = yüksek maliyet.
+@q kavram|3|Ek parametreler|126
+Bir işletme, alternatif merkezde çalışırken işlemlerin en az %60'ını karşılamayı ve bu modda en fazla 72 saat kalmayı hedefliyor. Bu değerler sırasıyla hangi parametrelerdir?
+* SDO – MAO ~ Asgari hizmet düzeyi SDO, alternatif modda azami süre MAO'dur.
+- MAO – SDO ~ Parametreler ters yazılmıştır.
+- RPO – RTO ~ Veri kaybı ve kurtarma süresidir.
+- WRT – MTPoD ~ İlki doğrulama süresidir, düzey değildir.
+- SDO – RPO ~ RPO veri kaybını ifade eder.
+= SDO düzeydir, MAO süredir.
+@q senaryo|3|İEA yöntemleri|119
+Bir iş sürekliliği sorumlusu 60 şubeden, kısıtlı bütçeyle ve az destek vererek veri toplayacaktır. Hangi yöntem en uygundur?
+* Anket ~ Uygun maliyetlidir ve bağımsız doldurulur.
+- Çalıştay ~ Zaman ve kaynak maliyeti yüksektir.
+- Kişisel görüşme ~ Uzun süreli bire bir etkileşim ister.
+- Fiziksel inceleme ~ Her birime gitmeyi gerektirir.
+- Tatbikat ~ Veri toplama değil, test yöntemidir.
+= Çok birim + düşük bütçe = anket.
+@in c4
+@q karsilastirma|4|Risk yanıtı|114
+Aynı işletme; yangın riskine karşı sigorta yaptırıyor, sunucu odasına söndürme sistemi kuruyor, küçük kırtasiye kaybını ise önemsemiyor. Uygulanan stratejiler sırasıyla nedir?
+* Transfer – azaltma – kabul ~ Sigorta transfer, önlem azaltma, önemsememe kabuldür.
+- Azaltma – transfer – kabul ~ İlk iki strateji yer değiştirmiştir.
+- Transfer – kaçınma – kabul ~ Söndürme sistemi riski ortadan kaldırmaz.
+- Kabul – azaltma – transfer ~ Birinci ve üçüncü yer değiştirmiştir.
+- Kaçınma – azaltma – kabul ~ Sigorta riskten kaçınma değildir.
+= Paylaş: transfer. Hafiflet: azaltma. Katlan: kabul.
+@q yanlis|3|Nitel ve nicel analiz|121
+Nitel ve nicel risk analizi hakkında aşağıdakilerden hangisi yanlıştır?
+* Nitel analizde olasılık ve etkiye kesin sayısal değer atanır ~ Bu nicel analizin özelliğidir; nitel analiz sözel ifade kullanır.
+- Nicel analiz daha spesifiktir ama ayrıntılı veri gerektirir ~ Doğrudur.
+- Nitel analiz öncelikli kısa bir risk listesi oluşturmayı amaçlar ~ Doğrudur.
+- İki yöntem de olasılık ve etkiyi belirlemede faydalıdır ~ Doğrudur.
+- Nicel analiz, olasılık bilinmese de etkileri karşılaştırabilir ~ Doğrudur; sel örneği buna dayanır.
+= Nicel sayı, nitel sıfat kullanır.
+@in c5
+@q karsilastirma|3|Strateji|123
+Bir banka; olayın hiç yaşanmamasına yönelik önlemler ile yaşandığında hizmeti kabul edilebilir düzeye getirecek adımları ayrı ayrı planlıyor. Bunlar sırasıyla hangi stratejilerdir?
+* Önleme – kurtarma ~ İlki olayı engeller, ikincisi hizmeti geri getirir.
+- Kurtarma – önleme ~ Sıra terstir.
+- Azaltma – süreklilik ~ Azaltma sonucu sınırlar, olayı engellemez.
+- Hazırlık – müdahale ~ Hazırlık planlamaya, müdahale olaya odaklanır.
+- İletişim – eğitim ~ Senaryoyla ilgili değildir.
+= Önleme olaydan önce, kurtarma olaydan sonradır.
+@in c6
+@q denetim|4|İletişim bilgileri|124
+Bir şirketin felaket iletişim listesi yalnızca kurum içi portalda duruyor. Fidye yazılımı portalı kilitliyor ve ekip birbirine ulaşamıyor. Hangi gereklilik karşılanmamıştır?
+* Listenin basılı ve tesis dışından da erişilebilir olması ~ Bilgisayar sistemleri kesintiden etkileneceği için iki biçimde saklanmalıdır.
+- Listenin kişisel veri sayılmayıp herkese açık tutulması ~ Kişisel veridir, güvence altında tutulmalıdır.
+- Listenin yalnız yönetim kurulu üyelerini içermesi ~ Ekipler ve paydaşlar da yer almalıdır.
+- Listenin yılda bir kez medya ile paylaşılması ~ Böyle bir gereklilik yoktur.
+- Listenin iş etki analizi raporundan çıkarılması ~ Sorunla ilgisi yoktur.
+= Portal çökerse kâğıt konuşur.
+@q senaryo|3|Planın etkinleştirilmesi|123
+Bir yazıcı arızası nedeniyle bir birim iki saat çıktı alamıyor. Birim müdürü iş sürekliliği planının etkinleştirilmesini istiyor. Doğru yaklaşım hangisidir?
+* Olay yönetimiyle çözmek; plan tanımlı tetikleyicilerde devreye girer ~ Her küçük aksaklıkta plan etkinleştirilmez.
+- Planı hemen etkinleştirmek; her kesinti plan kapsamında ele alınır ~ Kaynak bunun istenmediğini belirtir.
+- Planı birim müdürünün sözlü talimatıyla kısmen etkinleştirmek ~ Yetki ve prosedür önceden tanımlıdır.
+- Kesintiyi kayda almadan kendi haline bırakmak; etkisi küçüktür ~ Olay kaydı açılmalıdır.
+- İkincil siteye geçmek; yazıcı da kritik altyapının parçasıdır ~ Etkiyle orantısızdır.
+= Plan tetikleyiciyle çalışır, her arızayla değil.
+@in c7
+@q coklu|3|Eğitim|129
+Bir işletmede personele yangın tahliyesi öğretiliyor, BT ekibine ise sistem geri yükleme tatbikatı yaptırılıyor. Bu iki eğitim sırasıyla neye hizmet eder?
+* Acil duruma fiziksel tepki – planı uygulama becerisi ~ Eğitimin iki ayrı bölümü bunlardır.
+- Planı uygulama becerisi – acil duruma fiziksel tepki ~ Sıra terstir.
+- Risk tanımlama yetkinliği – risk irdeleme becerisi ~ Risk değerlendirmesine aittir.
+- İş etki analizi hazırlığı – kritiklik derecesi atama ~ Analiz aşamasına aittir.
+- Politika yönetişimi – kapsam belirleme çalışması ~ Politikaya aittir.
+= Eğitim hem bedeni hem planı hazırlar.
+@q denetim|4|Plan testi|130
+Denetçi test dokümantasyonunu incelerken yalnız "test başarılı" yazan tek sayfalık bir not buluyor. Belgelerde ne aramalıdır?
+* Ön test, test ve test sonrası raporlarının tamamı ~ Testin tam belgelendiği bu üç raporla doğrulanır.
+- Yalnızca üst yönetimin imzaladığı onay yazısı ~ Onay, testin içeriğini göstermez.
+- Testi yapan firmanın ticari sicil kayıtları ~ Testin yeterliliğini göstermez.
+- Test gününe ait hava durumu ve trafik bilgisi ~ İlgisizdir.
+- Yalnızca teste katılanların imza listesi ~ Katılımı gösterir, sonucu değil.
+= Test üç belgeyle kanıtlanır: öncesi, sırası, sonrası.

@@ -1,0 +1,236 @@
+@topic g1|1|Bilgi güvenliği, siber güvenlik ve yönetim sorumluluğu|1-4
+@t bgk|Gizlilik|Bilginin yalnızca yetkili kişilerce erişilebilir olması|1
+@t bgk|Bütünlük|Bilginin doğruluğunun ve tamlığının korunması|1
+@t bgk|Erişilebilirlik|Yetkililerin bilgiye ihtiyaç duyduğu anda ulaşabilmesi|1
+@t bgk|Siber uzay|Ağların, hizmetlerin, sistemlerin ve insanların birbirine bağlı dijital ortamı|1
+@t bgk|Siber güvenlik|İnsanların, toplumun, kuruluşların ve ulusların siber risklerden korunması|1
+@t bgk|Bilgi güvenliği politikası|Üst yönetimin konuya yaklaşımını gösteren, onaylanıp duyurulan üst belge|4
+@l
+# Üç temel özellik|1
+**Gizlilik, bütünlük, erişilebilirlik.** Bilgi güvenliğinin odağı **bilginin kendisidir**.
+| | Bilgi güvenliği | Siber güvenlik |
+| Korunan | Bilgi (kâğıtta olsa bile) | Siber uzay ve oradaki varlıklar |
+| Odak | Gizlilik, bütünlük, erişilebilirlik | Siber uzay kaynaklı tehditler |
+> Kilitli dolaptaki imzalı sözleşme bilgi güvenliğinin konusudur ama siber uzayda değildir.
+# Sorumluluk kimde?|3
+Bilgi güvenliği **teknik bir iş değildir**; her çalışanı ilgilendirir, sorumluluğu **üst yönetimdedir**. Bilgi güvenliği ekibinde her birimden **en az bir temsilci** bulunması önemlidir. Politika **her yıl** gözden geçirilir.
+# Eğitim|3
+Her seviyedeki çalışana temel eğitim verilir; içerik **gruba göre** düzenlenir. Denetimde tüm personelin en az bir kez eğitim aldığı kayıtlardan görülmelidir (s. 7).
+# Politika|4
+Üst yönetimce **onaylanır, duyurulur**, erişilebilir yerde tutulur, periyodik gözden geçirilir. Tedarikçi gibi **dış paydaşlara** da uygun yöntemle duyurulur.
+! Yazılı politika var ama **duyurulmamışsa** bu yine risktir (s. 7).
+@s
+D|Temel özellikler|Bilginin izinsiz değiştirilmesi bütünlüğü ihlal eder.|Bütünlük doğruluk ve tamlıkla ilgilidir.|1
+Y|Siber güvenlik|Siber güvenlik ile bilgi güvenliğinin odak noktası birebir aynıdır.|Bilgi güvenliği bilgiye, siber güvenlik siber uzaya odaklanır.|2
+Y|Sorumluluk|Bilgi güvenliğinden nihai olarak bilgi sistemleri birimi sorumludur.|Sorumluluk en üstte, üst yönetimdedir.|3
+D|Eğitim|Bilgi güvenliği eğitiminin içeriği eğitim verilecek gruba göre düzenlenir.|Güncel gelişmeleri de içermelidir.|3
+D|Politika|Bilgi güvenliği politikası üst yönetimce onaylanmalıdır.|Periyodik gözden geçirilip yeniden duyurulur.|4
+Y|Politika|Politika gizli olduğundan tedarikçilere duyurulmaz.|Dış paydaşlara uygun yöntemlerle duyurulmalıdır.|4
+Y|Politika|Kurumun tek bir politika yerine her birim için ayrı politika yapması zorunludur.|Tek politika da destek politikaları da mümkündür.|4
+D|Ekip|Bilgi güvenliği ekibinde her birimden en az bir temsilci bulunması önemlidir.|Konu tüm kurumu ilgilendirir.|3
+@q senaryo|2|Temel özellikler|1
+Bir çalışan, maaş tablosunda kendi tutarını yetkisiz biçimde değiştiriyor. En doğrudan ihlal edilen özellik hangisidir?
+* Bütünlük ~ Bilginin doğruluğu bozulmuştur.
+- Gizlilik ~ Bilgi ifşa edilmemiş, değiştirilmiştir.
+- Erişilebilirlik ~ Sistem kullanılabilir durumdadır.
+- İnkâr edilemezlik ~ Üç temel özellikten biri değildir.
+- Hesap verebilirlik ~ Üç temel özellikten biri değildir.
+= Değiştirme bütünlük, ifşa gizlilik, kesinti erişilebilirliktir.
+@q denetim|4|Politika|7
+Denetçi, onaylı bir bilgi güvenliği politikası buluyor. Ancak görüştüğü beş çalışan politikanın varlığını bilmiyor. En uygun bulgu hangisidir?
+* Politika duyurulmadığı için etkin değildir ~ Kitap duyurulmamış politikayı risk sayar.
+- Onaylı politika bulunduğu için bulgu yazılamaz ~ Yalnız belgenin varlığı yetmez.
+- Çalışanlar politikayı bilmediği için politika hukuken geçersizdir ~ Sorun geçerlilik değil uygulamadır.
+- Politikanın bilgi işlem birimince onaylanması gerekir ~ Onay üst yönetimindir.
+- Politika kaldırılıp yalnızca prosedür hazırlanmalıdır ~ Politika gereklidir.
+= Belge + duyuru + uygulama birlikte aranır.
+@topic g2|1|Risk işleme, sızma testi ve ihlal yönetimi|4-7
+@t risk|Riski azaltma|Çeşitli kontrollerle düşürme; en çok tercih edilen seçenek|5
+@t risk|Riski engelleme|Tehlikeye yol açan ürün veya hizmetin kullanımına son verme|5
+@t risk|Riski paylaşma|Sigorta gibi yollarla üçüncü tarafı ortak etme|5
+@t risk|Riski kabul etme|Hiçbir şey yapmadan kullanıma devam etme|5
+@t risk|Risk iştahı|Kurumun kabul edebileceği seviyeyi gösteren eşik değer|5
+@t kutu|Siyah kutu testi|Testi yapanlara sistem hakkında hiç bilgi verilmeyen sızma testi|6
+@t kutu|Beyaz kutu testi|Testi yapanlara sistemlere ilişkin bilgilerin sağlandığı sızma testi|6
+@t kutu|Gri kutu testi|Testi yapanlara kısmi bilgi verilen sızma testi|6
+@l
+# Risk belirleme|4
+**Varlık → zafiyet → tehdit.** Üçü birlikte riski oluşturur. Hedef **sıfır risk değildir** (s. 5); kabul edilebilir seviyenin üstü işlenir.
+# Dört risk işleme seçeneği|5
+Azaltma, engelleme, paylaşma, kabul etme. Paylaşma (sigorta) riskin **olma ihtimalini değiştirmez**.
+! Kontrolün maliyeti riskin maliyetini aşmamalıdır; **istisna**: mevzuatın zorunlu kıldığı kontroller.
+# Sızma testi|5
+BSY Tebliği (VII-128.10) uyarınca, muaf olanlar hariç **yılda en az 1 kez** yapılır.
+| Kutu | Verilen bilgi |
+| Siyah / kapalı | Hiç |
+| Gri / şeffaf | Kısmi |
+| Beyaz / açık | Tam |
+# İhlal yönetimi|6
+İhlal, zarar vermiş **veya verme ihtimali çok yüksek** olaydır. Kurumsal SOME varsa bildirimleri o ele alır. İzlenecek yol **önceden** belirlenir; kanıt toplayacak personelin eğitimi değerlendirilir.
+Denetimde ihlalden kimin haberdar edildiğine ve **kök sebebe** bakılır (s. 7).
+@s
+D|Risk işleme|Sigorta yaptırmak, riskin gerçekleşme olasılığını değiştirmez.|Yalnızca etkisi paylaşılır.|5
+Y|Risk işleme|Risk yönetiminin hedefi tüm riskleri sıfırlamaktır.|Risk, kabul edilebilir seviyeye indirilir.|5
+D|Kontrol maliyeti|Mevzuatın zorunlu tuttuğu kontrol, maliyeti riskten yüksek olsa da uygulanır.|Maliyet ilkesinin istisnasıdır.|5
+Y|Sızma testi|Beyaz kutu testinde testçiye sistemler hakkında hiç bilgi verilmez.|Hiç bilgi verilmeyen siyah kutudur.|6
+D|Sızma testi|BSY Tebliği'ne tabi olup muaf olmayanlar yılda en az bir kez sızma testi yaptırır.|Asgari sıklıktır.|5
+Y|İhlal|Zarar gerçekleşmemişse olay ihlal sayılmaz.|Zarar verme ihtimali çok yüksek olaylar da ihlaldir.|6
+D|Risk belirleme|Zafiyetler, varlıklar belirlendikten sonra tespit edilir.|Ardından tehditler belirlenir.|4
+Y|Risk değerlendirmesi|Risk değerlendirmesi bir kez yapıldıktan sonra yenilenmez.|Periyodik olarak ve önemli değişikliklerde yenilenir.|5
+@q senaryo|3|Risk işleme|5
+Eski bir uygulamadaki açık yamayla kapatılamıyor. Şirket uygulamayı tamamen kapatıyor. Seçilen risk işleme yöntemi hangisidir?
+* Riski engelleme ~ Risk kaynağının kullanımına son verilmiştir.
+- Riski azaltma ~ Kontrolle düşürme yapılmamıştır.
+- Riski paylaşma ~ Üçüncü tarafa aktarım yoktur.
+- Riski kabul etme ~ Kullanıma devam edilmemiştir.
+- Riski öngörme ~ Risk işleme seçeneği değildir.
+= Kapattıysan engelledin.
+@q siralama|3|Risk belirleme|4
+Risk belirlemede doğru sıra hangisidir?
+* Varlıkları belirleme → zafiyetleri tespit → tehditleri belirleme ~ Kitaptaki sıradır.
+- Tehditleri belirleme → varlıkları belirleme → zafiyetleri tespit ~ Önce varlık gerekir.
+- Zafiyetleri tespit → tehditleri belirleme → varlıkları belirleme ~ Varlık olmadan zafiyet bulunamaz.
+- Varlıkları belirleme → tehditleri belirleme → zafiyetleri tespit ~ Tehdit, zafiyetten yararlanır; sonra gelir.
+- Zafiyetleri tespit → varlıkları belirleme → tehditleri belirleme ~ İlk adım varlıktır.
+= Neyi koruyorum, nesi zayıf, kim yararlanır?
+@topic g3|2|Varlık yönetimi, sınıflandırma ve taşınabilir varlıklar|9-16
+@t varlik|Varlık|Kurum için potansiyel veya gerçek değeri olan fiziksel ya da soyut her şey|9
+@t varlik|Varlık sahibi|Envantere kayıt, sınıflandırma, koruma ve imhadan sorumlu kişi|12
+@t varlik|Kritik varlık|Kurumun hedeflerini gerçekleştirmede önemli etkisi olan değer|12
+@t varlik|Uygun kullanım kuralları|Etkin, verimli ve güvenli çalışma şartlarının yazılı ve onaylı hali|13
+@t varlik|Etiketleme|Sınıflandırılan öğelerin kolay fark edilir biçimde işaretlenmesi|13
+@l
+# Yaşam döngüsü|10
+İhtiyaç/tedarik → kurulum ve kabul → izleme/bakım → **kullanımdan kaldırma/imha**.
+Kabul sonrası: envantere kayıt, sınıflandırma, etiketleme, yapılandırma ve **risk değerlendirmesi**.
+! Varlığın yer veya kullanıcı değiştirmesi **imha değildir**; dolaşımdır (s. 10).
+# Varlık sahibi|12
+Günlük işi devredebilir ama **sorumluluğu azalmaz**. Sınıflandırma onun sorumluluğudur.
+Varlık, işlediği bilginin **en yüksek** kritiklik derecesine göre sınıflandırılır.
+> Hem yemek listesini hem müşteri sözleşmelerini tutan sunucu, sözleşmelerin sınıfını alır.
+Sıra: **sınıflandır → etiketle → uygun kullanım kurallarını belirle** (s. 12-13). Kullanım mutlaka **yetkilendirilir**.
+# USB bellekler|14
+Riskler: zararlı yazılım, veri hırsızlığı, kayıp, bozulma, gizlilik kaybı. Kontroller: **şifreleme**, merkezi port yönetimi, eğitim, masaüstü kilitleme, virüs taraması (s. 15). Yalnız teknoloji **yetmez**; politika ve prosedür gerekir.
+# Dolaşım|15
+Kurum dışına (bakım, arıza) çıkış onaylanır ve kaydedilir; envanter güncellenir.
+@s
+Y|Varlık sahibi|Günlük işi başkasına devreden varlık sahibinin sorumluluğu sona erer.|Görevlendirme, sahibin sorumluluğunu azaltmaz.|12
+D|Sınıflandırma|Varlık, işlediği bilginin en yüksek hassasiyet derecesine göre sınıflandırılır.|Koruma düzeyi en kritik veriye göre belirlenir.|12
+Y|Yaşam döngüsü|Bilgisayarın başka çalışana verilmesi imha sürecinin parçasıdır.|Yer veya kullanıcı değişikliği imha değildir.|10
+D|Etiketleme|Varlıklar sınıflandırıldıktan sonra etiketlenir.|Etiket sınıfı görünür kılar.|13
+Y|USB|USB risklerini yalnızca teknik bir çözüm tamamen giderir.|Politika, prosedür, standart ve eğitim de gerekir.|14
+D|USB|İdeal şifreleme, anahtarı olmayan için USB'deki veriyi işe yaramaz kılar.|Veri USB'ye yine kopyalanabilir.|14
+Y|Varlık kapsamı|Kurumda geliştirilen yazılımlar varlık envanterine alınmaz.|Kodlarıyla birlikte varlık sayılırlar.|9
+D|Yetkilendirme|Hiçbir çalışan yetkilendirilmeden varlığı kullanmamalıdır.|Varlık kullanımının yetkilendirilmesi gerekir.|13
+@q denetim|4|Sınıflandırma|12
+Bir sunucuda "tasnif dışı" duyurular ile "gizli" müşteri verileri birlikte tutuluyor. Sunucu "tasnif dışı" etiketlenmiş. Doğru bulgu hangisidir?
+* Sunucu, tuttuğu en kritik veriye göre "gizli" sınıflandırılmalıydı ~ En yüksek derece esas alınır.
+- Etiket doğrudur, çünkü duyurular çoğunluktadır ~ Miktar ölçüt değildir.
+- Sunucular fiziksel varlık olduğu için sınıflandırılmaz ~ Bilgiyi işleyen varlık da sınıflandırılır.
+- Sınıflandırma kararını denetçinin vermesi gerekir ~ Sorumluluk varlık sahibindedir.
+- İki veri türü için sunucuya iki ayrı etiket konmalıdır ~ Varlık için tek, en yüksek sınıf geçerlidir.
+= En hassas veri, varlığın sınıfını belirler.
+@q siralama|3|Yaşam döngüsü|13
+Yeni alınan bir dizüstü bilgisayar için en uygun sıra hangisidir?
+* Kabul testi → envantere kayıt → sınıflandırma → etiketleme ~ Kitaptaki kabul sonrası sıradır.
+- Etiketleme → kabul testi → sınıflandırma → envantere kayıt ~ Etiketleme sınıflandırmadan sonradır.
+- Sınıflandırma → kabul testi → etiketleme → envantere kayıt ~ Önce kabul edilir.
+- Envantere kayıt → etiketleme → kabul testi → sınıflandırma ~ Test edilmeden kaydedilmez.
+- Kabul testi → etiketleme → imha planı → envantere kayıt ~ Sınıflandırma atlanmıştır.
+= Test et, kaydet, sınıflandır, etiketle.
+@topic g4|3|Fiziksel güvenlik kontrolleri|17-22
+@t fiziksel|Emniyet kapısı (mantrap)|Bir kapı kapanmadan diğeri açılmayan, tek kişilik geçiş düzeneği|21
+@t fiziksel|Kombine kilit|Yalnızca yetkililerin bildiği şifreyle açılan kapı düzeneği|20
+@t fiziksel|Elektronik kilit|Karttaki kodu algılayıcıyla okuyan, kişiye özel yetki verilebilen düzenek|20
+@t fiziksel|Biyometrik kilit|Kişinin bedensel özelliğini tanıyarak açılan kapı düzeneği|21
+@t fiziksel|Ziyaretçiye refakat|Dışarıdan gelen kişinin sorumlu personel eşliğinde dolaştırılması|21
+@l
+# Temel amaçlar|17
+**Yetkisiz fiziksel erişim**, **ortam koşulları** ve **felaketlere** karşı korumak.
+Sistemler konumuna göre: **statik** (bina), **mobil** (sabit yapı işlevi gören araç), **taşınabilir** (her yerde çalışan).
+! Mobil ≠ taşınabilir: araca kurulu sistem mobildir, dizüstü taşınabilirdir.
+# Dört odak noktası|18
+Hizmet kesintisi, fiziksel hasar, bilginin izinsiz ifşası, bütünlük (kontrol) kaybı.
+Fiziksel erişim ele geçirilirse **en iyi mantıksal kontroller bile** aşılabilir.
+# Kapı kilitleri|20
+| Tür | Güçlü/zayıf yanı |
+| Sürgülü | Metal anahtar gerekir |
+| Kombine | Şifre yetkililerce bilinir |
+| Elektronik kart | Kopyalanması zor, kolayca iptal edilir, alarm üretir |
+| Biyometrik | Kişinin özelliğine dayanır |
+# Kayıt ve gözetim|21
+Başarılı **ve başarısız** denemeler kaydedilir. Kontrollü **tek** (ya da en az sayıda) giriş, kamera, yaka kartı, güvenlik görevlisi, alarm. Tesis **dışarıdan tanınabilir olmamalıdır** (s. 22).
+Fiziksel erişim kısıtlaması ile **can güvenliği** (kolay tahliye) çelişebilir (s. 20).
+@s
+D|Fiziksel erişim|Fiziksel erişim ele geçirilirse mantıksal kontroller devre dışı bırakılabilir.|Cihaza dokunabilen saldırgan yazılım kontrollerini aşabilir.|18
+Y|Elektronik kilit|Elektronik kart çalınırsa kilidin tamamen değiştirilmesi gerekir.|Kart kolayca devre dışı bırakılabilir.|21
+Y|Kayıt|Yalnızca başarılı girişlerin kaydedilmesi yeterlidir.|Başarısız denemeler de kaydedilmelidir.|21
+D|Tesis|Bilgi sistemleri tesisi dışarıdan tanınabilir olmamalıdır.|Hedef haline gelmesini önler.|22
+Y|Sistem türü|Aracın içine kurulan sistem taşınabilir sistemdir.|Sabit olmayan araçta çalışan sistem mobil sistemdir.|17
+D|Bakım personeli|Bakım için gelen üçüncü taraf personeline refakat edilmelidir.|Güvenli alanda yalnız bırakılmaz.|20
+Y|Giriş noktası|Güvenlik için mümkün olduğunca çok giriş noktası açılmalıdır.|Kontrollü tek veya en az sayıda giriş kullanılmalıdır.|21
+D|Can güvenliği|Fiziksel erişim kısıtlaması, acil durumda kolay çıkış ihtiyacıyla çelişebilir.|Tahliye engellenmemelidir.|20
+@q senaryo|3|Emniyet kapısı|21
+Bir saldırgan, kartıyla kapıyı açan çalışanın hemen arkasından veri merkezine giriyor. Bunu en doğrudan önleyecek kontrol hangisidir?
+* Emniyet kapısı ~ Tek kişinin geçmesini sağlar.
+- Yaka kartı ~ Tanımlamayı kolaylaştırır, geçişi önlemez.
+- Ziyaretçi defteri ~ Elle tutulan kayıttır.
+- Kamera sistemi ~ Kaydeder, geçişi durdurmaz.
+- Bilgisayar kilidi ~ Cihaz çalınmasına karşıdır.
+= Arkadan sızmaya karşı tek kişilik geçiş.
+@q denetim|4|Fiziksel erişim|21
+Denetçi veri merkezinde şunları görüyor: kapıda "VERİ MERKEZİ" tabelası, yalnız başarılı girişlerin kaydı, ziyaretçiye refakat. Kaç uygunsuzluk vardır?
+* İki: tabela ve başarısız denemelerin kaydedilmemesi ~ Refakat ise doğru uygulamadır.
+- Bir: yalnızca başarısız denemelerin kaydedilmemesi ~ Tesis dışarıdan tanınabilir olmamalıdır.
+- Bir: yalnızca tabelanın dışarıdan görünmesi ~ Başarısız denemeler de kaydedilmelidir.
+- Üç: ziyaretçiye refakat edilmesi de uygunsuzdur ~ Refakat önerilen kontroldür.
+- Sıfır: üç uygulama da kitapta önerilmektedir ~ İkisi uygunsuzdur.
+= Gizle, her denemeyi kaydet, yalnız bırakma.
+@topic g5|3|Çevresel güvenlik ve sistem odası|22-26
+@t cevresel|Islak borulu yağmurlama|Borularda sürekli su bulunan, sızıntı riski olan yangın sistemi|24
+@t cevresel|Kuru borulu yağmurlama|Alarmla birlikte borulara su basılan, sızıntı riski olmayan yangın sistemi|24
+@t cevresel|FM-200|Isıyı gidererek söndüren, halona alternatif temiz gaz|24
+@t cevresel|Halon|Ozona zarar verdiği için Montreal Protokolü ile yasaklanan gaz|24
+@t cevresel|Karbondioksit|Oksijeni gidererek söndüren, insan bulunan yerde kullanılmaması gereken gaz|24
+@t enerji|Blackout|Elektriğin tamamen kesilmesi (karartma)|24
+@t enerji|Brownout|Gerilimin düşmesi (kısmi karartma)|24
+@t enerji|EMI|Elektromanyetik girişimden kaynaklanan bozulma|24
+@l
+# Yer ve iklim|22
+Sistem odası su ve gaz borularının geçtiği güzergâhta **olmamalıdır**. Sıcaklık **21 °C (±1)**, nem **%50 (±5)** (s. 23).
+# Yangın|23
+Panel ayrı elektrik hattından beslenir, yetkisiz erişime kapalıdır. Söndürme sistemi düzenli **kontrol ve test** edilir.
+| Yağmurlama | Borularda su | Özellik |
+| Islak | Var | Daha **etkili ve güvenilir**, sızıntı riski |
+| Kuru | Yok | Sızıntı riski yok, geç devreye girer |
+**Gazlar (s. 24):** Halon yasak. FM-200 **ısıyı**, CO₂ **oksijeni** giderir. CO₂ insan bulunan yerde kullanılmaz. Gazlı sistemde **sesli ve ışıklı** uyarı zorunludur.
+# Enerji|24
+UPS anlık ve kısa kesintilere, **jeneratör** uzun kesintilere karşıdır. Sistemler **en az iki farklı enerji kaynağına** bağlanır (s. 25).
+# Yapı|25
+Güç kabloları haberleşme kablolarından **ayrılır**. Duvarlar en az **2 saat** yangına dayanır. **Acil kapatma anahtarı** bulunur. Yiyecek, içecek ve sigara yasaktır.
+? Kitaptaki UPS süreleri akü kapasitesine bağlıdır; kesin süre verilmez.
+@s
+D|Yağmurlama|Islak borulu sistem, kuru sisteme göre daha etkili ve güvenilir kabul edilir.|Dezavantajı sızıntı riskidir.|24
+Y|Yağmurlama|Kuru borulu sistemde borular normalde suyla doludur.|Su alarmla birlikte gönderilir.|24
+Y|Gazlı söndürme|Halon gazı günümüzde önerilen temiz söndürücüdür.|Ozona zarar verdiği için yasaklanmıştır; alternatifi FM-200'dür.|24
+D|Gazlı söndürme|Karbondioksit, insan bulunan ortamda uygulanmamalıdır.|Ortamdaki oksijeni giderir.|24
+Y|İklim|Sistem odası için uygun nem oranı %20'dir.|%50 (±5) kabul edilir.|23
+D|Kablolama|Güç kabloları haberleşme kablolarından ayrılmalıdır.|Girişim ve yangın riskini azaltır.|25
+D|Duvar|Sistem odası duvarları en az iki saat yangına dayanmalıdır.|Açık alan kalmayacak şekilde odayı çevreler.|25
+Y|Enerji|Tek enerji hattı olan sistem odasında UPS varsa yedek hat gerekmez.|Sistemler en az iki farklı enerji kaynağına bağlanmalıdır.|25
+@q senaryo|3|Gazlı söndürme|24
+İçinde sürekli operatör bulunan bir sistem odasına gazlı söndürme kurulacak. En uygun seçim hangisidir?
+* Sesli ve ışıklı uyarıyla FM-200 ~ Isıyı giderir; uyarı tahliyeyi sağlar.
+- Uyarısız karbondioksit ~ Oksijeni giderir, hayati tehlike oluşturur.
+- Halon gazı ~ Kullanımı yasaklanmıştır.
+- Yalnızca taşınabilir tüpler ~ Sabit sistemin yerini tutmaz.
+- Uyarısız FM-200 ~ Her gazlı sistemde uyarı zorunludur.
+= İnsan varsa CO₂ yok, uyarı şart.
+@q karsilastirma|3|Yağmurlama|24
+Bir müze arşivi, normal zamanlarda su sızıntısı riskini hiç istemiyor. Hangi yağmurlama tipi seçilmelidir ve bedeli nedir?
+* Kuru tip; daha az etkili ve geç devreye girer ~ Borularda su yoktur.
+- Islak tip; sızıntı riski kalır ~ İstenmeyen riski taşır.
+- Kuru tip; sürekli sızıntı riski vardır ~ Sızıntı riski ıslak tiptedir.
+- Islak tip; alarmla su basılır ~ Bu kuru tipin çalışma biçimidir.
+- İkisi aynıdır; seçim önemsizdir ~ Risk ve etkinlikleri farklıdır.
+= Kuru: sızıntı yok, gecikme var.

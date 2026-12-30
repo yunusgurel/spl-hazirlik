@@ -1,0 +1,498 @@
+@topic a8|1|Veri tabanları, veri ambarı ve veri modelleri|27-31
+@t vt|İlişkisel veri tabanı|Verinin satır ve sütunlardan oluşan tablolarda ilişkileriyle saklandığı, SQL ile yönetilen yapılandırılmış model|27
+@t vt|Anahtar-değer (key-value) veri tabanı|Her verinin sözlükteki gibi bir anahtarı ve karşılığı olan, çerez saklamada kullanılan NoSQL türü|27
+@t vt|Doküman veri tabanı|İç yapısı değişebilen belgeler saklayan ve MongoDB'nin örnek verildiği NoSQL türü|27
+@t vt|Kolon tabanlı veri tabanı|Veriyi sütun bazlı saklayan, çok okumalı veri ambarı ve iş zekâsı için uygun NoSQL türü|27
+@t vt|Çizge (graph) veri tabanı|Veriyi düğüm, ilişkileri kenar olarak tutan ve sosyal medya için uygun NoSQL türü|28
+@t vt|Veri ambarı|Heterojen kaynaklardan gelen iş verisini analiz için birleştiren, operasyonel veri tabanından ayrı tutulan ortam|30
+@t model|Kavramsal veri modeli|Sistemin ne içereceğine dair büyük resmi sunan, en soyut model|31
+@t model|Mantıksal veri modeli|Veri türleri ve uzunluklarını belirten ama teknik sistem gereksinimi belirtmeyen model|31
+@t model|Fiziksel veri modeli|Verinin nasıl depolanacağını tablo ve anahtarlarla gösteren, en az soyut model|31
+@t model|Normalleştirme|Veriyi tekrar etmeden ilişkileri göstermek için gruplara anahtar atama tekniği|31
+@t model|Varlık|Modellenecek veri setinde temsil edilen, diğerlerinden mantıksal olarak ayrı olay veya kavram|31
+@l
+# Veri tabanı türleri|27
+| | İlişkisel | NoSQL |
+| Yapı | Tablo, yapılandırılmış | Yapılandırılmış ve yapılandırılmamış |
+| Dil | SQL | Türe göre değişir |
+| Güçlü yanı | Karmaşık ilişkiler, kurumsal uygulama | Büyük ve farklı formatta veri, dağıtık çalışma |
+NoSQL türleri: **anahtar-değer** (çerez), **doküman** (MongoDB, blog), **kolon** (veri ambarı), **çizge** (sosyal medya).
+# Veri tabanı denetimi|28
+Sürüm/yama, kapasite (eşik + uyarı), performans, erişim hakları, kullanıcı yönetimi, yapılandırma, şifreleme, yedekleme ve iz kayıtları incelenir.
+- Şifreleme iki durum içindir: **hareket halinde** (ağ) ve **durağan** (VTYS içi veya yedek).
+- **Şifreleme anahtarı kaybolursa veri kesinlikle erişilemez.** Anahtar çok sınırlı erişimli olmalı ama asla erişilemez hale gelmemelidir.
+- Yedek almak yetmez; **geri dönüş testi** periyodik yapılmalıdır (s. 29).
+> Yedekleme sıklığını yalnız BT belirlemez: önce iş etki analizi yapılır, iş birimlerinin kayba tahammülü ortaya çıkar.
+# Veri ambarı|30
+Bir **ürün değil, ortamdır**. İş zekâsının (BI) çekirdeğidir. Operasyonel veri tabanından **ayrı** tutulur; uzun süren sorguların yanıt süresini kısaltır.
+# Veri modelleri|31
+**Kavramsal → Mantıksal → Fiziksel** (soyuttan somuta).
+| Kavramsal | Mantıksal | Fiziksel |
+| Büyük resim, iş kuralları | Veri türü ve uzunluğu, ilişkiler | Tablolar, anahtarlar, performans ayarı |
+**Süreç:** varlıklar → özellikler → ilişkiler → öznitelik eşleştirme → anahtar ve normalleştirme → doğrulama.
+! Normalleştirme depolama ihtiyacını azaltır, ancak **sorgu performansına maliyeti olabilir**.
+@s
+D|Veri ambarı|Veri ambarı bir ürün değil, bir ortamdır.|Bir bilgi sisteminin mimari yapısıdır.|30
+Y|Veri ambarı|Veri ambarı, işletmenin operasyonel veri tabanının içinde tutulur.|Operasyonel veri tabanından ayrı tutulur.|30
+Y|Veri tabanı türleri|NoSQL veri tabanları yalnızca yapılandırılmamış veriyi saklayabilir.|Yapılandırılmış veriyi de saklar ve işler.|27
+D|Veri tabanı türleri|Kolon tabanlı veri tabanları, çok okuma yapılan büyük ortamlarda yüksek performans sağlar.|Veri ambarı ve iş zekâsı için kullanışlıdır.|27
+D|Şifreleme anahtarı|Şifrelenmiş yedeğe, şifreleme anahtarı olmadan erişilemez.|Bu nedenle anahtarın yedeği ve güvenliği ayrıca ele alınmalıdır.|29
+Y|Veri modelleri|Fiziksel veri modeli en soyut veri modelidir.|En az soyut olandır; en soyut olan kavramsal modeldir.|31
+Y|Normalleştirme|Normalleştirme, veri tabanının depolama ihtiyacını artırır.|Depolama ihtiyacını azaltma eğilimindedir; maliyeti sorgu performansında olabilir.|31
+D|Veri modelleri|Mantıksal veri modelleri teknik sistem gereksinimi belirtmez.|Veri türü ve uzunluklarını belirtir ama teknik gereksinim içermez.|31
+Y|Veri tabanı yedekleme|Yedekleme sıklığına yalnızca teknik birim karar vermelidir.|İş birimlerinin de katılımı ve yönetim onayı gerekir.|29
+D|Veri tabanı denetimi|İstemcilerdeki veri tabanı sürücüleri de sürüm kontrolüne tabi olmalıdır.|Sürücüler VTYS bağlantısı için elzemdir.|28
+@q senaryo|3|Veri tabanı türleri|28
+Bir banka, dolandırıcılık ağlarını bulmak için kişileri, hesapları ve aralarındaki transfer ilişkilerini düğüm ve bağlantılar olarak saklamak istiyor. En uygun veri tabanı hangisidir?
+* Çizge (graph) veri tabanı ~ Veriyi düğüm, ilişkiyi kenar olarak tutar.
+- Anahtar-değer veri tabanı ~ Sözlük mantığındadır; ilişki ağını göstermez.
+- Kolon tabanlı veri tabanı ~ Sütun bazlı çok okuma için uygundur.
+- Doküman veri tabanı ~ Belge ve iç içe değer çiftleri saklar.
+- İlişkisel veri tabanı ~ Tablolarla çalışır; düğüm-kenar yapısı çizgeye özgüdür.
+= Düğüm + kenar = çizge veri tabanı.
+@q denetim|4|Şifreleme anahtarı|29
+Bir kurum tüm veri tabanı yedeklerini şifrelemektedir. Şifreleme anahtarı yalnızca tek bir sunucuda tutulmakta, yedeği alınmamaktadır. Denetçinin en önemli endişesi ne olmalıdır?
+* Anahtar kaybolursa yedeklerin hiçbirine erişilememesi ~ Şifreli veri anahtar olmadan kesinlikle erişilemez; anahtarın yedekliliği şarttır.
+- Yedeklerin şifreli olmasının mevzuata aykırı sayılması ~ Şifreli saklama en güvenli yöntemlerden biridir.
+- Yedeklerin veri tabanının dışında tutulması ~ Yedeklerin dışarıda tutulması olağandır.
+- Durağan verinin şifrelenmesinin gereksiz olması ~ Durağan veri de korunmalıdır.
+- Anahtara çok az kişinin erişebilmesi ~ Sınırlı erişim olması gerekendir.
+= Şifreleme anahtarı hem çok iyi korunmalı hem de yedeklenmelidir.
+@q siralama|2|Veri modelleri|31
+Veri modelleri, soyutluk derecesi en yüksekten en düşüğe doğru nasıl sıralanır?
+* Kavramsal – mantıksal – fiziksel ~ Süreç kavramsalla başlar, fizikselle sonuçlanır.
+- Mantıksal – kavramsal – fiziksel ~ Kavramsal en soyut olandır.
+- Fiziksel – mantıksal – kavramsal ~ Tam tersidir.
+- Kavramsal – fiziksel – mantıksal ~ Mantıksal ortadadır.
+- Fiziksel – kavramsal – mantıksal ~ Fiziksel en az soyuttur.
+= Önce ne olduğu (kavramsal), sonra ayrıntısı (mantıksal), en son nasıl saklandığı (fiziksel).
+@topic a9|1|Arayüzler, son kullanıcı bilgi işlemi, IUC ve IPE|32-35
+@t arayuz|Sistemden sisteme arayüz|Verinin iki sistem arasında dâhili veya harici olarak aktarıldığı arayüz|32
+@t arayuz|Ortaktan ortağa arayüz|Anlaşmalı sistemler arasında iki iş ortağının sürekli veri ilettiği arayüz|32
+@t arayuz|Kişiden kişiye arayüz|E-postaya dosya eklemek gibi, fark edilmesi ve yönetimi en zor iletim türü|32
+@t arayuz|Ara katman yazılımı|İki uygulama arasında "yapıştırıcı" olan; uygulama ile işletim sistemi katmanları arasında yer alan yazılım|32
+@t arayuz|Kullanıcı arayüzü|İnsanların etkileşimde bulunduğu yapı|32
+@t kanit|IUC|İşletmenin ürettiği ve kendi kontrollerini işletirken kullandığı bilgi|34
+@t kanit|IPE|İşletmenin kontrolünde kullanılmayan, denetçinin test ve doğrulama yaparken kanıt olarak kullandığı bilgi|35
+@t kanit|Son kullanıcı bilgi işlemi (EUC)|Programlama bilgisi olmayan kullanıcının kendi uygulamasını tasarlaması; gölge bilgi işlem|33
+@t kanit|İnkâr edilemezlik|Verinin asıl alıcısının amaçlanan alıcı olmasını sağlayan kontrol|33
+@l
+# Üç veri akışı|32
+**Sistemden sisteme, ortaktan ortağa, kişiden kişiye.** İzlenmesi en zor olan **kişiden kişiye** aktarımdır.
+**Ara katman**, uygulama ile işletim sistemi katmanı arasında iletişim kanalı sağlayan otomatik bir arayüzdür.
+# Arayüz riskleri ve kontrolleri|33
+Amaç, kaynaktan alınan verinin alıcıda kaydedilenle **aynı** olmasıdır. Hatalı arayüz finansal raporu ve yönetim kararını bozabilir.
+Kontroller: şifreleme, güçlü kimlik doğrulama, **inkâr edilemezlik**, bütünlük kontrolü ve denetim izi (kim, ne zaman, hangi formatta, kime).
+# Son kullanıcı bilgi işlemi (EUC)|33
+> Hazine biriminin kendi hazırladığı, tek kişinin bildiği makrolu Excel ile risk hesaplaması tipik EUC örneğidir.
+**Avantaj:** hız ve esneklik. **Riskler:** değişiklik yönetimi dışı kalma, test eksikliği, yedeksizlik, denetim izi olmaması, şifresiz hassas veri.
+**Asgari önlemler (s. 34):** üst yönetim değerlendirmesi ve risk analizi, yerel yönetici hakkının engellenmesi, beyaz/kara liste, şahsi cihaz kontrolü, **envanter** ve sınıflandırma.
+# IUC ve IPE|34
+| | IUC | IPE |
+| Kim kullanır? | İşletme, **kendi kontrolünü** işletirken | Denetçi, **test ve doğrulamada** kanıt olarak |
+| Örnek | Kontrolde bakılan yetki raporu | Personel listesi, değişiklik listesi |
+Güvenilirlik için **kaynak, parametreler ve sorgu mantığı** incelenir.
+! IUC'nin "C"si *Company*, IPE'nin "E"si *Entity*. İşletme kontrolde kullanıyorsa IUC'dir.
+@s
+D|Veri akışları|İzlenmesi ve güvenliğinin sağlanması en zor aktarım türü kişiden kişiye aktarımdır.|E-postaya dosya eklemek kadar kolay yapılabildiği için fark edilmesi zordur.|32
+Y|Ara katman|Ara katman yazılımı, işletim sistemi ile donanım arasında yer alır.|Uygulama katmanı ile işletim sistemi katmanı arasındadır.|32
+Y|IUC ve IPE|IPE, işletmenin kendi kontrollerini çalıştırırken kullandığı bilgidir.|Bu IUC'dir; IPE denetim kanıtı olarak kullanılan bilgidir.|35
+D|IUC ve IPE|IUC'nin güvenilirliği değerlendirilirken raporun sorgu mantığı ve parametreleri incelenir.|Verinin çekildiği kaynak da incelenir.|35
+D|IUC ve IPE|Bir kontrolde kullanılan bilgi üçüncü taraflardan da elde edilebilir.|Bu durumda da güvenilirliği denetim planında değerlendirilir.|35
+Y|EUC riskleri|EUC ile geliştirilen çözümler genellikle değişiklik yönetimi sürecine tam olarak tabidir.|Tabi olmayabilirler; temel risklerden biri budur.|34
+D|EUC riskleri|EUC uygulamalarının envanteri tutulmalı ve sınıflandırılmalıdır.|Politika ve prosedürlerin asgari içeriğindendir.|34
+Y|EUC önlemleri|EUC modelinde kullanıcılara kendi bilgisayarlarında yerel yönetici hakkı verilmelidir.|Tersine, bu hakkın verilmesi engellenmelidir.|34
+D|Arayüz kontrolleri|Otomatik arayüzler, doğru çalıştıklarına güvence verilebildiği ölçüde önerilir.|Manuel mutabakat da yapılabilir ama otomatik kontroller tercih edilir.|33
+@q karsilastirma|3|IUC ve IPE|34
+Bir bankada yönetici, işten ayrılanların yetkilerini kapatmak için her ay sistemden çekilen listeyi kontrolünde kullanıyor. Aynı ay denetçi, değişiklik yönetimini test etmek için sistemden dönem değişiklik listesini alıyor. Bu iki liste sırasıyla nedir?
+* IUC – IPE ~ İlki işletmenin kendi kontrolünde, ikincisi denetçinin testinde kullanılmıştır.
+- IPE – IUC ~ Sıra terstir.
+- IUC – IUC ~ Değişiklik listesi burada denetim kanıtı olarak kullanılmıştır.
+- IPE – IPE ~ İlk listeyi işletme kendi kontrolünde kullanmaktadır.
+- EUC – IPE ~ EUC, kullanıcının geliştirdiği uygulamadır; bilgi türü değildir.
+= İşletmenin kontrolü IUC, denetçinin testi IPE.
+@q denetim|4|EUC riskleri|34
+Denetçi, sermaye yeterliliği hesabının bir uzmanın hazırladığı makrolu tabloyla yapıldığını ve BS biriminin bundan haberdar olmadığını öğreniyor. İlk atılması gereken adım hangisidir?
+* Çözümlerin envanterinin çıkarılıp risk analizi yapılması ~ Yönetmek için önce tanımlamak gerekir; envanter ve risk analizi asgari gerekliliktir.
+- Uzmana yerel yönetici hakkı verilmesi ~ Yerel yönetici hakkı engellenmelidir.
+- Tablonun e-postayla diğer uzmanlara dağıtılması ~ Yönetimi en zor aktarım türünü artırır.
+- Tablodaki hesapların denetim kapsamı dışında tutulması ~ Kritik bir finansal hesap kapsam dışı bırakılamaz.
+- Tüm son kullanıcı araçlarının değerlendirilmeden yasaklanması ~ Kaynak yönetim ve kontrol önerir, koşulsuz yasak değil.
+= EUC yasaklanarak değil, envanter ve politikayla yönetilir.
+@q yanlis|3|Arayüz kontrolleri|33
+Sistem arayüzlerinin güvenliği hakkında aşağıdakilerden hangisi yanlıştır?
+* Manuel aktarım kullanıldığında veri güvenliği riski ortadan kalkar ~ Manuel aktarım da veri güvenliğini etkileyebilir.
+- Temel amaç, alıcıya kaydedilen verinin kaynaktakiyle aynı olmasıdır ~ Doğrudur.
+- Harici sisteme aktarımda loglar alınmalı ve izlenmelidir ~ Doğrudur; siber olaya maruziyet artar.
+- Müdahale riski yüksekse şifreleme gereklidir ~ Doğrudur.
+- Kayıttan sonra otomatik bütünlük kontrolü yapılması değerlendirilmelidir ~ Doğrudur.
+= Arayüz kontrolünün özü: giden ile gelen aynı mı?
+@topic a10|1|Bulut bilişim|38-42
+@t bulutoz|İsteğe bağlı self-servis|Tüketicinin insan etkileşimi olmadan hizmete tek taraflı erişebilmesi|38
+@t bulutoz|Geniş ağ erişimi|Hizmete telefon, tablet, dizüstü gibi farklı platformlardan standart yollarla erişilmesi|38
+@t bulutoz|Kaynak havuzu|Kaynakların çok kiracılı modelle birçok tüketiciye dinamik olarak atanması|38
+@t bulutoz|Hızlı esneklik|Kaynakların talebe göre hızla artırılıp azaltılması; tüketiciye sınırsız görünmesi|38
+@t bulutoz|Ölçülü hizmet|Kaynak kullanımının izlenip raporlanması ve iki taraf için şeffaflık sağlanması|38
+@t bulutmodel|SaaS|Sağlayıcının uygulamalarının kullanıldığı, tüketicinin yalnız sınırlı uygulama ayarı yaptığı model|39
+@t bulutmodel|PaaS|Tüketicinin kendi uygulamasını dağıttığı ama işletim sistemini yönetmediği model|39
+@t bulutmodel|IaaS|Tüketicinin işletim sistemi, depolama ve uygulamalar üzerinde kontrol sahibi olduğu model|39
+@t bulutdag|Özel bulut|Tek bir kuruluşun özel kullanımı için sağlanan dağıtım modeli|39
+@t bulutdag|Topluluk bulutu|Ortak endişeleri olan belirli kuruluşların özel kullanımına sunulan dağıtım modeli|39
+@t bulutdag|Halka açık bulut|Genel kullanıma açık olan ve sağlayıcının tesislerinde bulunan dağıtım modeli|39
+@t bulutdag|Melez (hibrit) bulut|İki veya daha fazla farklı bulut altyapısının taşınabilirlik sağlayan teknolojiyle birleşimi|39
+@t bulutdnt|CCM|Birçok yasa ve standardın gereksinimini tek kontrol çerçevesinde toplayan CSA matrisi|41
+@t bulutdnt|CAIQ|Sağlayıcının güvenlik duruşunu detaylandırdığı, tüketicinin olgunluk değerlendirdiği CSA soru formu|41
+@t bulutdnt|Denetim hakkı (right to audit)|Hizmet alanın sözleşmeyle elde etmeye çalıştığı, sağlayıcıyı inceleme yetkisi|41
+@l
+# 5 özellik + 3 hizmet + 4 dağıtım|38
+Bulut; **beş temel özellik, üç hizmet modeli ve dört dağıtım modelinden** oluşur. Bu beş özelliği taşımayan hizmet **yalnızca dış kaynak kullanımıdır** (s. 39).
+**Özellikler:** isteğe bağlı self-servis, geniş ağ erişimi, kaynak havuzu, hızlı esneklik, ölçülü hizmet.
+# Hizmet modelleri: kim neyi kontrol eder?|39
+| Tüketici kontrolü | SaaS | PaaS | IaaS |
+| Uygulama | Sınırlı ayar | Evet | Evet |
+| İşletim sistemi | Hayır | Hayır | **Evet** |
+| Depolama | Hayır | Hayır | **Evet** |
+| Temel altyapı | Hayır | Hayır | Hayır |
+! Hiçbir modelde tüketici **temel bulut altyapısını** yönetmez. PaaS ile IaaS'ı ayıran şey işletim sistemi ve depolama kontrolüdür.
+# Dağıtım modelleri|39
+**Özel** (tek kuruluş), **topluluk** (ortak endişeli kuruluşlar), **halka açık** (herkes, sağlayıcının tesisinde), **hibrit** (iki veya daha fazla bulut).
+Özel bulut tesis **dışında** da olabilir ve üçüncü tarafça işletilebilir.
+# Bulut güvenliği|40
+Sorumluluk **hem sağlayıcı hem hizmet alandadır**; sınırı modele göre değişir. Korunacak iki ana faktör **veri** ve **altyapı sürekliliğidir**. En iyi veri koruması **şifrelemedir**. Yedek yalnız tek bulutta olmamalı, erişimde ortak wifi yerine VPN kullanılmalıdır (s. 41).
+# Denetim|41
+**İlk iş işletmenin bulut politikasını kontrol etmektir** (s. 40). Bulut hizmeti almak riski **ortadan kaldırmaz**.
+Denetim hakkı alınamıyorsa **güvence raporu ve sertifikalar** talep edilir; bunun sözleşmede yer alması gerekir (s. 42). Alt yükleniciler ve verinin diğer müşterilerden ayrımı da incelenir.
+> Banka müşteri verisini yurt dışı buluta taşırken en büyük endişe verinin **lokasyonudur**; kişisel veri mevzuatıyla sorun doğabilir.
+@s
+D|Hizmet modelleri|IaaS modelinde tüketici işletim sistemleri ve depolama üzerinde kontrol sahibidir.|Temel bulut altyapısını ise yönetemez.|39
+Y|Hizmet modelleri|PaaS modelinde tüketici, işletim sistemi ve depolamayı kendisi yönetir.|Yalnız uygulamalar ve muhtemelen barındırma ayarları üzerinde kontrolü vardır.|39
+Y|Hizmet modelleri|IaaS modelinde tüketici temel bulut altyapısını da yönetir.|Hiçbir modelde temel altyapıyı tüketici yönetmez.|39
+D|Bulut tanımı|Beş temel özelliği taşımayan bir hizmet bulut değil, yalnızca dış kaynak kullanımıdır.|Bulut, dış kaynağın alt türü sayılabilir ama ayırt edici özellikleri vardır.|39
+Y|Dağıtım modelleri|Özel bulut mutlaka kuruluşun kendi tesisinde bulunmalıdır.|Tesis içinde veya dışında olabilir; üçüncü tarafça işletilebilir.|39
+Y|Bulut riski|Bulut hizmeti alınması, hizmetin taşıdığı riskleri sağlayıcıya devrederek ortadan kaldırır.|Riskler ortadan kalkmaz; dış kaynakta olduğu gibi sürer.|41
+D|Bulut güvenliği|Bulut güvenliği hem hizmet verenin hem hizmet alanın sorumluluğundadır.|Sınır, hizmet ve dağıtım modeline göre değişir.|40
+D|Bulut denetimi|Bulut denetiminde ilk yapılması gereken işletmenin bulut politikasını kontrol etmektir.|Politika geçiş sürecini, paydaşları ve riskleri tanımlar.|40
+Y|Kaynak havuzu|Kaynak havuzunda tüketici, kaynağın tam konumunu her zaman bilir ve belirler.|Genellikle bilmez; ancak ülke veya şehir düzeyinde bilebilir.|38
+D|Bulut denetimi|Denetim hakkı alınamadığında üçüncü taraf güvence raporları önem kazanır.|Bunların talep edilebilmesi sözleşme aşamasında düşünülmelidir.|42
+@q senaryo|3|Hizmet modelleri|39
+Bir aracı kurum buluttan sanal kaynak kiralıyor; işletim sistemini kendisi kuruyor, yamalıyor ve depolamayı yönetiyor. Fiziksel sunuculara ise karışmıyor. Kullanılan model hangisidir?
+* IaaS ~ İşletim sistemi ve depolama kontrolü tüketicide, temel altyapı sağlayıcıdadır.
+- SaaS ~ Tüketici işletim sistemini yönetemez.
+- PaaS ~ Tüketici yalnız uygulamasını yönetir.
+- Topluluk bulutu ~ Dağıtım modelidir, hizmet modeli değildir.
+- Hibrit bulut ~ Dağıtım modelidir, hizmet modeli değildir.
+= İşletim sistemini tüketici yönetiyorsa model IaaS'tır.
+@q denetim|4|Bulut denetimi|42
+Bir finans kuruluşu, denetim hakkı vermeyi reddeden büyük bir bulut sağlayıcısıyla çalışacaktır. Denetçinin önereceği en uygun telafi edici yaklaşım hangisidir?
+* Sözleşmeye güncel güvence raporu sunma şartı eklenmesi ~ Denetim hakkı yoksa güvence raporları en önemli araçtır ve sözleşmede öngörülmelidir.
+- Risk sağlayıcıya geçtiği için ek önlem alınmaması ~ Bulut hizmeti almak riski ortadan kaldırmaz.
+- Yalnızca sağlayıcının tanıtım belgelerine güvenilmesi ~ Bağımsız güvence sağlamaz.
+- Sağlayıcının alt yüklenicilerinin kapsam dışı bırakılması ~ Alt yüklenicilerden alınan güvence de incelenmelidir.
+- Tüm verinin tek bulutta yedeklenmesi ~ Yedek yalnız tek bir bulutta olmamalıdır.
+= Denetim hakkı yoksa yerine güvence raporu ve sertifika koyulur; bu sözleşmede yazmalıdır.
+@q yanlis|2|Bulut tanımı|38
+Aşağıdakilerden hangisi bulut bilişimin beş temel özelliğinden biri değildir?
+* Kaynağın kalıcı tahsisi ~ Kaynak havuzu çok kiracılı ve dinamiktir.
+- Ölçülü hizmet ~ Temel özelliktir.
+- Hızlı esneklik ~ Temel özelliktir.
+- Geniş ağ erişimi ~ Temel özelliktir.
+- İsteğe bağlı self-servis ~ Temel özelliktir.
+= Beş özellik: self-servis, geniş ağ, havuz, esneklik, ölçüm.
+@q karsilastirma|3|Dağıtım modelleri|39
+Aynı düzenlemeye tabi beş aracı kurum, ortak güvenlik ve uyum gereksinimleri nedeniyle yalnız kendilerinin kullanacağı bir bulut kuruyor. Bu hangi dağıtım modelidir?
+* Topluluk bulutu ~ Ortak endişeleri olan kuruluşların özel kullanımı içindir.
+- Özel bulut ~ Tek bir kuruluş içindir.
+- Halka açık bulut ~ Genel kullanıma açıktır.
+- Hibrit bulut ~ Farklı bulutların birleşimidir.
+- PaaS ~ Hizmet modelidir.
+= Birden çok kuruluş + ortak gereksinim = topluluk bulutu.
+@topic a11|1|Büyük veri ve nesnelerin interneti|42-45
+@t bveri|Hacim (Volume)|Büyük verinin çok fazla miktarda olması özelliği|43
+@t bveri|Hız (Velocity)|Verinin çok çabuk üretilmesi ve anlamlandırılması gerekliliği|43
+@t bveri|Çeşitlilik (Variety)|Çok sayıda kaynaktan gelen yapılandırılmamış veri özelliği|43
+@t bveri|Veri gölü|Yapılandırılmış ve yapılandırılmamış veriyi önceden temizlemeden saklayan depo|43
+@t bveri|Hadoop|Büyük verinin çok sayıda makinede saklanıp paralel analiz edilmesini sağlayan çerçeve|43
+@t bveri|Spark|Büyük veriyi ana bellek üzerinde analiz ederek hız kazandıran araç|43
+@t bveri|Veri platformu|İlişkisel veri tabanı, veri ambarı ve veri gölü çözümlerini bir arada sunan yapı|43
+@t bveri|Kestirimci bakım|Oluşacak hata ve bozulmaların önceden tahmin edilerek kesintinin azaltılması|44
+@l
+# Büyük veri: 3V|43
+**Hacim (Volume), Hız (Velocity), Çeşitlilik (Variety).** Geleneksel araçlarla verimli incelenemez; saklanması kadar **işlenmesi** için de özel teknoloji gerekir.
+- Yapılandırılmış verinin toplam içindeki payının yalnızca **%5** olduğu tahmin edilir.
+# Veri ambarı ve veri gölü|43
+| | Veri ambarı | Veri gölü |
+| Veri türü | Yapılandırılmış | Yapılandırılmış **ve** yapılandırılmamış |
+| Ön temizleme | Gerekir | Gerekmez |
+İşleme araçları da birbirinden ayrılır:
+| Hadoop | Spark |
+| Çok makinede paralel saklama ve analiz | **Ana bellek** üzerinde analiz |
+# Finansal kullanım ve denetim|44
+**Kullanım:** algoritmik alım satım, yatırım getirisi tahmini, piyasa trendleri, risk yönetimi ve hile tespiti.
+**Denetçi:** veri büyüdükçe **gizlilik riski artar**; proje BS stratejisine bağlı olmalı, yetkin ekip bulunmalı, sınıflandırma, yedekleme ve erişim yönetimi burada da işletilmelidir.
+> "Yeni teknoloji" gerekçesiyle büyük veri ekibinin erişim kontrolünden muaf tutulması bulgudur.
+# IoT|44
+Sınırlı boyut ve doğuştan gelen güvenlik eksikliği geleneksel kontrolleri zorlaştırır; cihazlar **Mirai botnet** gibi saldırılara açıktır.
+Denetçinin gündemi: kişisel verinin sınırlandırılması, iş verisinin korunması, **DDoS önlemleri**, siber/fiziksel saldırı hasarına karşı koruma.
+@s
+D|3V|Büyük verinin üç ölçütü hacim, hız ve çeşitliliktir.|İngilizce karşılıkları Volume, Velocity, Variety'dir.|43
+Y|3V|Kaynağa göre toplam verinin yaklaşık %95'i yapılandırılmıştır.|Yapılandırılmış verinin payı yalnızca %5 olarak tahmin edilir.|43
+D|Veri gölü|Veri gölüne aktarılan verinin önceden temizlenmesi ve yapılandırılması gerekmez.|Veri ambarından temel farklarından biridir.|43
+Y|Veri gölü|Veri gölü yalnızca yapılandırılmamış veri saklar.|İki tür veriyi aynı anda saklar.|43
+Y|Hadoop ve Spark|Spark'ın ayırt edici özelliği veriyi ikincil depolamada analiz etmesidir.|Ana bellek üzerinde analiz eder; hız buradan gelir.|43
+D|Büyük veri denetimi|Veri büyüdükçe gizlilik riski de artar.|Yeni eklemeler verinin sınıfını ve riskini değiştirebilir.|44
+Y|Büyük veri denetimi|Büyük veri projeleri yeni teknoloji oldukları için mevcut kontrollerden bağımsız yürütülmelidir.|Kontrollerden bağımsız olmamalı, gerekirse kontroller uyarlanmalıdır.|44
+D|IoT riskleri|IoT cihazlarının sınırlı boyutu geleneksel güvenlik kontrollerinin uygulanmasını zorlaştırır.|Doğuştan gelen güvenlik eksikliği de eklenince saldırıya açık olurlar.|44
+@q senaryo|3|Veri gölü|43
+Bir banka çağrı kayıtlarını, taranmış PDF'leri, sosyal medya içeriklerini ve hesap hareketlerini, önceden dönüştürmeden tek depoda tutup sonra farklı analizler yapmak istiyor. Uygun yapı hangisidir?
+* Veri gölü ~ Yapılandırılmış ve yapılandırılmamış veriyi ön işlem gerektirmeden saklar.
+- Veri ambarı ~ Yapılandırılmamış veriyi bu şekilde saklamaz.
+- İlişkisel veri tabanı ~ Belirli tablo yapısı ister.
+- Veri akış şeması ~ Depo değil, grafiksel gösterimdir.
+- Veri sözlüğü ~ Meta veri yönetimi aracıdır.
+= Karışık formatlı ham veri için veri gölü kullanılır.
+@q denetim|4|IoT riskleri|44
+Bir işletme şubelerine internete bağlı yüzlerce sensör ve kamera kuruyor. Denetçinin denetim planına alacağı konulardan hangisi IoT açısından önceliklidir?
+* DDoS önlemleri ve kişisel verinin sınırlandırılması ~ İkisi de kaynakta IoT için sayılan en önemli konulardır.
+- Cihazların yapılandırılmış veri üretmesinin zorunlu tutulması ~ Güvenlik gereksinimi değildir.
+- Sensör verisinin veri ambarına alınmasının yasaklanması ~ Böyle bir kural yoktur.
+- Cihazların ana bellek kapasitesinin sunucularla eşitlenmesi ~ Gerçekçi değildir, risk konusu da değildir.
+- Kestirimci bakımın devre dışı bırakılması ~ Kestirimci bakım IoT'nin faydasıdır.
+= IoT denetiminde kişisel veri, iş verisi, DDoS ve saldırı hasarı öne çıkar.
+@q karsilastirma|2|Hadoop ve Spark|43
+Hadoop ile Spark arasındaki temel farkı doğru ifade eden seçenek hangisidir?
+* Hadoop çok makinede paralel çalışır; Spark ana bellekte analiz yapar ~ Kaynaktaki ayrım budur.
+- Hadoop yalnız yapılandırılmış veriyle, Spark ise yalnız serbest metinle çalışır ~ Böyle bir ayrım yoktur.
+- Hadoop bir veri modelidir; Spark ise bir ağ protokolüdür ~ İkisi de büyük veri teknolojisidir.
+- Hadoop ana bellekte analiz yapar; Spark verileri kartuşta saklar ~ Bellekte analiz Spark'ın özelliğidir.
+- Hadoop veri ambarının, Spark ise veri gölünün diğer adıdır ~ Eş anlamlı değillerdir.
+= Hadoop: dağıtık ve paralel. Spark: bellekte ve hızlı.
+@topic a12|1|Yapay zekâ ve robotik süreç otomasyonu|45-48
+@t yz|Yapay zekâ|İnsana özgü muhakeme yeteneğiyle donatılmış bilgisayar sistemi|45
+@t yz|Makine öğrenmesi|Büyük veride örüntü bulup geleceği daha iyi tahmin eden ve karar alan sistemler|45
+@t yz|Robo-danışman|Genellikle kural bazlı çalışan, yatırım kararlarını destekleyen çözüm|47
+@t yz|Robotik süreç otomasyonu (RPA)|Tekrarlı ve sıkça karar gerektirmeyen rutin işlerin bilgisayara yaptırılması|48
+@t yz|Yapay zekâ tabanlı DLP|Belgeye hassasiyet seviyesi atayıp izin veya engelleme kararı veren sistem|46
+@t yz|Yapay zekâ tabanlı IDS|Henüz imzası bile olmayan kötü amaçlı yazılımı tespit edebilen sistem|46
+@t yz|Önyargı (bias)|Veri setinde bulunup kararlara da taşınan, istenmeden de oluşabilen çarpıklık|47
+@l
+# Yapay zekâ ve makine öğrenmesi|45
+Makine öğrenmesi yapay zekânın alt başlığıdır. Veri **miktarı ve kalitesi** arttıkça sonuç iyileşir. Strateji: **küçük ve özelleşmiş projelerle dene, sonra yaygınlaştır**.
+# Siber güvenlikte dört sorun ve YZ yanıtı|46
+| Sorun | Yapay zekâ yanıtı |
+| Ölçek: devasa log ve ağ trafiği | YZ tabanlı IDS, tahmin modeli |
+| Bağlam: klasik DLP metin eşleştirir | Belgeye hassasiyet seviyesi atayan DLP |
+| Kesinlik: çok yanlış pozitif/negatif | Elle tutulan liste yerine gerçek zamanlı model |
+| Hız: geç tespit | Öngörü modelleri, proaktif aksiyon |
+Test verisi paylaşılmak istenmezse YZ ile **sentetik veri** üretilebilir.
+# Finansal piyasalar (IOSCO)|47
+**Kullanım:** danışmanlık, risk yönetimi, müşteri tanıma ve gözetim, algoritmik işlem, portföy yönetimi.
+**Tedbirler:** ayrı yönetişim, **üretime geçtikten sonra da gözetim**, veri kalitesi ve önyargı, şeffaflık, dış kaynak riski, etik.
+Etikte **son karar mercii insandır**; üst yönetimde sorumlu kişi bulunmalı ve sistemi anlamalıdır (s. 48).
+! Veri temizleme de kendi içinde önyargı taşıyabilir. YZ modelinin kendisi de saldırıya açıktır.
+# RPA|48
+Poliçe yenileme, fatura bilgisini tabloya alma, bayilere e-posta, ödeme mutabakatı, işten çıkanların hesaplarını silme, iç kontrolün otomasyonu.
+> RPA kuralı uygular, makine öğrenmesi örüntü öğrenir. Sık karar gerektiren iş RPA'ya uygun değildir.
+@s
+D|YZ gözetimi|Yapay zekâ sistemleri üretime alındıktan sonra da gözetim altında tutulmalıdır.|Veri arttıkça sonuçlarda beklenmeyen değişiklikler olabilir.|47
+Y|YZ yönetişimi|Yapay zekâ projeleri geleneksel yazılım geliştirme süreçleriyle birlikte değerlendirilmelidir.|Kendine özgü riskleri vardır; ayrı veya uyarlanmış yönetişim gerekir.|47
+Y|Veri önyargısı|Verinin temizlenmesi, önyargı riskini kesin olarak ortadan kaldırır.|Temizleme süreci de kendi içinde önyargı taşıyabilir.|47
+D|YZ etiği|IOSCO çalışmalarında son karar mercii olarak insan gücü öngörülür.|Üst yönetimde sorumlu kişilerin sistemi anlaması da beklenir.|48
+Y|RPA|Robotik süreç otomasyonu, sık karar verilmesi gereken işler için uygundur.|Tekrara dayalı ve sıkça karar gerektirmeyen rutin işler içindir.|48
+D|YZ ve siber güvenlik|Yapay zekâ tabanlı IDS, imzası bulunmayan zararlı yazılımı tespit edebilir.|Kural ve imza yerine tahmin modeli kullanır.|46
+Y|YZ ve siber güvenlik|Geleneksel DLP çözümleri belgelerin bağlamını başarıyla değerlendirir.|Metin eşleştirmeyle çalışır, bağlamı değerlendiremez.|46
+D|Robo-danışman|Robo-danışmanlık çözümleri genellikle kural bazlı çalışır.|Makine öğrenmesiyle çalışan türleri de vardır.|47
+D|YZ ve siber güvenlik|Yapay zekâ modelinin kendisi de eğitim verisine müdahale gibi saldırılara açıktır.|Yeni çözümler yeni sorunlar da doğurabilir.|48
+@q senaryo|2|RPA|48
+Operasyon birimi her sabah aynı formatta gelen faturaları tabloya aktarıyor, ödeme listesini muhasebeyle eşleştiriyor. İş kurallı ve tekrarlı. En uygun teknoloji hangisidir?
+* Robotik süreç otomasyonu ~ Tekrara dayalı ve karar gerektirmeyen iş için uygundur.
+- Blok zincir ~ Güvenmeyen tarafların mutabakatı içindir.
+- Robo-danışmanlık ~ Yatırım tavsiyesi alanındadır.
+- Derin öğrenme ~ Örüntü öğrenmesi gereken karmaşık işler içindir.
+- Donanım güvenlik modülü ~ Anahtar koruma cihazıdır.
+= Kurallı + tekrarlı = RPA.
+@q denetim|4|YZ gözetimi|47
+Bir aracı kurumun makine öğrenmesi modeli canlıya alınırken test edilmiş ve başarılı bulunmuştur. Bir yıldır izlenmemektedir ve üst yönetimde modelden sorumlu kimse yoktur. En doğru denetim görüşü hangisidir?
+* Gözetim ve sorumluluk eksikliği birlikte bulgudur ~ İki husus da kaynakta aranan tedbirlerdendir.
+- Canlıya geçiş testi başarılı olduğu için bulgu yoktur ~ Üretimden sonra da gözetim gerekir.
+- Yalnızca model dokümantasyonu yenilenmelidir ~ Gözetim ve sorumluluk eksiği giderilmez.
+- Modelin kural bazlı olmaması tek başına bulgudur ~ Makine öğrenmesi kullanmak yasak değildir.
+- Model dış kaynaktan alınmadığı için risk yoktur ~ Kurum içi geliştirme de sağlam süreç ister.
+= YZ'de test bir başlangıçtır; gözetim ve hesap verebilirlik sürer.
+@q karsilastirma|3|YZ ve siber güvenlik|46
+Hangi seçenekte siber güvenlik sorunu ile yapay zekâ temelli yanıtı doğru eşleştirilmiştir?
+* Bağlam sorunu – hassasiyet seviyesi atayan DLP ~ Bağlam sorununun çözümü budur.
+- Ölçek sorunu – elle güncellenen URL engelleme listesi ~ Elle tutulan liste yapay zekâ çözümü değildir.
+- Hız sorunu – geleneksel metin eşleştirme ~ Hız için öngörü modelleri önerilir.
+- Kesinlik sorunu – kural tabanlı güvenlik duvarı ~ Kural tabanlı çözümler sorunun kaynağıdır.
+- Bağlam sorunu – imza tabanlı antivirüs ~ İmza, içerik bağlamını değerlendirmez.
+= Bağlam sorununa akıllı DLP, ölçeğe YZ tabanlı IDS, hıza öngörü modeli yanıt verir.
+@topic a13|1|Blok zincir temelleri ve mutabakat|49-53
+@t blok|Tam düğüm|Zincirin ilk bloktan itibaren bütün kopyasını tutan ve yeni blokları onaylayan düğüm|50
+@t blok|Hafif düğüm|Genelde yalnız blok başlıklarını tutan ve tam düğümlere bağımlı düğüm|50
+@t blok|Madenci düğüm|Yeni blokların yaratılmasından sorumlu düğüm|50
+@t blok|Süper düğüm|Dünyadaki her saat diliminde yer alan, zincirin en doğru sürümüne erişimi garantileyen düğüm|50
+@t blok|Özet değer (hash)|Bloğun parmak izi sayılan, içerikteki her değişiklikte farklılaşan değer|51
+@t blok|Kök (genesis) blok|Bir zincirin ilk bloğu|51
+@t blok|Çalışma kanıtı (PoW)|İşlem gücüyle matematik problemi çözülerek blok üretilen, enerji tüketimi yüksek mutabakat protokolü|51
+@t blok|Hisse kanıtı (PoS)|Kilitlenen kripto varlık miktarına göre onaylayıcı seçilen mutabakat protokolü|52
+@t blok|Nonce|PoW'da hedef özet değere ulaşana kadar değiştirilen sayı|51
+@t anahtar|Özel anahtar|Yalnız sahibinde olan, varlığı harcama yetkisi veren ve işlemi imzalayan anahtar|52
+@t anahtar|Genel (açık) anahtar|Herkesçe bilinebilen, özel anahtardan üretilen ve alıcıyı tanımlayan anahtar|52
+@t anahtar|Cüzdan adresi|Genel anahtardan üretilen, gönderimin yapıldığı ve hesap numarasına benzetilen değer|53
+@t anahtar|Dijital imza|İşlemi hangi hesabın yaptığına dair inkâr edilemez kanıt oluşturan mekanizma|50
+@l
+# Blok zincir nedir?|49
+**Dağıtık defter teknolojisine (DLT)** dayanan, veriyi **merkezi otorite olmadan**, eş taraflar arasında mutabakatla kaydeden teknolojidir. Bloklar yalnız **okunabilir**, değiştirilemez ve silinemez.
+> Defterin her sayfası bir blok, her sayfanın altında bir önceki sayfanın parmak izi vardır. Bir sayfa değişirse sonrakilerin hepsi bozulur.
+# Düğüm türleri|50
+**Tam** (bütün kopya, onay), **hafif** (başlıklar), **madenci** (blok yaratır), **süper** (her saat diliminde).
+! Madenciler blok yaratır ama **onaylamada görev almaz** (s. 52); onayı tam düğümler yapar.
+# Kriptoloji iki iş yapar|50
+| Özetleme (hash) | Dijital imza |
+| Bütünlük / değişmezlik | Kimlik ve inkâr edilemezlik |
+# PoW ve PoS|51
+| | PoW | PoS |
+| Blok üreten | Madenci | Onaylayıcı (validator) |
+| Dayanak | İşlem gücü / donanım | Varlık / sermaye |
+| Enerji | Çok yüksek | Normal |
+| Hız | Yavaş | Daha hızlı |
+| Örnek | Bitcoin | Ethereum 2.0 |
+| Tehlike | İşlem gücünün %51'i | Çok büyük varlıkla hâkimiyet |
+# Anahtarlar|52
+**Özel anahtar → genel anahtar → adres** yönünde üretilir, geri gidilemez. Özel anahtar imzalar ve harcar, genel anahtar alıcıyı tanımlar, adres "hesap numarasıdır".
+Adres kullanılmasının nedenleri (s. 53): bakiyeyi gizleme, kısalık, kuantum riskine karşı genel anahtarı gizli tutma.
+@s
+D|Değişmezlik|Zincire eklenen bir blok sonradan yalnızca okunabilir; değiştirilemez ve silinemez.|Her blok bir öncekinin özet değerini taşır.|49
+Y|Merkeziyetsizlik|Blok zincirin güvenliği, merkezi bir güven kurumunun onayıyla sağlanır.|Güven kriptografi ve mutabakat protokolleriyle sağlanır.|49
+Y|Düğüm türleri|Hafif düğümler, zincirin tüm kopyasını tutarak yeni blokları onaylar.|Bunu tam düğümler yapar; hafif düğüm genelde başlıkları tutar.|50
+D|PoW ve PoS|Hisse kanıtında blok üretimi, donanım sahipliğinden varlık sahipliğine geçmiştir.|Onaylayıcılar varlık kilitleyerek sürece katılır.|52
+Y|PoW ve PoS|Çalışma kanıtı, hisse kanıtına göre daha az enerji tüketir ve daha hızlıdır.|Tersi doğrudur.|52
+D|Anahtarlar|Genel anahtar özel anahtardan elde edilir, tersi mümkün değildir.|Asimetrik anahtarlamanın temelidir.|52
+Y|Anahtarlar|Genel anahtar ile cüzdan adresi her zaman aynı şeydir.|Adres, genel anahtardan algoritmayla üretilir.|53
+Y|Kriptoloji|Blok zincirde blokların değişmezliği dijital imza ile sağlanır.|Değişmezlik özetleme (hash) ile, kimlik dijital imzayla sağlanır.|50
+D|PoW ve PoS|Çalışma kanıtında madenci, hedef değere ulaşana kadar nonce'u değiştirip özetlemeyi tekrarlar.|İş basittir; zorluğu milyonlarca kez tekrardadır.|51
+@q coklu|3|Kriptoloji|50
+Bir blok zincirde (1) işlemi hangi hesabın yaptığının kanıtlanması ve (2) geçmiş bir bloğun değiştirildiğinin anlaşılması isteniyor. Bunları sırasıyla hangi mekanizmalar sağlar?
+* Dijital imza – özetleme fonksiyonu ~ İmza inkâr edilemez kanıt, özet değer değişiklik tespiti sağlar.
+- Özetleme fonksiyonu – dijital imza ~ Görevler ters yazılmıştır.
+- Mutabakat protokolü – cüzdan adresi ~ Protokol blok eklemeyi, adres alıcıyı belirler.
+- Genel anahtar – nonce ~ Nonce blok üretiminde kullanılır.
+- Hafif düğüm – madenci düğüm ~ Bunlar düğüm türleridir.
+= Kim yaptı? İmza. Değişti mi? Hash.
+@q senaryo|3|PoW ve PoS|52
+Bir konsorsiyum, pahalı donanım yatırımı ve yüksek elektrik tüketimi istemiyor; blok üretenlerin sisteme varlık kilitlemesini kabul ediyor. Uygun protokol ve blok üreten aktör hangisidir?
+* Hisse kanıtı – onaylayıcı ~ Varlık kilitlenir ve blok üretene validator denir.
+- Çalışma kanıtı – madenci ~ Yüksek donanım ve enerji gerektirir.
+- Hisse kanıtı – hafif düğüm ~ Hafif düğüm blok üretmez.
+- Çalışma kanıtı – onaylayıcı ~ Onaylayıcı kavramı hisse kanıtına aittir.
+- Özetleme – süper düğüm ~ Özetleme bir mutabakat protokolü değildir.
+= PoS: varlık kilitle, onaylayıcı ol.
+@q yanlis|3|Merkeziyetsizlik|49
+Blok zinciri geleneksel veri tabanından ayıran özellikler hakkında hangisi yanlıştır?
+* Düğümler birbirine güvenir, mutabakat gerekmez ~ Hiçbir düğüm diğerine güvenmez; güven mutabakatla sağlanır.
+- Belli bir kurum tarafından yönetilmez ve saklanmaz ~ Doğrudur.
+- Veri birden çok düğümde kopya halinde saklanır ~ Doğrudur.
+- Eklenen bloklar üzerinde silme yapılamaz ~ Doğrudur.
+- Herkes yeni blok yaratım sürecine katılabilir ~ Herkese açık yapının özelliği olarak doğrudur.
+= Güvensiz taraflar arasında güveni mutabakat ve kriptografi kurar.
+@topic a14|1|Kripto varlıklar, cüzdanlar, ağ türleri ve saldırılar|53-65
+@t kripto|Coin|Kendi blok zinciri ve mutabakat mekanizması olan doğal (native) para birimi|53
+@t kripto|Token|Mevcut bir zincir üzerinde akıllı sözleşmeyle üretilen kripto varlık|54
+@t kripto|Utility (hizmet) token|Bir şirketin ürün veya hizmetine erişim, kullanım ya da indirim hakkı veren token|54
+@t kripto|Security (menkul kıymet) token|Yatırımcıdan fon toplamak için çıkarılan; söz hakkı veya pay sahipliği verebilen token|54
+@t kripto|NFT|Benzersiz dijital varlıkları ve sahipliğini temsil eden token|54
+@t kripto|RWA token|Gayrimenkul, emtia gibi fiziksel varlıkların zincir üzerindeki dijital karşılığı|54
+@t kripto|Governance (yönetişim) token|Sahibine bir platformun yönetiminde söz hakkı veren, DAO'larda kullanılan token|54
+@t kripto|Stablecoin|Değeri bir para birimine veya araca belirli oranda bağlanan kripto varlık|54
+@t kripto|Altcoin|Bitcoin dışındaki tüm kripto varlıklar|54
+@t zincir|Akıllı sözleşme|Koşullar gerçekleştiğinde dış müdahale olmadan çalışan blok zincir uygulaması|55
+@t zincir|Airdrop|Tanıtım amacıyla bedelsiz veya sembolik bedelle token dağıtılması|55
+@t zincir|ICO|Projeye fon sağlamak için yeni üretilen kripto varlığın satışa çıkarılması|56
+@t zincir|Köprü (bridge)|İki blok zinciri birbirine bağlayıp aralarında varlık transferi sağlayan uygulama|56
+@t zincir|Kâhin (oracle)|Blok zincire dış dünyadan veri sağlayan uygulama|56
+@t zincir|DEX|Alım satımın doğrudan zincir üzerinde ve akıllı sözleşmeyle yapıldığı merkeziyetsiz borsa|56
+@t cuzdan|Soğuk cüzdan|Özel anahtarı internet bağlantısı olmadan, genelde donanımda tutan yapı|58
+@t cuzdan|Sıcak cüzdan|Sürekli internete bağlı olabilen, işlem yapmaya hazır ama saldırıya açık uygulama|58
+@t cuzdan|Ilık cüzdan|Sıcak cüzdanın kolaylığını soğuk cüzdanın güvenliğiyle birleştiren, daha kontrollü cüzdan|58
+@t cuzdan|HD cüzdan|Tüm anahtar çiftlerini tek bir master anahtardan üreten ve tohum cümlesi kullanan cüzdan|59
+@t cuzdan|MPC cüzdanı|Tek özel anahtarın parçalara ayrılıp farklı kişilere dağıtıldığı cüzdan|59
+@t cuzdan|Çoklu imza (multisig) cüzdanı|Birden çok özel anahtarın bulunduğu, işlemi M imzadan N'sinin onayladığı cüzdan|59
+@t saldiri|%51 saldırısı|Düğümlerin çoğunluğu ele geçirilerek geçmiş blokların yeniden yazılması|64
+@t saldiri|Sybil saldırısı|Saldırganın farklı hesaplarla çok sayıda düğüme sahip olup blok yaratımını baltalaması|64
+@t saldiri|Eclipse saldırısı|Düğümlerin diğerlerinden habersiz bırakılarak mutabakatın bozulması|64
+@t saldiri|Timejack saldırısı|Düğümün saat bilgisinin manipüle edilerek geçerli blokları reddetmesinin sağlanması|64
+@t saldiri|Race saldırısı|Birbiriyle çelişen iki işlemin arka arkaya gönderilmesiyle satıcının aldatılması|64
+@t saldiri|Finney saldırısı|Saldırganın kendisi madenci olup ters işlemi içeren bloğu üreterek ilk işlemi geçersiz kılması|64
+@t saldiri|Routing saldırısı|İnternet servis sağlayıcı düzeyinde bazı düğümlerin geciktirilip ağın parçalanması|63
+@l
+# Coin ve token|53
+| | Coin | Token |
+| Zincir | Kendi zinciri | Mevcut zincir üzerinde |
+| Üretim | Zincirin doğal birimi | Akıllı sözleşme |
+| Sayı | Zincir başına bir | Sayısız |
+| Mutabakat | Kendi mekanizması | Altyapıdaki zincire güvenir |
+**Token türleri (s. 54):** hizmet (utility), menkul kıymet (security), NFT, RWA, yönetişim, stablecoin.
+# ICO ve airdrop|55
+**Airdrop** pazarlama amaçlı bedelsiz dağıtımdır. **ICO** fon toplar; IPO'ya benzer ama **pay sahipliği hakkı vermeyebilir**. İkisi de dolandırıcılık için kullanılabilir.
+# Borsalar: CEX ve DEX|56
+| | Merkezi (CEX) | Merkeziyetsiz (DEX) |
+| Zincirle temas | Zincir **dışı** çalışır, hızlı | Her işlem zincirde, yavaş |
+| Düzenleme | Var, daha güvenilir | Yok, daha riskli |
+| Hedef olma | Siber saldırı hedefi | Sığ piyasa riski |
+# Cüzdanlar|57
+**Cüzdan kripto varlığı değil, özel anahtarı tutar**; varlık daima zincirdedir. Uzun süreli ve kurumsal saklama için **soğuk cüzdan** uygundur; harcamak için sıcak cüzdana yine ihtiyaç duyulur.
+| MPC | Multisig |
+| **Tek** anahtar parçalanır | **Birden çok** anahtar vardır |
+| Belli sayıda parça yeter | M imzadan N'si yeter (M>N) |
+> Kurumun tüm kripto varlığını tek çalışana bırakmaması için MPC veya multisig tercih edilir.
+# Ağ türleri|60
+**Herkese açık:** izin yok, gerçek merkeziyetsizlik, düşük performans. **Özel:** işletici izni. **Hibrit:** izinle katılım, kısmen açık; **%51 atağı yapılamaz**. **Konsorsiyum:** hibritin çok kurumlu işletileni.
+# Sınırlar ve proje seçimi|62
+Sınırlar: yüksek maliyet, yavaşlık, hata riski, müsriflik. Uygun proje: **çok taraf + güvensizlik + merkezi kurumdan kurtulma + yüksek bütünlük ihtiyacı** (s. 62-63).
+# Saldırılar|64
+! Ağın kendisine yönelik olanlar: %51 ve Eclipse. Race ve Finney altyapıyı değil **işlem tarafını** aldatır; satıcı, gönderimin bloğa yazıldığını kontrol ederse korunur.
+**Denetim (s. 65):** önce kapsam ve hedef; ardından mimari, erişim, akıllı sözleşme, anahtar yönetimi, köprü/kâhin güvenilirliği, sızma testi.
+@s
+D|Cüzdanlar|Cüzdanlar kripto varlığın kendisini değil, ona erişen özel anahtarı tutar.|Varlık daima blok zincir üzerindedir.|57
+Y|Coin ve token|Yeni bir token üretmek için yeni bir blok zincir ağı kurmak gerekir.|Bu coin için geçerlidir; token mevcut zincirde akıllı sözleşmeyle üretilir.|54
+Y|ICO|ICO'ya katılan yatırımcı, ihraç eden şirkette mutlaka pay sahibi olur.|IPO'ya benzese de pay sahipliği hakkı vermeyebilir.|56
+D|CEX ve DEX|Merkezi borsalar, yavaşlık yarattığı için her alım satımda blok zincirle iletişime geçmez.|Zincir dışı çalışır ve kendi listelerini tutarlar.|57
+Y|MPC ve multisig|Multisig protokolünde tek bir özel anahtar parçalara bölünür.|Anahtarı bölen MPC'dir; multisig'de birden çok anahtar vardır.|59
+D|Ağ türleri|Hibrit blok zincirlerde katılım izne bağlı olduğundan %51 atağı yapılamaz.|Özel zincirlerin de bu saldırıya bağışıklığı vardır.|60
+Y|Ağ türleri|Herkese açık ağların en önemli avantajı yüksek işlem performansıdır.|Performans düşüklüğü dezavantajdır; avantaj gerçek merkeziyetsizliktir.|60
+D|Cüzdanlar|Soğuk cüzdanın en önemli güvenlik riski kaybolması veya çalınmasıdır.|İnternet bazlı saldırılara ise bağışıktır.|58
+Y|Saldırılar|Race saldırısı, blok zincirin mutabakat altyapısını hedef alır.|Altyapıyı değil işlem tarafını hedefler; altyapıya yönelik olan Eclipse'tir.|64
+D|Akıllı sözleşme|Akıllı sözleşmeler ilk kez Ethereum ile ortaya çıkmıştır.|Kod zincire yüklenir ve koşullar oluşunca otonom çalışır.|55
+D|Blok zincir proje seçimi|Tarafların birbirine güvenmemesi, blok zincire uygun proje özelliklerindendir.|Birden çok taraf ve yüksek bütünlük ihtiyacı da aranır.|63
+@q senaryo|4|MPC ve multisig|59
+Bir portföy şirketi, kripto varlık harcamalarında tek bir çalışanın yetkili olmasını istemiyor. Tek özel anahtarın parçalanıp beş kişiye dağıtılmasını ve üç parçanın birleşmesinin yeterli olmasını planlıyor. Hangi yöntem tarif edilmektedir?
+* MPC ~ Tek anahtar parçalanır; belli sayıda parçanın birleşmesi yeterlidir.
+- Multisig ~ Bir anahtar bölünmez, birden çok anahtar bulunur.
+- HD cüzdan ~ Anahtar çiftlerini master anahtardan üretir.
+- Ilık cüzdan ~ Güvenliği artırılmış sıcak cüzdandır.
+- Kâğıt cüzdan ~ Anahtarın kâğıda basılı halidir.
+= Tek anahtar bölünüyorsa MPC, birden çok anahtar varsa multisig.
+@q senaryo|4|Saldırılar|64
+Bir satıcı, alıcının yaptığı gönderimi ağda görür görmez ürünü teslim ediyor. Kendisi de madenci olan alıcı, gönderimle çelişen işlemi içeren bloğu üretip ilk gönderimi geçersiz kılıyor. Bu hangi saldırıdır?
+* Finney saldırısı ~ Race'e benzer; farkı saldırganın madenci olup bloğu kendisinin üretmesidir.
+- Race saldırısı ~ Çelişen iki işlem gönderilir ama saldırganın madenci olması gerekmez.
+- Sybil saldırısı ~ Çok sayıda sahte düğüm kullanılır.
+- Eclipse saldırısı ~ Düğümler ağdan yalıtılır.
+- Timejack saldırısı ~ Saat bilgisi manipüle edilir.
+= Çelişen işlem + saldırgan madenci = Finney.
+@q karsilastirma|3|Coin ve token|54
+Bir şirket, müşterilerine kendi platformunda indirim ve kullanım hakkı veren bir kripto varlığı mevcut Ethereum zincirinde akıllı sözleşmeyle çıkarıyor. Bu varlık nedir?
+* Utility token ~ Ürün/hizmete erişim ve indirim hakkı verir.
+- Coin ~ Kendi zincirinin doğal birimi olmalıydı.
+- Security token ~ Fon toplama ve pay hakkıyla ilgilidir.
+- Governance token ~ Yönetimde söz hakkı verir.
+- NFT ~ Benzersiz bir varlığı temsil eder.
+= Hizmet hakkı veren token utility'dir.
+@q denetim|4|Blok zincir denetimi|65
+Bir sigorta şirketinin akıllı sözleşmesi, hava durumu verisine göre otomatik tazminat ödüyor. Veri tek bir dış kaynaktan geliyor. Denetçinin öncelikle incelemesi gereken bileşen hangisidir?
+* Kâhin uygulamasının güvenilirliği ~ Oracle bozulursa sözleşme yanlış çalışır; üçüncü taraf güvenilirliği denetim konusudur.
+- Köprü uygulamasının transfer hızı ~ Senaryoda iki zincir arası transfer yoktur.
+- Madencilerin elektrik tüketimi ~ Ödeme doğruluğunu etkilemez.
+- Tokenın borsadaki likiditesi ~ Denetim kapsamındaki asıl risk değildir.
+- Cüzdanın kâğıda basılıp basılmadığı ~ Sözleşmeye giren veriyi etkilemez.
+= Akıllı sözleşme, beslendiği veri kadar güvenilirdir.

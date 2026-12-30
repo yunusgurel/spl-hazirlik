@@ -1,0 +1,193 @@
+@in g1
+@q karsilastirma|3|Temel özellikler|1
+I. Müşteri listesi yetkisiz kişiye gidiyor. II. Hesap bakiyesi izinsiz değiştiriliyor. III. Saldırı nedeniyle site açılmıyor. Zarar gören özellikler nedir?
+* Gizlilik – bütünlük – erişilebilirlik ~ Görme, değiştirme, ulaşamama.
+- Bütünlük – gizlilik – erişilebilirlik ~ I ve II yer değiştirmiştir.
+- Gizlilik – erişilebilirlik – bütünlük ~ II değiştirme, III kesintidir.
+- Erişilebilirlik – bütünlük – gizlilik ~ I ve III uyuşmaz.
+- Bütünlük – bütünlük – gizlilik ~ I sızıntı, III kesintidir.
+= Gördü, değiştirdi, ulaşamadı.
+@q denetim|3|Yönetim sorumluluğu|3
+Bir ihlal sonrası genel müdür "Bilgi güvenliğinden yalnız bilgi işlem sorumludur" diyor. Doğru değerlendirme nedir?
+* Nihai sorumluluk üst yönetimdedir ~ Bilgi işlem uygular, yönetim hesap verir.
+- Bilgi işlem müdürü tek sorumludur ~ Sorumluluk en üsttedir.
+- Sorumluluk yalnız ihlali yapan çalışandadır ~ Yönetim sorumluluğu sürer.
+- Politika yazılmışsa kimse sorumlu değildir ~ Politika sorumluluğu kaldırmaz.
+- Sorumluluk dış denetçiye geçer ~ Denetçi yönetimin yerine geçmez.
+= Görev devredilir, nihai sorumluluk üst yönetimde kalır.
+@in g2
+@q denetim|4|Risk işleme|5
+Mevzuatın zorunlu tuttuğu bir kontrolün maliyeti, önleyeceği zarardan yüksek. Yönetim "Riski kabul edelim" diyor. Doğru yanıt nedir?
+* Kontrol yine de uygulanır ~ Yasal zorunluluk maliyet hesabından önce gelir.
+- Maliyet yüksekse risk kabul edilebilir ~ Zorunlu kontrolde bu gerekçe yetmez.
+- Sigorta yaptırılırsa kontrol gerekmez ~ Sigorta yükümlülüğü kaldırmaz.
+- Kontrol ancak zarar yaşanırsa uygulanır ~ Kontrol önceden gerekir.
+- Riskin kaydını silmek yeterlidir ~ Risk ortadan kalkmaz.
+= Mevzuat zorunlu dediyse maliyet bahane olmaz.
+@q karsilastirma|3|Sızma testi türleri|6
+Testçiye I. firmada hiçbir bilgi verilmiyor, II. firmada sistemlerle ilgili tüm bilgi veriliyor. Test türleri nedir?
+* Siyah kutu – beyaz kutu ~ Hiç bilgi ve tam bilgi.
+- Beyaz kutu – siyah kutu ~ Eşleşme terstir.
+- Gri kutu – beyaz kutu ~ I'de kısmi bilgi bile yoktur.
+- Siyah kutu – gri kutu ~ II'de bilgi tamdır.
+- Gri kutu – gri kutu ~ İkisi de kısmi değildir.
+= Siyah: bilmiyor. Beyaz: her şeyi biliyor.
+@in g3
+@q denetim|3|Varlık sahipliği|12
+Varlık sahibi günlük bakımı bir teknisyene devretmiş. Yedekler alınmayınca "Sorumluluk artık teknisyende" diyor. Doğru değerlendirme nedir?
+* Varlık sahibinin sorumluluğu sürer ~ İşi devretmek sorumluluğu azaltmaz.
+- Sorumluluk bütünüyle teknisyene geçmiştir ~ Yalnız günlük iş devredilir.
+- Sorumluluk varlığın etiketine bağlıdır ~ Etiket sahipliği değiştirmez.
+- Yedek alınmadıysa varlık envanterden çıkar ~ Sonuç bu değildir.
+- Kurumda geliştirilen yazılımda sahip olmaz ~ Yazılım da varlıktır.
+= İş devredilir, sahiplik kalır.
+@in g4
+@q senaryo|3|Kart kaybı|21
+Sistem odası elektronik kartla açılıyor. Bir çalışan kartını kaybediyor. En uygun ilk işlem hangisidir?
+* Kartı sistemden devre dışı bırakmak ~ Elektronik kartın üstünlüğü budur.
+- Kapının kilidini tamamen değiştirmek ~ Mekanik anahtarda gerekebilir.
+- Bütün çalışanların kartlarını toplamak ~ Gereksizdir.
+- Kapıyı bir hafta kapalı tutmak ~ İş sürekliliğini bozar.
+- Giriş kayıtlarını silmek ~ Kayıtlar inceleme için gerekir.
+= Kart kaybolursa kartı kapat, kilidi değil.
+@in g5
+@q denetim|4|Sistem odası|25
+Sistem odasında nem %50; tek enerji hattı ve UPS var; güç ve haberleşme kabloları aynı kanalda. Uygunsuzluklar nelerdir?
+* Tek enerji hattı ve ortak kablo kanalı ~ En az iki kaynak gerekir; kablolar ayrılır.
+- Nem oranı ve UPS'in bulunması ~ İkisi de uygundur.
+- Yalnızca nem oranının %50 olması ~ Önerilen değer budur.
+- Yalnızca kabloların aynı kanaldan geçmesi ~ Tek enerji hattı da sorundur.
+- UPS'in bulunması ve kabloların ayrılmaması ~ UPS uygunsuzluk değildir.
+= İki enerji kaynağı, ayrı kablolar, %50 nem.
+@in g6
+@q karsilastirma|3|Topolojiler|33
+I. Merkezdeki cihaz bozulunca herkesin bağlantısı kesiliyor. II. Yalnız "andıç" sırası gelen cihaz veri gönderiyor. Topolojiler nedir?
+* Yıldız – halka ~ Merkeze bağımlılık ve andıçlı iletim.
+- Halka – yıldız ~ Eşleşme terstir.
+- Örgü – ağaç ~ Örgü tek noktaya bağlı değildir.
+- Ağaç – örgü ~ Andıç bu yapılarda anlatılmaz.
+- Örgü – yıldız ~ I ve II uyuşmaz.
+= Merkez: yıldız. Andıç: halka.
+@in g7
+@q karsilastirma|3|TCP ve UDP|47
+Ödeme kaydının eksiksiz ve sıralı ulaşması isteniyor. Hangi protokol ve neden uygundur?
+* TCP; bağlantı kurar ve sıralı iletir ~ Üç yollu el sıkışma ve güvenilir iletim.
+- UDP; her paketin sırasını garanti eder ~ UDP bunu garanti etmez.
+- UDP; önce üç yollu el sıkışma yapar ~ El sıkışma TCP'dedir.
+- TCP; bağlantı kurmadan en hızlı gönderimi yapar ~ Bağlantısız olan UDP'dir.
+- Telnet; aktarılan veriyi şifreler ~ Telnet güvenli değildir.
+= Eksiksiz ve sıralı: TCP.
+@q karsilastirma|3|Portlar|43
+Güvenlik duvarında HTTPS ve SSH'ye izin verilip HTTP kapatılacak. Hangi portlar açık kalır?
+* 443 ve 22 ~ HTTPS 443, SSH 22.
+- 80 ve 23 ~ HTTP ve Telnet portlarıdır.
+- 443 ve 23 ~ 23 Telnet'tir.
+- 80 ve 22 ~ 80 HTTP'dir.
+- 443 ve 80 ~ HTTP kapatılacaktır.
+= HTTPS 443, SSH 22; HTTP 80, Telnet 23.
+@in g8
+@q senaryo|3|Ağ cihazları|56
+Şirket, bir bölümdeki broadcast trafiğinin diğer bölüme geçmesini istemiyor. Hangi cihaz bu ayrımı sağlar?
+* Yönlendirici ~ Broadcast trafiğini portları arasında engeller.
+- Hub ~ Gelen sinyali bütün portlara gönderir.
+- Tekrarlayıcı ~ Yalnızca sinyali güçlendirir.
+- Kablosuz erişim noktası ~ İstemcileri ağa bağlar.
+- Bluetooth alıcısı ~ Kişisel alan ağı içindir.
+= Broadcast'i yönlendirici durdurur.
+@in g9
+@q karsilastirma|3|Keşif türleri|64
+Saldırgan önce hedefi arama motorunda inceliyor, ardından hedefin sunucusunda açık port tarıyor. Keşif türleri nedir?
+* Pasif – aktif ~ İkincisinde hedefle doğrudan temas vardır.
+- Aktif – pasif ~ Eşleşme terstir.
+- Pasif – pasif ~ Port taraması hedefe temas eder.
+- Aktif – aktif ~ Arama motoru hedefe temas etmez.
+- Silahlanma – teslimat ~ Bunlar sonraki aşamalardır.
+= Temas yok pasif, temas var aktif.
+@in g10
+@q karsilastirma|3|Sosyal mühendislik|68
+I. Kart sahibi çalışanın arkasından içeri giriliyor. II. "Bütün birimler parolasını verdi" denilerek ikna ediliyor. Yöntemler nedir?
+* Yancı geçiş – sosyal kanıt ~ Peşinden girme ve çoğunluk baskısı.
+- Balina avcılığı – kıtlık ~ I yöneticiye yazılan e-posta değildir.
+- Savaş tebeşiri – otorite ~ I kablosuz ağ işareti değildir.
+- Çöplük dalışı – sosyal kanıt ~ I atık araştırması değildir.
+- Yancı geçiş – SQL enjeksiyonu ~ II veritabanı saldırısı değildir.
+= Peşinden girmek yancı geçiş, "herkes yaptı" sosyal kanıt.
+@in g11
+@q denetim|4|Savunma çeşitliliği|79
+Şirket arka arkaya aynı marka ve sürümde iki güvenlik duvarı kurmuş; "çeşitlilik sağladık" diyor. Doğru değerlendirme nedir?
+* Derinlik var, çeşitlilik yok ~ Aynı açık iki cihazı da etkileyebilir.
+- Çeşitlilik var, derinlik yok ~ İki katman derinliktir; ürünler aynıdır.
+- İki özellik de sağlanmıştır ~ Ürün farklılığı yoktur.
+- İki özellik de sağlanmamıştır ~ Art arda iki katman vardır.
+- Sıfır güven modeli tamamlanmıştır ~ Kullanıcı ve cihaz doğrulaması anlatılmamıştır.
+= İki aynı cihaz derinlik verir, çeşitlilik vermez.
+@in g12
+@q karsilastirma|3|IDS ve IPS|82
+I. sistem şüpheli trafiği yalnız bildiriyor. II. sistem aynı trafiği kesiyor. Sistemler nedir?
+* IDS – IPS ~ Tespit ve tespit artı engelleme.
+- IPS – IDS ~ Eşleşme terstir.
+- VPN – NAC ~ I şifreli tünel, II cihaz denetimi değildir.
+- NAC – IDS ~ I cihaz uygunluğunu incelemiyor.
+- UTM – VPN ~ II trafiği kesiyor, tünel kurmuyor.
+= D: detect (bildir), P: prevent (engelle).
+@in g13
+@q senaryo|3|Biyometri|92
+Yetkili çalışan parmak izini doğru okuttuğu halde sık sık reddediliyor. Hangi oran yüksektir?
+* FRR (yanlış ret oranı) ~ Yetkili kişi reddediliyor.
+- FAR (yanlış kabul oranı) ~ Yetkisizin kabulüdür.
+- CER (kesişen hata oranı) ~ İki oranın eşitlendiği noktadır.
+- SSO (tek oturum açma) ~ Biyometrik hata oranı değildir.
+- DAC (isteğe bağlı erişim) ~ Erişim kontrol türüdür.
+= Doğru kişi reddedildi: FRR.
+@in g14
+@q senaryo|3|MAC|93
+Belgeler gizlilik derecesiyle etiketli; dosyayı oluşturan kişi bile erişim yetkisini başkasına veremiyor. Hangi erişim modeli kullanılıyor?
+* Zorunlu erişim kontrolü (MAC) ~ Kullanıcı yetkiyi aktaramaz.
+- İsteğe bağlı erişim kontrolü (DAC) ~ Nesne sahibi yetki verebilir.
+- Tek oturum açma (SSO) ~ Kimlik doğrulama kolaylığıdır.
+- Ortak kullanıcı hesabı kullanımı ~ Hesap verebilirliği zayıflatır.
+- Çok faktörlü kimlik doğrulama ~ Yetki modeli değildir.
+= Sahibi bile veremiyorsa MAC.
+@in g15
+@q denetim|3|İz kaydı|99
+Sistem yalnız başarılı girişleri kaydediyor; kayıt dosyası yönetici tarafından iz bırakmadan değiştirilebiliyor. Eksikler nedir?
+* Başarısız denemeler ve kayıt bütünlüğü ~ İkisi de incelemeyi zayıflatır.
+- Yalnızca başarısız girişlerin kaydedilmemesi ~ Değiştirilebilirlik de sorundur.
+- Yalnızca kayıt dosyasının değiştirilebilmesi ~ Yetkisiz denemeler de tutulmalıdır.
+- Başarılı girişlerin de kaydedilmesi ~ Bunların kaydı doğrudur.
+- Kayıt dosyasının bulunması ~ İz kaydı gereklidir.
+= Başarısızı da yaz, kaydı değiştirilemez kıl.
+@in g16
+@q senaryo|3|Asimetrik|103
+Ali, Ayşe'ye yalnız Ayşe'nin açabileceği şifreli bir mesaj gönderecek. Asimetrik yöntemde hangi anahtarı kullanır?
+* Ayşe'nin açık anahtarını ~ Yalnız Ayşe'nin gizli anahtarı çözer.
+- Ayşe'nin gizli anahtarını ~ Gizli anahtar paylaşılmaz.
+- Ali'nin açık anahtarını ~ Bunu Ali'nin gizli anahtarı çözer.
+- Ali'nin gizli anahtarını ~ Herkes açık anahtarla çözebilir.
+- Dosyanın özet değerini ~ Özet, şifreleme anahtarı değildir.
+= Gizlilik için alıcının açık anahtarı.
+@q karsilastirma|3|PKI rolleri|106
+Sertifika isteyen kişinin kimliğini doğrulayan ve sertifikayı üreten taraflar sırasıyla kimdir?
+* RA – CA ~ Kayıt otoritesi doğrular, sertifika otoritesi üretir.
+- CA – RA ~ Eşleşme terstir.
+- Son kullanıcı – CA ~ Kullanıcı kendini doğrulamaz.
+- RA – son kullanıcı ~ Sertifikayı CA üretir.
+- CA – son kullanıcı ~ İki rol de yanlıştır.
+= R: register (doğrula), C: certificate (üret).
+@in g17
+@q karsilastirma|3|Renkli takımlar|111
+I. takım tatbikatta tarafsız hakemlik yapıyor. II. takım saldıran ve savunan ekiplerle birlikte çalışıp bilgi paylaşımını sağlıyor. Takımlar nedir?
+* Beyaz – mor ~ Hakem ve iki ekibi birleştiren takım.
+- Mor – beyaz ~ Eşleşme terstir.
+- Kırmızı – mavi ~ Bunlar saldıran ve savunandır.
+- Beyaz – yeşil ~ Yeşil, sarı ile mavi arasında eğitim köprüsüdür.
+- Sarı – mor ~ Hakem beyaz takımdır.
+= Beyaz hakem, mor köprü.
+@q siralama|3|Üçüncü taraf erişimi|109
+Yeni tedarikçiye sistem erişimi verilecek. Uygun sıra hangisidir?
+* Gereksinimleri belirle → sözleşmeye yaz → erişim ver → izle → kapat ~ Önce kural, sonra erişim.
+- Erişim ver → izle → gereksinimleri belirle → sözleşme yap → kapat ~ Gereksinim erişimden önce gelir.
+- Sözleşme yap → erişim ver → kapat → gereksinimleri belirle → izle ~ Gereksinim geç kalmıştır.
+- Gereksinimleri belirle → erişim ver → kapat → sözleşme yap → izle ~ Sözleşme erişimden önce olmalıdır.
+- Erişim ver → sözleşme yap → gereksinimleri belirle → izle → kapat ~ İlk adım yanlıştır.
+= Önce şart, sonra kapı.

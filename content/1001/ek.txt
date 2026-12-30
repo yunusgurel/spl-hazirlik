@@ -1,0 +1,232 @@
+@in m1
+@q senaryo|3|İhraççı|2
+Aşağıdaki girişimlerden hangisi, tüzel kişiliği olmamasına rağmen SPKn anlamında ihraççı sayılabilir?
+* Yatırım fonu ~ Tanımın tek istisnasıdır.
+- Donatma iştiraki ~ Tüzel kişiliği yoktur, istisnaya da girmez.
+- Adi ortaklık ~ Tüzel kişiliği yoktur.
+- Esnaf işletmesi ~ Tüzel kişi değildir.
+- Miras ortaklığı ~ Tüzel kişiliği yoktur.
+= Tüzel kişilik şartının istisnası yatırım fonudur.
+@q senaryo|3|Kanun'un istisnaları|7
+Halka açılmayı planlamayan bir bankanın pay sahibi sayısı 900'e çıkıyor. SPKn bakımından sonuç nedir?
+* Yalnız bu nedenle halka açık sayılmaz ~ Ortak sayısına ilişkin hüküm bankalara uygulanmaz.
+- Payları kendiliğinden halka arz olunmuş sayılır ve borsaya başvurur ~ Bu, diğer anonim ortaklıklar içindir.
+- İki yıl içinde ortak sayısını beş yüzün altına indirmek zorundadır ~ Böyle bir yükümlülük yoktur.
+- Faaliyet izni Kurulca iptal edilir ~ Ortak sayısı iptal nedeni değildir.
+- SPKn'nun hiçbir hükmü bankaya uygulanmaz ~ Muafiyet yalnız ortak sayısı hükümleri içindir.
+= 500 ortak kuralında banka istisnadır.
+@in m2
+@q senaryo|3|Kaydi sistem|11
+İki kişi, kayden izlenen bir payın sahibinin kim olduğu konusunda anlaşamıyor. MKK kayıtlarının niteliği nasıl değerlendirilir?
+* Kural olarak açıklayıcıdır ~ Kitaba göre kurucu nitelik benimsenmemiştir.
+- Her durumda kurucudur; hak yalnız kayıtla doğar ~ Kural bunun tersidir.
+- Hiçbir hukuki değeri yoktur ~ Kaydi sistemde kayıt esastır.
+- Yalnız senet basılırsa geçerli olur ~ Haklar ayrıca senede bağlanmaz.
+- Kamu tüzel kişisi tuttuğu için kesindir ~ MKK özel hukuk tüzel kişisidir.
+= MKK kaydı kural olarak açıklar, kurmaz.
+@in m3
+@q senaryo|3|Tazminat|18
+Yatırımcı yalnızca izahname özetini okuyup zarar ediyor. Özet, izahnamenin diğer bölümleriyle birlikte okunduğunda doğru ve tutarlıdır. Sonuç nedir?
+* Yalnız özete dayanarak sorumluluk doğmaz ~ Özet diğer bölümlerle birlikte değerlendirilir.
+- İhraççı zararı her durumda ödemek zorundadır ~ Özet için aranan koşul gerçekleşmemiştir.
+- Kurul, izahnameyi onayladığı için zararı karşılar ~ Onay tekeffül değildir.
+- İzahname kendiliğinden geçersiz olur ~ Böyle bir sonuç yoktur.
+- Yatırımcı iki iş günü içinde satışı iptal ettirebilir ~ Bu hak izahname değişikliğine ilişkindir.
+= Özet tek başına değil, bütünle birlikte okunur.
+@q senaryo|3|Nominal değer|20
+Şirketin payı borsada 0,80 TL, nominal değeri 1 TL. Şirket 0,85 TL'den pay ihraç etmek istiyor. Hangisi doğrudur?
+* Kurul izin verirse mümkündür ~ Piyasa fiyatı nominalin altındadır.
+- Hiçbir koşulda nominalin altında ihraç yapılamaz ~ Kurul izin verebilir.
+- Yönetim kurulunun kendi kararı tek başına yeterlidir ~ Kurul izni gerekir.
+- Yalnız yatırım fonları böyle ihraç yapabilir ~ Kural ortaklık payları içindir.
+- Önce ortak sayısının beş yüzü aşması beklenir ~ İlgisi yoktur.
+= Fiyat nominalin altındaysa Kurul izniyle düşük fiyattan ihraç olabilir.
+@in m4
+@q senaryo|3|Kâr payı avansı|24
+Bir halka açık ortaklığın önceki yıl dönem kârı 80 milyon TL'dir. Bu yıl toplam en çok ne kadar kâr payı avansı verebilir?
+* 40 milyon TL ~ Bir önceki yıl kârının yarısı aşılamaz.
+- 80 milyon TL ~ Kârın tamamı dağıtılamaz.
+- 20 milyon TL ~ Sınır dörtte bir değildir.
+- 60 milyon TL ~ Yarıyı aşar.
+- Sınır yoktur ~ Toplam avansın sınırı vardır.
+= Avans ≤ önceki yıl kârının yarısı.
+@q denetim|4|Halka açık ortaklık|22
+Ortak sayısı 1 Mart 2024'te 520'ye çıkan bir şirket, 1 Mart 2025'te hâlâ borsaya başvurmamıştır. Denetçi ne söylemelidir?
+* Azami süre henüz dolmamıştır ~ Başvuru için en geç iki yıl vardır.
+- Bir yıllık süre aşılmıştır ~ Süre bir yıl değildir.
+- Halka arz yapılmadığı için şirket kapalıdır ~ 500 ortak aşılınca paylar halka arz olunmuş sayılır.
+- Şirket payları kendiliğinden borsada işlem görür ~ Başvuru gerekir.
+- Başvuru yalnız ortakların isteğine bağlıdır ~ Zorunluluk vardır.
+= 500'ü aş → iki yıl içinde borsaya başvur.
+@in m5
+@q karsilastirma|3|Ayrılma ve çıkarma|28
+I. Birleşmeye karşı oy veren küçük ortak payını şirkete satmak istiyor. II. Hâkim ortak küçük ortakları şirketten uzaklaştırıyor. Haklar sırasıyla hangileridir?
+* Ayrılma – ortaklıktan çıkarma ~ Birincisi muhalifin, ikincisi hâkim ortağın hakkıdır.
+- Ortaklıktan çıkarma – ayrılma ~ Eşleşme terstir.
+- Satma – zorunlu teklif ~ İki durum da bu değildir.
+- Zorunlu teklif – ayrılma ~ Yönetim kontrolü devri anlatılmıyor.
+- Yeni pay alma – satma ~ Sermaye artırımı yoktur.
+= Azınlık ayrılır, hâkim ortak çıkarır.
+@q senaryo|3|Pay alım teklifi|27
+Yönetim kontrolü 5 Mayıs'ta el değiştirip aynı gün açıklanıyor. Can 3 Mayıs'ta, Ece 9 Mayıs'ta pay almıştır. Zorunlu teklif kime yöneliktir?
+* Yalnız Can'a ~ Açıklama tarihinde pay sahibidir.
+- Yalnız Ece'ye ~ Payı sonradan almıştır.
+- İkisine de ~ Sonradan alanlar kapsamda değildir.
+- Hiçbirine; teklif gönüllüdür ~ Kontrol devri zorunlu teklif doğurur.
+- Yalnız hâkim ortağa ~ Teklifi yapan taraftır.
+= Ölçü: kontrolün açıklandığı gün pay sahibi olmak.
+@in m6
+@q denetim|4|İzin iptali|35
+Bir kurum iznini aldıktan sonra 26 aydır hiç faaliyette bulunmamış. Başka bir kurumun ise tüm izinleri 5 ay önce iptal edilmiş ama unvanı aynı. Değerlendirme nedir?
+* İki kurumda da sorun vardır ~ İki yıl faaliyetsizlik iptal nedenidir; unvan üç ayda değişmelidir.
+- Yalnız ilk kurumda sorun vardır ~ İkincisi üç aylık süreyi aşmıştır.
+- Yalnız ikinci kurumda sorun vardır ~ İlki iki yılı aşmıştır.
+- İkisinde de süre henüz dolmamıştır ~ 24 ay ve 3 ay aşılmıştır.
+- Unvan değişikliği yalnızca iflasta gerekir ~ Tüm izinlerin iptalinde de gerekir.
+= Faaliyetsizlik 2 yıl, unvan 3 ay.
+@in m7
+@q senaryo|3|Merkezi takas|43
+Bir girişim merkezi takas kuruluşu kurup çalıştırmak istiyor. İzinleri sırasıyla kimden alır?
+* Kuruluş Bakandan, faaliyet Kuruldan ~ İki izin farklı mercilerdedir.
+- Kuruluş Kuruldan, faaliyet Bakandan ~ Eşleşme terstir.
+- İkisi de Bakandan ~ Faaliyete geçiş iznini Kurul verir.
+- İkisi de borsadan ~ Borsa izin mercii değildir.
+- İkisi de TSPB'den ~ TSPB öz düzenleyici meslek kuruluşudur.
+= Kur: Bakan. Çalıştır: Kurul.
+@q denetim|4|Fon malvarlığı|41
+Portföy yönetim şirketi, bankaya olan kendi borcunu fonun bankadaki alacağıyla kapatıyor. Doğru bulgu hangisidir?
+* Fon malvarlığının ayrılığı ihlal edilmiştir ~ Şirket borcu ile fon alacağı mahsup edilemez.
+- İşlem fonun kurucusu olduğu için geçerlidir ~ Kuruculuk bu yetkiyi vermez.
+- Fonun getirisi arttıysa sorun yoktur ~ Ayrılık getiriden bağımsızdır.
+- Bankanın yazılı onayı işlemi uygun yapar ~ Fonun korunması onayla kalkmaz.
+- Yalnızca mahsup tutarı yıl sonunda açıklanmalıdır ~ Mahsubun kendisi yasaktır.
+= Fonun parası, şirketin borcunu ödemez.
+@in m8
+@q senaryo|3|Tedrici tasfiye|50
+Tedrici tasfiyedeki aracı kurumun vergi borcu, personel borcu ve müşterilere ait alacak borcu var. Önce hangisi ödenir?
+* Müşteri alacakları ~ Tasfiyede öncelik müşterilerdedir.
+- Vergi borçları ~ Kamu alacağı önce gelmez.
+- Personel alacakları ~ İlk sırada değildir.
+- Hâkim ortağın alacağı ~ Öncelikli değildir.
+- Hepsi eşit oranda ~ Müşterilere öncelik tanınır.
+= Tedrici tasfiyede önce müşteri.
+@q karsilastirma|4|Denetime engel|62
+A yöneticisi istenen belgeyi vermiyor; B yöneticisi denetim ekibinin çalışmasını engelliyor. Öngörülen hapis cezaları sırasıyla nedir?
+* 1-3 yıl – 6 ay-2 yıl ~ Belge vermeme daha ağır düzenlenmiştir.
+- 6 ay-2 yıl – 1-3 yıl ~ Eşleşme terstir.
+- 1-3 yıl – 1-3 yıl ~ Cezalar aynı değildir.
+- 6 ay-2 yıl – 6 ay-2 yıl ~ Cezalar aynı değildir.
+- Yalnız idari para cezası ~ İkisi de suç olarak düzenlenmiştir.
+= Belge vermeme 1-3 yıl, engelleme 6 ay-2 yıl.
+@in m9
+@q karsilastirma|4|Pay eşikleri|70
+I. Tek yatırımcının doğrudan payı %5'e ulaşıyor. II. Birlikte hareket edenlerin payı %10'a ulaşıyor. Açıklamayı sırasıyla kim yapar?
+* MKK – ilgili kişiler ~ Doğrudan sahiplikte MKK, birlikte hareket halinde kişiler yapar.
+- İlgili kişiler – MKK ~ Eşleşme terstir.
+- MKK – MKK ~ Birlikte hareketi MKK açıklamaz.
+- İhraççı – Borsa ~ Bu durumlarda yükümlü değillerdir.
+- Kurul – Kurul ~ Kurul bu açıklamayı yapmaz.
+= Tek ve doğrudan: MKK. Dolaylı/birlikte: kişinin kendisi.
+@q denetim|3|Erişenler listesi|68
+İçsel bilgiye erişen yeni çalışan pazartesi işe başlıyor, listeye ertesi haftanın pazartesisi ekleniyor. Arada resmî tatil yok. Sonuç nedir?
+* İki iş günlük güncelleme süresi aşılmıştır ~ Değişiklik en geç iki iş gününde işlenir.
+- Liste yılda bir güncellendiği için uygundur ~ Böyle bir süre yoktur.
+- Beş iş günü içinde kaldığı için uygundur ~ Süre iki iş günüdür.
+- Yeni çalışanların listeye eklenmesi gerekmez ~ Bilgiye erişen herkes listelenir.
+- Listeyi Borsa güncelleyeceği için şirket sorumsuzdur ~ Bildirim şirketin işidir; liste MKK'dadır.
+= Erişenler listesi: 2 iş günü.
+@in m10
+@q senaryo|3|Azlık|82
+Sermayenin %7'sine sahip pay sahipleri azlık haklarını kullanmak istiyor. Hangi şirkette kullanabilirler?
+* Yalnız halka açık şirkette ~ Orada oran en az %5'tir.
+- Yalnız halka açık olmayan anonim şirkette ~ Orada %10 gerekir.
+- İki tür şirkette de ~ Kapalı şirkette %7 yetmez.
+- Hiçbir şirkette ~ Halka açıkta yeterlidir.
+- Yalnız borsa dışındaki bankalarda ~ Ölçüt bu değildir.
+= Azlık: halka açık %5, diğer A.Ş. %10.
+@in m11
+@q senaryo|3|Bağımsız üye|107
+Yönetim kurulu 7 kişidir. Zorunlu ilkelere tabi ortaklıkta en az kaç bağımsız üye gerekir?
+* 3 ~ 7/3 = 2,33; küsurat 3'e yükseltilir.
+- 2 ~ Küsurat aşağı yuvarlanmaz.
+- 1 ~ Alt sınır her durumda ikidir.
+- 4 ~ Üçte birin üst tam sayısı 3'tür.
+- 7 ~ Tüm üyelerin bağımsız olması gerekmez.
+= Üçte bir, yukarı yuvarla, en az iki.
+@q denetim|3|Bağımsız üye ücreti|111
+Şirket, bağımsız üyesine sabit ücret yanında yıl sonu kârından pay veriyor. Doğru değerlendirme hangisidir?
+* Kâr payı ödemesi ilkeye aykırıdır ~ Performansa ve kâra bağlı ödeme bağımsızlığı zedeler.
+- Sabit ücret de verilemez; görev ücretsizdir ~ Ücret ödenebilir.
+- Genel kurul onaylarsa kâr payı uygundur ~ Ödeme türü yine uygun değildir.
+- Kâr payı yerine opsiyon verilmelidir ~ Opsiyon da kullanılamaz.
+- Yalnız ücretin tutarı düşükse sorun yoktur ~ Sorun ödemenin türüdür.
+= Bağımsız üyeye kâr payı, opsiyon, performans ödemesi yok.
+@in m12
+@q senaryo|3|Şemsiye fon|113
+Şemsiye fona bağlı A fonu borçlanıp ödeyemiyor. Alacaklı, aynı şemsiyedeki B fonunun varlığını istiyor. Sonuç nedir?
+* B fonu sorumlu değildir ~ Her bağlı fonun varlığı ayrıdır.
+- B fonu borcun yarısını öder ~ Paylaşım yoktur.
+- Şemsiye altındaki bütün fonlar müteselsil sorumludur ~ Kural bunun tersidir.
+- B fonu yalnız yatırımcıları onaylarsa öder ~ Sorumluluk doğmaz.
+- Borcu Yatırımcı Tazmin Merkezi öder ~ Fon borcu bu kapsamda değildir.
+= Şemsiye ortak, kasalar ayrı.
+@q karsilastirma|3|Fon belgeleri|120
+Fonun içtüzüğü ve izahnamesi için hangisi doğrudur?
+* İçtüzük tescil edilir, izahname KAP'ta yayımlanır ~ Tescil edilen belge içtüzüktür.
+- İzahname tescil edilir, içtüzük gizli tutulur ~ İkisi de yanlıştır.
+- Her ikisi de ticaret siciline tescil edilir ~ İzahname tescil edilmez.
+- İkisi de yalnız yatırımcıya elden verilip hiç yayımlanmaz ~ Yayımlanırlar.
+- İzahname yerine iki sayfalık form tescil edilir ~ Form da tescil edilmez.
+= İçtüzük sicile, izahname KAP'a.
+@in m13
+@q senaryo|3|Vade|125
+Bir borçlanma araçları fonunun ağırlıklı ortalama vadesi 200 gündür. Fon hangi gruptadır?
+* Orta vadeli ~ 91-730 gün aralığındadır.
+- Kısa vadeli ~ Kısa vade 90 güne kadardır.
+- Uzun vadeli ~ 730 günden sonrasıdır.
+- Garantili ~ Vade grubu değildir.
+- Serbest ~ Vade grubu değildir.
+= 91-730 gün: orta vade.
+@q senaryo|4|Ödünç|125
+Hisse senedi fonu, portföyündeki payların yarısını ödünç vermek ve ayrıca ödünç pay almak istiyor. Hangisi doğrudur?
+* Ödünç verebilir, alamaz ~ Verme %50'ye kadar; alma yalnız serbest fonlara özgüdür.
+- Ödünç alabilir, veremez ~ Tam tersidir.
+- İkisini de yapabilir ~ Alma hakkı yoktur.
+- İkisini de yapamaz ~ Teminatla ödünç verebilir.
+- Yalnız teminatsız ödünç verebilir ~ En az %100 teminat aranır.
+= Verir (en çok yarı), almaz.
+@in m14
+@q denetim|4|Personel transferi|142
+Aracı kurum, rakibin araştırma ekibini topluca işe alıyor ve yeni çalışanlar ilk hafta eski müşterilerini arıyor. Kaç uygunsuzluk vardır?
+* İki: ekip transferi ve erken müşteri teması ~ İkisi de haksız rekabeti önleyen kurallara aykırıdır.
+- Bir: yalnızca rakibin ekibinin topluca işe alınması ~ Bir aylık engel de çiğnenmiştir.
+- Bir: yalnızca eski müşterilerin ilk hafta aranması ~ Ekip transferi de yasaktır.
+- Sıfır: personel istediği kurumda çalışabilir ~ Rakibin faaliyeti kesintiye uğratılamaz.
+- Üç: ayrıca rakip kurumdan yazılı izin alınmamıştır ~ Verilerde böyle bir kural yoktur.
+= Ekip çalma yok; eski müşteriye en az bir ay temas yok.
+@in m15
+@q denetim|3|İyi niyet|160
+Çalışan, bir hayır kurumuna bağış toplansın diye müşteri listesini paylaşıyor. Doğru değerlendirme nedir?
+* Sır saklama ihlalidir ~ İyi niyet eylemi meşru yapmaz.
+- Amaç hayır olduğu için serbesttir ~ Amaç kuralı değiştirmez.
+- Yalnız bakiye bilgisi varsa ihlaldir ~ Müşteri kimliği de gizlidir.
+- Yöneticinin sözlü onayı yeterlidir ~ Müşteri sırrı onunla açılamaz.
+- Müşteri sonradan bağış yaparsa ihlal kalkar ~ Sonuç ihlali kaldırmaz.
+= İyi niyet, müşteri sırrını açmaz.
+@in m16
+@q senaryo|3|Zamanaşımı|176
+TSPB üyesinin aykırı fiili 10 Ocak 2024'te gerçekleşti. 15 Şubat 2025'te disiplin soruşturması başlatılmak isteniyor. Sonuç nedir?
+* Başlatılamaz; bir yıl geçmiştir ~ Soruşturma için azami süre bir yıldır.
+- Başlatılabilir; süre beş yıldır ~ Süre beş yıl değildir.
+- Başlatılabilir; süre iki yıldır ~ Süre iki yıl değildir.
+- Yalnız Genel Kurul kararıyla başlatılabilir ~ Süreyi kaldırmaz.
+- Üye savunma vermişse başlatılabilir ~ Savunma soruşturmadan sonra gelir.
+= Fiilden sonra bir yıl geçerse soruşturma yok.
+@q karsilastirma|3|Çıkarma cezası|174
+I. Güveni kötüye kullanma. II. Piyasa dolandırıcılığı. Birlik üyeliği açısından cezalar sırasıyla nedir?
+* Sürekli çıkarma – geçici çıkarma ~ Md. 110 suçları sürekli, md. 107 suçu geçici çıkarmadır.
+- Geçici çıkarma – sürekli çıkarma ~ Eşleşme terstir.
+- Uyarı – kınama ~ Bu suçlar için hafiftir.
+- Kınama – sürekli çıkarma ~ İkisi de uyuşmaz.
+- Sürekli çıkarma – sürekli çıkarma ~ Piyasa dolandırıcılığı geçici çıkarmadır.
+= Güveni kötüye kullanma kalıcı, manipülasyon geçici.

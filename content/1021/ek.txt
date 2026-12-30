@@ -1,0 +1,169 @@
+@in p1
+@q karsilastirma|3|Portföy|13
+I. Aynı hedefe bağlı ve birbirine benzer projeler birlikte yönetiliyor. II. Birbirine benzemeyen projeler, şirket stratejisine katkısına göre seçiliyor. Yaklaşımlar nedir?
+* Program – portföy ~ Koordinasyon ve stratejik seçim.
+- Portföy – program ~ Eşleşme terstir.
+- Proje – operasyon ~ I birden çok projedir.
+- Program – program ~ II'de benzer olmayan projeler seçiliyor.
+- Portföy – operasyon ~ II rutin iş değildir.
+= Benzer ve bağlı program, seçme ve denge portföy.
+@in p2
+@q senaryo|3|Yönlendirme komitesi|15
+Projede büyük bir karar gerekiyor; komiteye kim başkanlık eder?
+* Proje sponsoru ~ Kitaba göre komitenin başkanıdır.
+- Proje yöneticisi ~ Günlük yürütmeden sorumludur.
+- Kalite güvence uzmanı ~ Uygunluğu izler.
+- Kullanıcı temsilcisi ~ Gereksinim ve kabulde yer alır.
+- Yazılım geliştirici ~ Teknik işi yapar.
+= Komitenin başında sponsor vardır.
+@q senaryo|3|Proje yöneticisi|19
+Kod yazamayan ama ekip, risk ve iletişim yönetiminde güçlü bir aday için hangisi doğrudur?
+* Proje yöneticisi olabilir ~ Teknik uzman olması zorunlu değildir.
+- Kod yazmadan bu görevi alamaz ~ Böyle bir şart yoktur.
+- Yalnız kalite güvencede çalışabilir ~ Sınırlama yoktur.
+- Ancak sponsor olarak atanabilir ~ Roller farklıdır.
+- Teknik ekiple hiç görüşmemelidir ~ Teknik konuyu anlayacak kadar iletişim gerekir.
+= Yönetici her kodu yazmaz, doğru soruyu sorar.
+@in p3
+@q karsilastirma|3|Kırılım yapıları|47
+"Raporlama modülü" ile "raporlama modülünü test et" ifadeleri sırasıyla hangi yapıda yer alır?
+* Nesne kırılımı – iş kırılımı ~ Biri ürün parçası, diğeri yapılacak iştir.
+- İş kırılımı – nesne kırılımı ~ Eşleşme terstir.
+- Nesne kırılımı – nesne kırılımı ~ Test etmek bir iştir.
+- İş kırılımı – iş kırılımı ~ Modül ürün parçasıdır.
+- Kritik yol – Gantt şeması ~ Bunlar takvim araçlarıdır.
+= İsimse nesne, eylemse iş.
+@in p4
+@q karsilastirma|3|TCO ve ROI|188
+Yönetim I. "Sistemin satın almadan kapatılmasına kadar toplam yükü nedir?" II. "Yatırım bize yüzde kaç kazandırır?" diye soruyor. Ölçütler nedir?
+* TCO – ROI ~ Toplam sahip olma maliyeti ve getiri oranı.
+- ROI – TCO ~ Eşleşme terstir.
+- NPV – TCO ~ II getiri yüzdesidir.
+- EVA – ROI ~ EVA proje performansını izler.
+- TCO – EVA ~ II yatırımın getirisidir.
+= Yük TCO, kazanç yüzdesi ROI.
+@in p5
+@q karsilastirma|3|Bağıntı türleri|39
+I. Boya alınmadan boyama başlayamaz. II. Boyacıların kaç günde biteceğini yalnız kendileri belirliyor. Bağıntılar nedir?
+* Zorunlu – dış ~ Değiştirilemez sıra ve proje dışı kontrol.
+- Dış – zorunlu ~ Eşleşme terstir.
+- İsteğe bağlı – dış ~ I değiştirilemez.
+- Zorunlu – isteğe bağlı ~ II yöneticinin isteğine bağlı değildir.
+- İsteğe bağlı – zorunlu ~ İkisi de uyuşmaz.
+= Değişmezse zorunlu, başkasının elindeyse dış.
+@in p6
+@q denetim|3|Fazla mesai|53
+Geciken projede yönetici iki aydır her gün fazla mesai yaptırıyor; hata sayısı artmış. En doğru değerlendirme nedir?
+* Ölçü aşılmış, verim düşmüştür ~ Fazla mesai yorgunluğa yol açabilir.
+- Fazla mesai hiçbir projede kullanılamaz ~ Ölçülü kullanım mümkündür.
+- Hata artışı daha uzun mesaiyle giderilir ~ Yorgunluğu artırır.
+- Mesai yapıldığı için takvim incelenmez ~ Kontrol sürmelidir.
+- Çözüm test aşamasını kaldırmaktır ~ Hata riski büyür.
+= Fazla mesai ilaçtır; dozu kaçarsa zarar verir.
+@in p7
+@q senaryo|4|Risk ölçümü|64
+İki riskin de etkisi 4, olasılığı 3. A riski kolayca fark ediliyor (1), B ancak iş işten geçince anlaşılıyor (5). Hangisi doğrudur?
+* B önceliklidir; değeri 60'tır ~ 4 × 3 × 5 = 60, A 12'dir.
+- A önceliklidir; değeri 60'tır ~ A'nın değeri 12'dir.
+- İkisi eşittir; değerleri 12'dir ~ Belirlenememe puanı farklıdır.
+- B önceliklidir; değeri 12'dir ~ Belirlenememe çarpılmamıştır.
+- A önceliklidir; değeri 8'dir ~ Puanlar toplanmıştır.
+= Geç fark edilen risk daha tehlikelidir.
+@in p8
+@q siralama|3|Fayda yönetimi|73
+Fayda gerçekleştirme aşamalarının sırası hangisidir?
+* Anlama → planlama → gerçekleştirme → raporlama ~ Kitaptaki sıra budur.
+- Planlama → anlama → raporlama → gerçekleştirme ~ Önce fayda anlaşılır.
+- Raporlama → planlama → anlama → gerçekleştirme ~ Raporlama sondadır.
+- Gerçekleştirme → anlama → planlama → raporlama ~ Gerçekleştirme planı izler.
+- Anlama → gerçekleştirme → planlama → raporlama ~ Plan önce yapılır.
+= Anla, planla, gerçekleştir, raporla.
+@q denetim|3|Öğrenilen dersler|77
+Üç projede de aynı veri aktarım hatası yaşanmış, hiçbirinde kayıt tutulmamış. Eksik olan kapanış işi nedir?
+* Öğrenilen derslerin kaydedilmesi ~ Sonraki projelere aktarılmalıydı.
+- Yeni bir proje sponsorunun atanması ~ Aynı hatayı önlemez.
+- Proje ekibinin tümüyle değiştirilmesi ~ Bilgi yine kaybolur.
+- Kapsamın kapanışta büyütülmesi ~ Kapanış işi değildir.
+- Fazla mesainin arttırılması ~ Nedeni gidermez.
+= Aynı hata ikinci kez yaşanmasın diye yaz.
+@in p9
+@q senaryo|3|Yinelemeli|93
+Müşteri ne istediğini tam bilmiyor; her ay çalışan bir parça görüp isteğini değiştirmek istiyor. Hangi model uygundur?
+* Yinelemeli model ~ Her döngünün sonunda geri bildirim alınır.
+- Şelale modeli ~ Değişikliğe kapalı ve sıralıdır.
+- V modeli ~ Esnekliği sınırlıdır.
+- Ani geçiş yöntemi ~ Geliştirme modeli değildir.
+- Paralel geçiş yöntemi ~ Canlıya alma yöntemidir.
+= İstek değişecekse döngüyle ilerle.
+@in p10
+@q denetim|3|RFP|102
+Teklif talebinde yalnız ürün özellikleri ve fiyat soruluyor. Tedarikçinin iki yıl sonra iflas etme riskini görmek için ne eklenmeliydi?
+* Finansal istikrar bilgisi ~ Mali belgeler RFP unsurlarındandır.
+- Yazılım ekranının renk seçenekleri ~ İflas riskini göstermez.
+- Kullanıcı sayısının üst sınırı ~ Ölçekle ilgilidir.
+- Kod yazım dilinin adı ~ Mali durumu göstermez.
+- Teslim edilecek kutu sayısı ~ İlgisi yoktur.
+= Ürünü olduğu kadar firmayı da sor.
+@in p11
+@q karsilastirma|3|Hata ayıklama|109
+I. Kodun hangi yollardan geçtiği izleniyor. II. Çökme anındaki bellek içeriği inceleniyor. III. Beklenen ve gerçek sonuç karşılaştırılıyor. Araçlar nedir?
+* Mantık yolu monitörü – bellek dökümü – çıktı analizörü ~ Yol, bellek, sonuç.
+- Bellek dökümü – mantık yolu monitörü – çıktı analizörü ~ I ve II yer değiştirmiştir.
+- Çıktı analizörü – bellek dökümü – mantık yolu monitörü ~ I ve III yer değiştirmiştir.
+- Mantık yolu monitörü – çıktı analizörü – bellek dökümü ~ II ve III yer değiştirmiştir.
+- Çıktı analizörü – mantık yolu monitörü – bellek dökümü ~ Hiçbiri uyuşmaz.
+= Yol, bellek, çıktı.
+@in p12
+@q senaryo|3|RAD|119
+Kullanıcı tasarım toplantıları (JAD) ve CASE araçlarıyla, birkaç ayda çalışan ürün çıkarılmak isteniyor. Yaklaşım hangisidir?
+* Hızlı uygulama geliştirme (RAD) ~ JAD ve CASE ile kısa sürede ürün hedefler.
+- Şelale modeliyle geliştirme ~ Aşamalar sırayla tamamlanır.
+- Tersine mühendislik çalışması ~ Var olan kod çözümlenir.
+- İş süreci yeniden yapılandırma ~ Süreci köklü değiştirir.
+- Ani geçiş tekniğiyle kurulum ~ Canlıya alma tekniğidir.
+= JAD + CASE + hız = RAD.
+@in p13
+@q siralama|3|Altyapı edinimi|136
+Altyapı edinimindeki mantıklı sıra hangisidir?
+* Mevcut yapıyı incele → gereksinimi yaz → POC yap → tedarik et → kur ve test et ~ Önce ihtiyaç ve kanıt gelir.
+- Tedarik et → gereksinimi yaz → kur ve test et → mevcut yapıyı incele → POC yap ~ İhtiyaç bilinmeden alım yapılmıştır.
+- POC yap → kur ve test et → mevcut yapıyı incele → tedarik et → gereksinimi yaz ~ Gereksinim en sona kalmıştır.
+- Gereksinimi yaz → kur ve test et → tedarik et → POC yap → mevcut yapıyı incele ~ Kurulum tedarikten önce olamaz.
+- Mevcut yapıyı incele → tedarik et → kur ve test et → gereksinimi yaz → POC yap ~ POC büyük alımdan önce yapılmalıdır.
+= İncele, yaz, kanıtla, al, kur.
+@in p14
+@q karsilastirma|3|Entegrasyon yaklaşımı|158
+Ekip üst modülü önce test ediyor; alt modüller hazır olmadığından yerlerine geçici koçanlar yazıyor. Yaklaşım hangisidir?
+* Yukarıdan aşağıya ~ Üst modülle başlar, koçan gerekir.
+- Aşağıdan yukarıya ~ Alt modüllerle başlar.
+- Büyük patlama ~ Bütün bileşenler bir kerede birleştirilir.
+- Paralel test ~ Aynı veri iki sisteme verilir.
+- Beta testi ~ Gerçek kullanıcı dener.
+= Koçan görürsen yukarıdan aşağıya.
+@in p15
+@q karsilastirma|3|Geçiş teknikleri|162
+I. Eski ve yeni sistem bir süre birlikte çalışıyor. II. Modüller sırayla yeni sisteme alınıyor. III. Eski sistem belirli saatte kapanıyor. Teknikler nedir?
+* Paralel – aşamalı – ani ~ Birlikte, sırayla, bir anda.
+- Aşamalı – paralel – ani ~ I ve II yer değiştirmiştir.
+- Ani – aşamalı – paralel ~ I ve III yer değiştirmiştir.
+- Paralel – ani – aşamalı ~ II ve III yer değiştirmiştir.
+- Aşamalı – ani – paralel ~ Hiçbiri uyuşmaz.
+= Birlikte paralel, parça parça aşamalı, bir anda ani.
+@in p16
+@q senaryo|3|Hata önceliği|177
+Ödeme işlemleri tamamen durdu ve geçici çözüm yok. Hatanın önceliği ne olmalıdır?
+* Kritik ~ İş durmuştur ve geçici yol yoktur.
+- Orta ~ İşin yürüyebildiği durumlar içindir.
+- Düşük ~ Küçük etkiler içindir.
+- Önceliksiz ~ Her hataya öncelik verilir.
+- Kapatılabilir ~ Hata giderilmemiştir.
+= İş durduysa kritik.
+@in p17
+@q karsilastirma|3|Toplu işlem kontrolü|195
+100 belgelik partide belge sayısı ve toplam tutar giriş öncesi hesaplanıp giriş sonrası karşılaştırılıyor. Bu hangi kontroldür?
+* Toplu (batch) kontrol ~ Toplam belge ve toplam para karşılaştırılır.
+- Kontrol basamağı ~ Tek numaradaki yazım hatasını yakalar.
+- Aralık kontrolü ~ Tek alanın alt ve üst sınırına bakar.
+- Parite kontrolü ~ Aktarımda bit düzeyindeki hatayı sezer.
+- Rapor dağıtım kontrolü ~ Çıktının alıcısını denetler.
+= Partinin toplamı tutuyor mu?

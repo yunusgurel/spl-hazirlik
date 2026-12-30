@@ -1,0 +1,47 @@
+// Soru motorunu binlerce rastgele soruyla sınar.
+import * as E from '../src/engine'
+import type { Question, State } from '../src/types'
+let s: State = { v: 1, updated: 0, items: {}, topics: {}, days: {}, concepts: {}, mix: {}, exams: [], settings: { goal: 30, examDate: '', theme: 'auto' } }
+let bad = 0; const fail = (m: string, q?: Question) => { if (bad++ < 15) console.log('HATA', m, q ? JSON.stringify(q).slice(0, 500) : '') }
+const kinds: Record<string, number> = {}, trueCount: Record<string, number> = {}
+const check = (q: Question) => {
+  kinds[q.type] = (kinds[q.type] ?? 0) + 1
+  if (q.options.length !== 5) fail('5 seçenek değil', q)
+  if (q.options.filter(o => o.ok).length !== 1) fail('tek doğru değil', q)
+  if (new Set(q.options.map(o => o.t)).size !== 5) fail('yinelenen seçenek', q)
+  if ((!q.key && !q.src) || !q.page) fail('özet/sayfa yok', q)
+  if (q.kind === 'premise') {
+    const c = q.options.findIndex(o => o.ok), set = q.sets![c].join()
+    const real = q.premises!.map((p, i) => p.ok !== !!q.askFalse ? i : -1).filter(i => i >= 0).join()
+    if (set !== real) fail('öncül anahtarı', q)
+    const k = `${q.askFalse ? 'Y' : 'D'}${q.sets![c].length}`; trueCount[k] = (trueCount[k] ?? 0) + 1
+    if (new Set(q.ids).size !== 3) fail('aynı öncül', q)
+  } else if (q.options.some(o => !o.why)) fail('gerekçe yok', q)
+}
+for (const { code } of E.exams) {
+const all = E.topicsOf[code].map(t => t.id), calc = E.CALC.some(c => all.includes(c.topic))
+const sh = E.shares(code, 25); if (sh.reduce((a, b) => a + b, 0) !== 25 || sh.some(x => x < 1)) fail('dağılım ' + code + sh)
+console.log(code, 'deneme dağılımı', sh.join('/'))
+for (let r = 0; r < 100; r++) {
+  for (const [f] of E.FORMATS) { if (f === 'hesap' && !calc) continue; const set = E.buildSet(s, { topics: all, n: 20, format: f, adaptive: true }); if (f === 'kaynak' && !E.bankOf.src[code].length) continue; const cap = f === 'kaynak' ? E.bankOf.src[code].length : f === 'senaryo' ? E.bankOf.own[code].filter(i => ['senaryo', 'denetim'].includes(i.type)).length : 20; if (set.length < Math.min(20, cap)) fail(`eksik set ${code} ${f} ${set.length}/${cap}`); if (set.some(q => E.topicOf[q.topic].exam !== code)) fail('başka sınavdan soru ' + code); set.forEach(check) }
+  const ex = E.buildExam(s, 25, code); if (ex.length !== 25) fail('deneme ' + ex.length)
+  if (new Set(ex.flatMap(q => q.ids)).size !== ex.flatMap(q => q.ids).length) fail('denemede tekrar')
+  if (r === 0 && ex.some(q => q.ids.some(i => s.items[i]))) fail('ilk denemede görülmüş soru')
+  ex.forEach(check)
+  for (const q of ex) s = E.grade(s, q, Math.random() < 0.6 ? q.options.findIndex(o => o.ok) : Math.floor(Math.random() * 5), Math.random() < 0.1)
+  const w = E.wrongIds(s, code); E.buildReview(s, w, 15).forEach(check)
+  if (w.length && E.buildReview(s, w, 15).some(q => E.topicOf[q.topic].exam !== code)) fail('defterde başka sınav')
+}
+for (const t of all) { const m = E.buildMini(s, t); if (m.length !== 3) fail('mini ' + t); m.forEach(check); const p = E.buildSet(s, { topics: [t], n: 10 }); if (p.length < 10) fail('konu seti ' + t + ' ' + p.length); p.forEach(check) }
+}
+// Hep doğru yanıtlayan bir öğrenci konuyu bitirebilmeli
+let g: State = { ...s, items: {}, topics: {} }
+g = { ...g, topics: { a1: { read: 1, mini: 1, hist: '', fmts: [] } } }
+const one = E.buildSet(g, { topics: ['a1'], n: 1 })[0]; g = E.grade(g, one, one.options.findIndex(o => o.ok), false)
+if (E.status(g, 'a1').done) fail('tek doğruyla konu tamamlandı')
+for (let i = 0; i < 2; i++) for (const q of E.buildSet(g, { topics: ['a1'], n: 10 })) g = E.grade(g, q, q.options.findIndex(o => o.ok), false)
+if (!E.status(g, 'a1').done) fail('konu bitirilemiyor ' + JSON.stringify(E.status(g, 'a1')))
+for (const t of E.terms) { const w = t.term.toLocaleLowerCase('tr').split(/[ (]/)[0]; if (w.length > 4 && t.def.toLocaleLowerCase('tr').includes(w)) console.log('ipucu?', t.term, '->', t.def) }
+for (const k of new Set(E.terms.filter(t => !E.topicOf[t.topic]).map(t => t.id))) fail(k)
+console.log(kinds, trueCount, 'durum boyutu', JSON.stringify(s).length, bad ? `${bad} HATA` : 'TÜM KONTROLLER GEÇTİ')
+process.exit(bad ? 1 : 0)

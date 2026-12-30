@@ -1,0 +1,494 @@
+@topic g6|4|Ağ türleri ve topolojiler|28-36
+@t agtur|İntranet|Şirket çalışanlarına açık, güvenlik duvarıyla internetten yalıtılmış özel ağ|31
+@t agtur|Extranet|Güvenilen dış taraflara, yalnızca ihtiyaç duydukları kaynaklara sınırlı erişim veren ağ|32
+@t agtur|Derin ağ|Arama motorlarının dizinleyemediği, parola veya özel erişimle korunan içerik|30
+@t agtur|Karanlık ağ|TOR benzeri tarayıcılarla erişilen, kimliğin gizlendiği şifreli ağ|30
+@t topo|Yıldız|Bütün düğümlerin merkezi bir düğüme bağlandığı yapı|34
+@t topo|Ortak yol (bus)|Bütün düğümlerin doğrusal tek bir ana hatta bağlandığı yapı|32
+@t topo|Halka (ring)|Her düğümün iki komşusuna bağlanıp döngü oluşturduğu yapı|33
+@t topo|Örgü (mesh)|Düğümlerin noktadan noktaya bağlandığı, alternatif yollar sunan yapı|33
+@t topo|Ağaç|Kökten en az üç seviyeyle dallanan yapı|34
+@l
+# Amaca göre: İnternet, extranet, intranet|29
+| Ağ | Kim? |
+| İnternet | Herkes |
+| Extranet | İş ortağı, tedarikçi, müşteri |
+| İntranet | Çalışanlar |
+Küçük harfle "internet" ağlar arası bağlantıyı, büyük harfle "İnternet" herkese açık dünya ağını ifade eder.
+# Web'in katmanları|30
+**Yüzey ağ:** arama motorunda çıkar. **Derin ağ:** dizinlenmez ama yasal olabilir (internet bankacılığı, e-posta). **Karanlık ağ:** özel tarayıcı ister.
+! İnternet bankacılığı sayfanız **derin ağdadır**, karanlık ağda değil. Karanlık ağdaki her şey de yasa dışı değildir.
+# Topolojiler|32
+| Topoloji | Güçlü yanı | Zayıf yanı |
+| Örgü | Hataya dayanıklı, çok yol | Çok bağlantı |
+| Yıldız | Hızlı, aynı anda iletişim | Merkez düşerse ağ durur |
+| Halka | Sırayla iletim (andıç) | Döngüye bağlı |
+İnternet **kısmen bağlı örgüdür**. Ağaç topolojisi **en az üç seviye** ister (s. 34).
+# Coğrafi ölçek|34
+**PAN < LAN < MAN < WAN.** Kampüs ağı CAN, sunucuları depolamaya bağlayan ağ **SAN**'dır (s. 35). VPN, İnternet üzerinden güvenli bağlantıyla yerel ağdaymış gibi çalışmayı sağlar (s. 36).
+@s
+Y|Web katmanları|Arama motorunda çıkmayan her sayfa karanlık ağdadır.|Derin ağda da dizinlenmeyen içerik bulunur; örneğin e-posta.|30
+D|Extranet|Tedarikçiye yalnızca ihtiyaç duyduğu kaynaklara erişim veren ağ extranettir.|Genellikle VPN ve tünelleme kullanılır.|32
+D|Yıldız|Yıldız topolojisinin performansı merkezi düğümün kapasitesine bağlıdır.|Tüm iletişim merkezden geçer.|34
+Y|Örgü|İnternet, yıldız topolojisine örnektir.|Kısmen bağlı örgü topolojisine örnektir.|33
+Y|Ölçek|LAN, MAN'dan daha geniş alan kapsar.|Sıra PAN < LAN < MAN < WAN'dır.|34
+D|SAN|Sunucuları depolama cihazlarına bağlayan ağ SAN'dır.|Depolama alan ağıdır.|35
+Y|Ağaç|İki seviyeli dallanma ağaç topolojisi için yeterlidir.|En az üç seviye gerekir.|34
+D|Halka|Andıçlı halkada yalnızca andıca sahip düğüm veri gönderir.|Düğümler sırayla iletim yapar.|33
+@q senaryo|3|Topolojiler|33
+Bir hastanede bir bağlantı koptuğunda trafiğin kendiliğinden başka yoldan akması isteniyor. En uygun topoloji hangisidir?
+* Örgü ~ Düğümler arasında alternatif yollar vardır.
+- Yıldız ~ Merkez veya hat koparsa alternatif yoktur.
+- Ortak yol ~ Tek ana hat vardır.
+- Ağaç ~ Dal koparsa alt düğümler ayrılır.
+- Doğrusal ~ Alternatif yol sunmaz.
+= Çok yol istiyorsan örgü.
+@q karsilastirma|3|Extranet|32
+Şirket, bayilerinin yalnız sipariş ekranına erişmesini istiyor. Çalışanlar tüm iç portalı kullanacak. Sırasıyla hangi ağlar uygundur?
+* Extranet – intranet ~ Dış taraf sınırlı, çalışan iç ağdadır.
+- İntranet – extranet ~ Eşleşme terstir.
+- İnternet – extranet ~ Bayiler için sınırlı erişim gerekir.
+- Extranet – internet ~ İç portal herkese açılmaz.
+- Karanlık ağ – intranet ~ Karanlık ağ iş ortağı erişimi için değildir.
+= Dış ortak extranet, çalışan intranet.
+@topic g7|4|OSI, TCP/IP ve temel protokoller|36-55
+@t osi|Fiziksel katman|Ham bitlerin sinyal olarak iletildiği katman|38
+@t osi|Veri bağlantı katmanı|Donanım (MAC) adreslerini yöneten, çerçeve kullanan katman|38
+@t osi|Ağ katmanı|IP adresleme ve yönlendirme yapan, paket kullanan katman|38
+@t osi|Taşıma katmanı|Verinin bölümlenip uçtan uca aktarıldığı katman|38
+@t osi|Oturum katmanı|Sistemler arasındaki bağlantıyı başlatıp sürdüren katman|38
+@t osi|Sunum katmanı|Veri biçimi, şifreleme ve sıkıştırmanın yapıldığı katman|38
+@t osi|Uygulama katmanı|Yazılımlarla ağ arasındaki bağlantının yönetildiği katman|38
+@t protokol|TCP|Üç yollu el sıkışmayla bağlantı kuran, güvenilir ve sıralı protokol|47
+@t protokol|UDP|El sıkışma yapmayan, 8 bayt başlıklı bağlantısız protokol|47
+@t protokol|ARP|Bilinen IPv4 adresinden MAC adresini bulan protokol|54
+@t protokol|NAT|Özel ile genel IPv4 adresleri arasında çeviri yapan yöntem|51
+@t protokol|DNS|Alan adını IP adresine çeviren sistem|43
+@l
+# OSI ve TCP/IP|36
+OSI **referans modelidir, 7 katman**; TCP/IP **protokol modelidir, 4 katman**.
+| OSI | PDU | TCP/IP |
+| 7 Uygulama, 6 Sunum, 5 Oturum | Veri | Uygulama |
+| 4 Taşıma | Segment | Taşıma |
+| 3 Ağ | Paket | İnternet |
+| 2 Veri bağlantısı | Çerçeve | Ağ erişim |
+| 1 Fiziksel | Bit | Ağ erişim |
+> Gönderirken her katman veri ekler (kapsülleme), alıcı ters sırayla çıkarır.
+# Portlar|43
+FTP veri **20**, kontrol **21**; SSH **22**; Telnet **23**; SMTP **25**; DNS **53**; HTTP **80**; POP3 **110**; IMAP **143**; SNMP **161**; HTTPS **443**.
+İyi bilinen portlar **1-1023** (s. 42), kayıtlı **1024-49151**, özel **49152-65535**.
+! **Telnet şifrelemez**; yerine SSH kullanılmalıdır (s. 46). POP3 iletiyi sunucudan varsayılan olarak **siler**, IMAP tutar (s. 45).
+# TCP ve UDP|48
+TCP: el sıkışma, sıralı, akış ve tıkanıklık kontrolü var. UDP: yok, ama **çok alıcıya** gönderebilir. DNS istemci sorgusu UDP, sunucular arası TCP kullanır (s. 47).
+# IP adresleri|49
+IPv4 **32 bit**, IPv6 **128 bit**, MAC **48 bit** (s. 54). /24 ağda 2⁸ − 2 = **254** bilgisayar olur. IPv6 **broadcast kullanmaz** (s. 52).
+Özel bloklar (s. 51): 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.
+@s
+D|OSI|Şifreleme ve sıkıştırma OSI'nin sunum katmanında yapılır.|Veri biçimini de bu katman düzenler.|38
+Y|OSI|TCP/IP modeli yedi katmanlıdır.|TCP/IP dört, OSI yedi katmanlıdır.|40
+Y|Portlar|HTTPS varsayılan olarak 80 numaralı portu kullanır.|HTTPS 443, HTTP 80 kullanır.|43
+D|TCP|TCP bağlantı kurmadan önce üç yollu el sıkışma yapar.|UDP'de bu aşama yoktur.|47
+Y|UDP|UDP paketlerin sıralı ulaşmasını garanti eder.|Sıralı ve güvenilir iletim TCP'nin özelliğidir.|48
+D|IPv6|IPv6 broadcast paketlerini desteklemez.|Unicast, anycast ve multicast kullanır.|52
+Y|Telnet|Uzaktan yönetimde güvenli seçim SSH yerine Telnet'tir.|Telnet devre dışı bırakılmalı, SSH kullanılmalıdır.|46
+D|POP3 ve IMAP|IMAP'te iletiler istemci silmedikçe sunucuda kalır.|POP3 varsayılan olarak sunucudan siler.|45
+D|PDU|OSI ağ katmanının veri birimi pakettir.|Veri bağlantısında çerçeve kullanılır.|37
+@q karsilastirma|3|OSI|37
+Yönlendirici ve klasik kenar anahtar sırasıyla hangi OSI katmanında çalışır, hangi veri birimini işler?
+* Katman 3, paket – katman 2, çerçeve ~ Yönlendirici IP'ye, anahtar MAC'e bakar.
+- Katman 2, çerçeve – katman 3, paket ~ Eşleşme terstir.
+- Katman 4, segment – katman 1, bit ~ Taşıma ve fiziksel katmandır.
+- Katman 3, çerçeve – katman 2, paket ~ Veri birimleri ters yazılmıştır.
+- Katman 7, veri – katman 2, çerçeve ~ Yönlendirici uygulama katmanında değildir.
+= Router IP ve paket, switch MAC ve çerçeve.
+@q senaryo|3|IP adresleri|49
+Ağ yöneticisi 192.168.5.0/26 alt ağında kaç bilgisayara adres verebilir?
+* 62 ~ 32 − 26 = 6 bit; 2⁶ − 2 = 62.
+- 64 ~ Ağ ve yayın adresleri çıkarılmamıştır.
+- 126 ~ Bu /25 için geçerlidir.
+- 254 ~ Bu /24 için geçerlidir.
+- 30 ~ Bu /27 için geçerlidir.
+= 2^(kalan bit) − 2.
+@q denetim|4|Telnet|46
+Denetçi, ağ cihazlarının 23 numaralı porttan yönetildiğini görüyor. En uygun öneri hangisidir?
+* Telnet kapatılıp SSH (22) kullanılmalı ~ SSH güvenli kanal sağlar.
+- 23 numaralı port HTTPS'e atanmalı ~ HTTPS 443 kullanır.
+- Yönetim trafiği UDP'ye alınmalı ~ UDP şifreleme sağlamaz.
+- Telnet yerine FTP kullanılmalı ~ FTP dosya transferi içindir.
+- Port 23 kalmalı, yalnız parola uzatılmalı ~ Trafik yine şifresiz akar.
+= Port 23 gördüysen Telnet'i, çözümde SSH'yi hatırla.
+@topic g8|4|Ağ cihazları ve kablosuz ağlar|55-59
+@t cihaz|Hub|Katman 1'de çalışan, gelen sinyali tüm portlara ileten cihaz|56
+@t cihaz|Kenar anahtar (switch)|Katman 2'de MAC adresine göre ileten cihaz|56
+@t cihaz|Yönlendirici (router)|Katman 3'te ağları bağlayan, broadcast'i engelleyen cihaz|56
+@t cihaz|VLAN|Aynı fiziksel ağdaki cihazları mantıksal yayın alanlarına ayıran yapı|56
+@t cihaz|Tekrarlayıcı|İki portlu, sinyali güçlendirip mesafeyi uzatan cihaz|55
+@t wifi|SSID|Kablosuz ağın duyurulan adı; benzersiz olması gerekmez|57
+@t wifi|BSSID|Erişim noktasını tanımlayan ve her noktada farklı olan kimlik|57
+@t wifi|WEP|RC4 kullanan ilk kablosuz şifreleme protokolü|57
+@t wifi|WPA2|AES kullanan kablosuz şifreleme protokolü|57
+@l
+# Cihaz ve katman|55
+| Cihaz | Katman | Broadcast |
+| Tekrarlayıcı, hub | 1 | Geçirir |
+| Köprü, switch | 2 | Aynı yayın alanı |
+| Router | 3 | **Engeller** |
+Broadcast alanını switch üzerinde bölmek için **VLAN** kullanılır.
+# Kablosuz şifreleme|57
+| Protokol | Algoritma |
+| WEP | RC4 |
+| WPA | RC4 |
+| WPA2 | **AES** |
+| WPA3 | En güncel |
+! WPA'nın adı yeni ama algoritması WEP'teki **RC4**'tür. Güvenli seçim WPA2/WPA3'tür (s. 84).
+# SSID ve BSSID|57
+Aynı ağda erişim noktalarının **SSID'si aynı, BSSID'si farklıdır**; geçişler bu sayede kesintisiz olur. Erişim noktası olmadan doğrudan iletişim kuran küme **IBSS**'dir (s. 58).
+# Kablosuz zafiyetler|58
+Yetkisiz dinleme, istemcinin yetkisiz erişim noktasına bağlanması, eski istemcinin güçlü şifrelemeyi desteklememesi. 802.11i güvenlik, **802.15 kişisel alan** ağlarıyla ilgilidir.
+@s
+D|Router|Yönlendirici, portları arasında broadcast trafiğini engeller.|Kenar anahtardan ayrılan özelliğidir.|56
+Y|Hub|Hub, katman 3'te çalışan bir cihazdır.|Hub ve tekrarlayıcı katman 1'dedir.|55
+Y|WPA|WPA, AES şifreleme kullanır.|WPA RC4, WPA2 AES kullanır.|57
+D|SSID|Aynı ağdaki erişim noktalarının SSID'leri aynı olabilir.|Kesintisiz bağlantı için BSSID farklı, SSID aynıdır.|57
+Y|IBSS|IBSS'de istasyonlar yalnız erişim noktası üzerinden haberleşir.|Erişim noktası olmadan doğrudan haberleşirler.|58
+D|VLAN|Sık iletişim kuran cihazlar aynı VLAN'da konumlandırılabilir.|Gereksiz yayın trafiğini azaltır.|56
+Y|Standart|Bluetooth gibi kişisel alan ağları 802.11 standardına dayanır.|WPAN 802.15 standardına dayanır.|58
+D|Kablosuz zafiyet|Kablosuz istemcinin yetkisiz erişim noktasına bağlanması bir zafiyettir.|Trafik dinlenebilir.|58
+@q senaryo|3|VLAN|56
+Muhasebe ve üretim aynı switch'e bağlı. Birinin yayın trafiğinin diğerini etkilememesi isteniyor, yeni kablo çekilmeyecek. Çözüm hangisidir?
+* Bölümleri ayrı VLAN'lara almak ~ Yayın alanlarını mantıksal olarak ayırır.
+- Switch yerine hub kullanmak ~ Trafik bütün portlara gider.
+- Araya tekrarlayıcı koymak ~ Yalnız sinyali güçlendirir.
+- SSID adını değiştirmek ~ Kablolu ağla ilgisi yoktur.
+- Tüm cihazlara sabit IP vermek ~ Yayın alanını bölmez.
+= Kablo aynı, yayın alanı ayrı: VLAN.
+@q denetim|4|WPA|57
+Denetçi şubelerde WEP, WPA, WPA2 ve WPA3 kullanan dört ağ buluyor. RC4 kullanımı nedeniyle öncelikle hangileri değiştirilmelidir?
+* WEP ve WPA ~ İkisi de RC4 kullanır.
+- Yalnız WEP ~ WPA da RC4 kullanır.
+- WPA ve WPA2 ~ WPA2 AES kullanır.
+- WEP, WPA ve WPA2 ~ WPA2 AES'e dayanır.
+- Yalnız WPA3 ~ WPA3 en güncel protokoldür.
+= RC4: WEP + WPA.
+@topic g9|4|Tehdit aktörleri ve saldırı aşamaları|60-67
+@t zincir|Keşif|Hedef hakkında aktif veya pasif bilgi toplama|64
+@t zincir|Silahlanma|Bulunan zafiyete uygun kötü amaçlı yazılımın hazırlanması|64
+@t zincir|İletme|Hazırlanan zararlı yazılımın hedef sisteme ulaştırılması|64
+@t zincir|Sömürme|Hedefteki zafiyetin kullanılması|64
+@t zincir|Yükleme|Zararlı yazılımın hedefte kurulması ve kalıcı hale gelmesi|64
+@t zincir|Komuta kontrol|Ele geçirilen sistemin uzaktan yönetildiği iletişim kanalı|64
+@t zincir|Eylem|Veri çalma, silme veya başka noktaya sıçrama|65
+@t aktor|Tehdit aktörü|İç ve dış tehditleri kapsayan, teknik beceri gerektirmeyen en geniş terim|63
+@t aktor|Bilgisayar korsanı|Güvenlik açıklarını ve istismarları kullanarak sisteme giren kişi|63
+@t aktor|Saldırgan|Kaynaklara zarar vermek için herhangi bir yöntemi kullanan kişi, kuruluş veya yazılım|62
+@l
+# Yedi risk alanı|60
+Kullanıcılar, iş istasyonları, yerel ağ, yerel/uzak arası alan, uzak alan ağı, uzaktan erişim, sistem/uygulamalar. Katmanlı güvenliğin **ilk halkası kullanıcılardır**.
+# Aktör, saldırgan, korsan|62
+**Tehdit aktörü** en geniş kavramdır; teknik beceri gerekmez. İçeriden biri yetkisini kullanıp dosya silerse **saldırgandır**; aynı işi açık kullanarak yapan **bilgisayar korsanıdır** (s. 63).
+# Siber ölüm zinciri|64
+1. Keşif
+2. Silahlanma
+3. İletme
+4. Sömürme
+5. Yükleme
+6. Komuta kontrol
+7. Eylem
+! Pasif keşifte hedefle **etkileşim yoktur** (arama motoru); aktif keşifte vardır.
+# Saldırı tipleri|66
+| Tip | Özellik |
+| Yapılandırılmamış | Kişisel tatmin, orta bilgi |
+| Yapılandırılmış | Yüksek beceri ve motivasyon |
+| Doğrudan | Belirli hedefe, gerçek zamanlı |
+| Dolaylı | Hazır kodun geniş çapta yayılması |
+**Vektörler:** erişilebilirliğe, kişilere, bilgi sistemi varlıklarına yönelik saldırılar.
+@s
+D|Tehdit aktörü|Tehdit aktörü olmak için teknik beceri şart değildir.|İçeriden, teknik bilgisi olmayan biri de tehdit aktörü olabilir.|63
+Y|Siber ölüm zinciri|Silahlanma, keşiften önceki aşamadır.|Silahlanma, keşifte toplanan bilgiye dayanır.|64
+Y|Keşif|Hedefi arama motorunda araştırmak aktif keşiftir.|Hedefle etkileşim olmadığı için pasif keşiftir.|64
+D|Siber ölüm zinciri|Komuta kontrol aşamasında hedef sistem uzaktan yönetilebilir hale gelir.|Son aşama eylemdir.|64
+Y|Saldırı tipi|Hazır zararlı kodun geniş kitleye yayılması doğrudan saldırıdır.|Bu dolaylı saldırıdır.|66
+D|Risk alanları|Katmanlı güvenlik yaklaşımının ilk halkası kullanıcılardır.|Farkındalık eksikliği temel risktir.|60
+D|Saldırgan|Yetkisini kullanıp dosya silen çalışan saldırgan sayılabilir.|Herhangi bir yöntem kullanılabilir.|63
+Y|Saldırı tipi|Yapılandırılmamış saldırılar yüksek teknik beceriyle yürütülür.|Yüksek beceri yapılandırılmış saldırının özelliğidir.|66
+@q siralama|3|Siber ölüm zinciri|64
+Bir saldırıda şu olaylar yaşanıyor: zararlı ek e-postayla gönderiliyor, ofis yazılımındaki açık kullanılıyor, kötü amaçlı yazılım kuruluyor. Aşamalar sırasıyla nedir?
+* İletme – sömürme – yükleme ~ Ulaştır, açığı kullan, kur.
+- Silahlanma – iletme – sömürme ~ İlk olay zaten gönderimdir.
+- Keşif – yükleme – eylem ~ Olaylarla eşleşmez.
+- İletme – yükleme – komuta kontrol ~ Açığın kullanılması sömürmedir.
+- Sömürme – iletme – yükleme ~ İletme önce gelir.
+= Gönder → sömür → yükle.
+@q senaryo|3|Tehdit aktörü|63
+Kızgın bir muhasebeci, kendi yetkisiyle sunucudaki dosyaları siliyor. Teknik bir açık kullanmadı. En uygun niteleme hangisidir?
+* İç tehdit aktörü ve saldırgan ~ Yetkisini kullanarak zarar vermiştir.
+- Bilgisayar korsanı ~ Güvenlik açığı kullanmamıştır.
+- Devlet destekli grup ~ İçeriden bir çalışandır.
+- Dolaylı saldırı ~ Bu saldırı tipidir ve yayılan kod yoktur.
+- Siber ölüm zinciri ~ Aktör değil, saldırı modelidir.
+= Açık yoksa korsan değil; yine de saldırgan.
+@topic g10|4|Sosyal mühendislik, web saldırıları ve zararlı yazılım|67-71
+@t sosyal|Balina avcılığı (whaling)|Üst yöneticileri veya değerli çalışanları hedefleyen oltalama|68
+@t sosyal|Smishing|Kısa mesajla yapılan oltalama|68
+@t sosyal|Vishing|Telefonla, sesli yapılan oltalama|68
+@t sosyal|Yancı geçiş (tailgating)|Yetkili kişinin arkasından güvenli alana gizlice girme|68
+@t sosyal|Çöplük dalışı|Atıklar karıştırılarak hassas bilgi aranması|67
+@t sosyal|Omuzda gezinme|Bilgi girişi sırasında kişinin izlenmesi|68
+@t sosyal|Kötü ikiz (evil twin)|Gerçek yayını taklit eden kablosuz erişim noktasıyla trafiğin dinlenmesi|68
+@t web|XSS|Güvenilen siteye zararlı betik yerleştirilip kullanıcının tarayıcısında çalıştırılması|69
+@t web|CSRF|Oturum açmış kullanıcının bilgisi dışında istek gönderilmesi|69
+@t web|SQL enjeksiyonu|Veritabanına giden sorgunun değiştirilmesi|69
+@t web|Bellek taşması|Programın ayrılan tampon alanından fazla veri yazılması|69
+@t web|Sulama deliği|Hedefin sık ziyaret ettiği siteye zararlı kod gizlenmesi|69
+@t web|Sıfır gün|Henüz savunması veya güncellemesi bulunmayan zafiyetin kullanılması|70
+@t zararli|Solucan|Bir programa ihtiyaç duymadan ağda kendi kendine yayılan zararlı|70
+@t zararli|Virüs|Yayılmak için ana programa veya dosyaya ihtiyaç duyan zararlı|70
+@t zararli|Truva atı|Yararlı görünen, kendini çoğaltmayan yanıltıcı program|70
+@t zararli|Fidye yazılımı|Verileri şifreleyip erişim için para isteyen zararlı|70
+@t zararli|Casus yazılım|Kullanıcının bilgilerini habersizce toplayan zararlı|71
+@l
+# Sosyal mühendislik|67
+İnsanı **aldatmaya** dayanır. İkna ilkeleri: otorite, uzlaşma/sosyal kanıt, aşinalık, tehdit, kıtlık, güven, aciliyet.
+| Kanal | Ad |
+| SMS | Smishing |
+| Ses | Vishing |
+| Hedef üst yönetici | Whaling |
+# Kablosuz saldırılar|68
+Kötü ikiz **gerçek yayını taklit eder**; sahte erişim noktası (rogue AP) yetkisiz ağ noktasıdır. Yeniden oynatma (replay), yakalanan paketin tekrar gönderilmesidir.
+! Savaş sürüşü açık ağları arabayla **aramak**, savaş tebeşiri bulunanları **işaretlemektir**.
+# Web saldırıları|69
+XSS **kullanıcının tarayıcısını**, SQL enjeksiyonu **veritabanını** hedefler. Kısa hatırlatma: XSS "sitede zararlı betik", CSRF "kullanıcının oturumuyla sahte istek".
+# Zararlı yazılımlar|70
+| | Ana program ister mi? | Kendini çoğaltır mı? |
+| Virüs | Evet | Evet |
+| Solucan | **Hayır** | Evet |
+| Truva atı | Yararlı görünür | **Hayır** |
+@s
+D|Solucan|Solucan, yayılmak için ana programa ihtiyaç duymaz.|Ağı tarayarak zafiyetli sistemlere yayılır.|70
+Y|Truva atı|Truva atı kendini çoğaltarak ağda yayılır.|Kendini çoğaltmaz; yanıltıcı görünür.|70
+Y|Whaling|Balina avcılığı tüm müşterilere toplu gönderilen oltalamadır.|Yöneticileri veya değerli çalışanları hedefler.|68
+D|SQL enjeksiyonu|SQL enjeksiyonu web sunucusundan arka uç veritabanına giden komutları değiştirir.|Girdinin doğrulanmamasından yararlanır.|69
+Y|Sıfır gün|Yaması aylar önce yayımlanmış açığa sıfır gün denir.|Savunması veya güncellemesi bulunmayan yeni açıktır.|70
+D|Tailgating|Yetkili kişinin arkasından güvenli alana girmek yancı geçiştir.|Emniyet kapısı bunu önlemeye yardımcı olur.|68
+Y|Savaş tebeşiri|Savaş tebeşiri, araçla açık ağ arama işidir.|Bu savaş sürüşüdür; tebeşir ağları işaretlemektir.|68
+D|Sosyal kanıt|"Herkes yaptı" diyerek ikna etmek uzlaşma/sosyal kanıt taktiğidir.|Kişi çoğunluğa uyma eğilimi gösterir.|67
+@q senaryo|3|Whaling|68
+Genel müdüre, bankadan geliyormuş gibi görünen ve yalnız ona yazılmış bir oltalama e-postası gönderiliyor. En dar kapsamlı doğru ad hangisidir?
+* Balina avcılığı ~ Hedef üst yöneticidir.
+- Vishing ~ Ses kullanılmamıştır.
+- Smishing ~ SMS kullanılmamıştır.
+- Sulama deliği ~ Ziyaret edilen siteye kod gizlenmemiştir.
+- Çöplük dalışı ~ Atık karıştırılmamıştır.
+= Üst düzey hedef: balina.
+@q karsilastirma|4|Solucan|70
+A yazılımı ağda kendiliğinden yayılıyor. B yazılımı ücretsiz oyun gibi görünüyor, kurulunca arka kapı açıyor ve çoğalmıyor. C, bulaştığı dosya çalıştırılınca yayılıyor. Sırasıyla nedir?
+* Solucan – Truva atı – virüs ~ Bağımsız yayılma, yanıltma, dosyaya bağımlılık.
+- Virüs – solucan – Truva atı ~ A programa bağımlı değildir.
+- Solucan – virüs – Truva atı ~ B çoğalmaz.
+- Truva atı – solucan – virüs ~ A yanıltarak değil kendiliğinden yayılır.
+- Fidye yazılımı – Truva atı – solucan ~ A'da fidye yoktur, C dosyaya bağımlıdır.
+= Solucan yalnız gezer, virüs taşıyıcı ister, Truva atı kılık değiştirir.
+@topic g11|4|Sıfır güven, savunma stratejileri ve ağ bölgeleri|71-78
+@t savunma|Sıfır güven|Ağ konumuna güvenmeyen, her kaynak için doğrulama ve yetki isteyen yaklaşım|71
+@t savunma|Derinliğine savunma|Saldırganın önüne birden çok katman koyan strateji|72
+@t savunma|Genişliğine savunma|Sistem yaşam döngüsünün her aşamasındaki zafiyetleri yöneten disiplinler arası strateji|72
+@t savunma|Savunma çeşitliliği|Katmanlarda farklı üretici veya ürün kullanma|79
+@t savunma|Segmentasyon|Ağı güvenlik duvarı ve VLAN ile bölgelere ayırma|75
+@t savunma|Balküpü (honeypot)|Yetkisiz kullanımı tespit etmek için kurulan tuzak sistem|75
+@t savunma|DLP|Hassas verinin kurum dışına iletilmesini tespit edip engelleyen sistem|75
+@t bolge|Kamusal bölge|Şirketin hiç kontrolü olmayan, düşmanca kabul edilen ağ|76
+@t bolge|Kamusal erişim bölgesi|Proxy, dış e-posta, uzaktan erişim ve çevrimiçi hizmetlerin bulunduğu alan|76
+@t bolge|Çalışma bölgesi|Olağan iş istasyonlarının bulunduğu, büyük hassas depolara uygun olmayan alan|76
+@t bolge|Yüksek kısıtlı bölge|Kamusal bölgeden erişilemeyen, yalnız kontrollü bölgelerden erişilen alan|76
+@l
+# Sıfır güven|71
+Kaynağı **ağ konumuna** göre değil, kendi başına korur. Oturumdan **önce** hem kişi hem cihaz doğrulanır.
+! "İçerideki kullanıcı güvenlidir" varsayımı terk edilir.
+# Derinlik mi, genişlik mi?|72
+| Derinliğine | Genişliğine |
+| **Katmanlar** | **Yaşam döngüsünün aşamaları** |
+| Bir katman diğerinin açığını kapatır | Tasarımdan devreden çıkarmaya kadar |
+Birden çok aynı marka güvenlik duvarı derinlik sağlar ama **çeşitlilik sağlamaz** (s. 79).
+# Üç ağ riski|74
+**Keşif, dinleme, hizmet engelleme (DoS).** Dinlemeye karşı şifreleme ve switch; DoS'a karşı bant genişliği ve kapasite.
+# Temel ağ kontrolleri|75
+Segmentasyon, zararlı yazılımdan korunma, şifreleme, kenar anahtar, IDS/IPS, balküpü, web filtreleme, DLP, kara/beyaz liste, kimlik doğrulama.
+# Ağ bölgeleri|76
+Risk **ne kadar büyükse** o kadar çok tedbir. Şüphede bağlantının geldiği bölge **düşük güvenlikli** varsayılır (s. 77).
+Erişimde **varsayılan reddet** politikası önerilir (s. 78).
+@s
+D|Sıfır güven|Sıfır güvende iç ağdaki kullanıcı da doğrulanır.|Ağ konumu güven sebebi sayılmaz.|71
+Y|Savunma|Genişliğine savunma, üst üste katman koymaktır.|Katmanlama derinliğine savunmadır.|72
+D|Balküpü|Balküpü, yetkisiz kullanımı tespit etmek için kurulan tuzaktır.|Gerçek hizmet vermesi amaçlanmaz.|75
+Y|Savunma çeşitliliği|Aynı markadan iki güvenlik duvarı savunma çeşitliliği sağlar.|Derinlik sağlar ama çeşitlilik sağlamaz.|79
+Y|Erişim politikası|Kitap, "tümüne izin ver" politikasını önerir.|Varsayılan reddet politikası önerilir.|78
+D|Ağ bölgeleri|Yüksek kısıtlı bölgeye kamusal bölgeden doğrudan erişilemez.|Yalnız başka kontrollü bölgeler üzerinden erişilir.|76
+D|Dinleme|Aktarılan verinin şifrelenmesi dinlemeye karşı kontroldür.|Fiziksel erişimin sınırlandırılması da önerilir.|74
+Y|Ağ bölgeleri|Büyük hassas veri depoları için çalışma bölgesi uygundur.|Bu bölge, büyük hassas veri depoları için genelde uygun değildir.|76
+@q karsilastirma|3|Savunma|72
+Firma A güvenlik duvarı, IPS ve antivirüsü art arda kullanıyor. Firma B zafiyetleri tasarımdan devreden çıkarmaya kadar yönetiyor. Stratejiler sırasıyla nedir?
+* Derinliğine – genişliğine ~ Katman ve yaşam döngüsü ayrımı.
+- Genişliğine – derinliğine ~ Eşleşme terstir.
+- Sıfır güven – derinliğine ~ A'da konumdan bağımsız doğrulama anlatılmamış.
+- Derinliğine – segmentasyon ~ B ağ bölümlemesi değildir.
+- Savunma çeşitliliği – sıfır güven ~ İkisi de verilen tanımla uyuşmaz.
+= Katman derinlik, yaşam döngüsü genişlik.
+@q denetim|4|Segmentasyon|76
+Bir şirketin müşteri veritabanı, ziyaretçi Wi-Fi'si ve çalışan bilgisayarları aynı düz ağda. En temel öneri hangisidir?
+* Ağı risk düzeyine göre güvenlik bölgelerine ayırmak ~ Düz ağ, yayılmayı kolaylaştırır.
+- Ziyaretçi ağının yalnızca SSID adını değiştirmek ~ Bölümleme sağlamaz.
+- Veritabanını yedekleyip ağı olduğu gibi bırakmak ~ Yetkisiz erişimi önlemez.
+- Bütün cihazlara aynı güçlü parolayı vermek ~ Paylaşılan parola hesap verebilirliği bozar.
+- İnternet hızını artırarak ağ trafiğini rahatlatmak ~ Erişim riskiyle ilgisi yoktur.
+= Önce bölge, sonra kural.
+@topic g12|4|Güvenlik duvarı, IDS/IPS, VPN ve cihaz güvenliği|78-86
+@t cozum|IDS|Şüpheli ağ etkinliğini tespit edip bildiren sistem|82
+@t cozum|IPS|Şüpheli ağ etkinliğini tespit edip durduran sistem|82
+@t cozum|VPN|Açık ağ üzerinden şifreli bağlantı sağlayan özel ağ|82
+@t cozum|NAC|Cihazın güncellik ve güvenlik durumunu kontrol edip ağa alan sistem|83
+@t cozum|UTM|Çok sayıda ağ güvenliği işlevini tek cihazda birleştiren çözüm|81
+@t cozum|WAF|Web uygulamalarına gelen trafiği denetleyen güvenlik duvarı|82
+@t byod|BYOD|Çalışanın kendi cihazını iş için de kullanması|85
+@t byod|CYOD|Çalışanın şirketin sunduğu birkaç cihazdan seçim yapması|85
+@l
+# Güvenlik duvarı ilkeleri|78
+- **En az ayrıcalık** ve varsayılan reddet
+- **Basitlik:** karmaşık çözümde hata artar
+- **Derinlik ve çeşitlilik**
+- **Geçit noktası:** trafik tek denetlenen yoldan akar (s. 79)
+- **Bozulmaya dayanıklı** tasarım: fail-open / fail-closed (s. 79)
+! Güvenlik duvarları **seri** bağlanırsa derinlik artar; **paralel** bağlanırsa farklı açıklar saldırı yüzeyini **artırır** (s. 79).
+# UTM ve ek önlemler|81
+UTM çok işlevi tek cihazda toplar; dezavantajı **performans riski**. Güvenlik duvarı **tek başına yeterli değildir**.
+# VPN|82
+Gizliliği ve bütünlüğü güçlendirir, kiralık hatta göre **uygun maliyetlidir**. Çok faktörlü doğrulama kullanılır (s. 83).
+> VPN tüneli güvenli olsa da virüslü bir ev bilgisayarı tünelden iç ağa zarar taşıyabilir.
+# NAC, kablosuz ve işletim sistemi|83
+NAC, 802.1x ile çalışır: antivirüs güncel mi, güvenlik duvarı açık mı? Kablosuzda WPA2/WPA3, SSID gizleme, güç azaltma (s. 84). İşletim sisteminde gereksiz servis kapatılır, yamalar yüklenir, en az yetki uygulanır (s. 84).
+# Mobil cihaz|85
+Politika; uzaktan yönetim, disk şifreleme, ekran kilidi, **kişisel ve iş verisini ayırma**.
+@s
+D|IDS ve IPS|IDS tespit eder, IPS ayrıca engelleyebilir.|IPS trafiği durdurabilir.|82
+Y|UTM|UTM kullanımının performans açısından riski yoktur.|Çok fazla işlev performans riskini artırır.|81
+Y|Güvenlik duvarı|Paralel bağlı iki farklı güvenlik duvarı saldırı yüzeyini azaltır.|Farklı zafiyetler nedeniyle saldırı yüzeyi artabilir.|79
+D|NAC|NAC, güncel antivirüsü olmayan cihazın ağa girişini engelleyebilir.|Yapılandırma kontrolünden sonra izin verir.|83
+Y|VPN|VPN, noktadan noktaya kiralık hattan daha pahalıdır.|Mevcut interneti kullandığı için uygun maliyetlidir.|82
+D|Basitlik|Karmaşık çözümde hata olasılığı artar.|Tasarım ve kurallar basit tutulmalıdır.|78
+D|BYOD|Mobil cihazlarda kişisel ve iş verisi ayrılmalıdır.|Veri sızıntısını azaltır.|86
+Y|İşletim sistemi|Kullanılmayan servisler ileride gerekebileceği için açık bırakılır.|Yalnız gerekli servis ve portlar açık olmalıdır.|84
+@q senaryo|3|NAC|83
+Evden getirilen, antivirüsü aylardır güncellenmemiş bir dizüstü bilgisayar ağa bağlanmak istiyor. Bunu kapıda durduracak çözüm hangisidir?
+* NAC ~ Cihaz durumunu kontrol ederek erişim verir.
+- WAF ~ Web uygulamalarına gelen trafiği inceler.
+- Balküpü ~ Saldırganı oyalayan tuzaktır.
+- VPN ~ Tüneli şifreler, cihaz durumunu tek başına denetlemez.
+- UPS ~ Güç kesintisine karşıdır.
+= Ağa girmeden önce sağlık kontrolü: NAC.
+@q denetim|4|VPN|83
+Şirkette çalışanlar yalnızca kullanıcı adı ve parolayla VPN'e bağlanıyor. Hangi öneri riski en doğrudan azaltır?
+* Çok faktörlü kimlik doğrulama ~ Çalınan parola tek başına yetmez.
+- SSID yayınını kapatmak ~ Kablosuz ağa ilişkin önlemdir.
+- VPN yerine Telnet kullanmak ~ Telnet şifrelemez.
+- Parola süresini kaldırmak ~ Güvenliği zayıflatır.
+- Güvenlik duvarı loglarını silmek ~ İzlenebilirliği yok eder.
+= VPN + ikinci faktör.
+@topic g13|5|Kimlik doğrulama, SSO ve biyometri|88-92
+@t kimlik|Kimlik tanımlama|Kullanıcının kim olduğunu iddia etmesi|88
+@t kimlik|Kimlik doğrulama|İddia edilen kimliğin kanıtlanması|88
+@t kimlik|Yetkilendirme|Erişim haklarının belirlenmesi|88
+@t kimlik|Çok faktörlü doğrulama|En az iki ayrı kategoriden kanıtın birlikte kullanılması|89
+@t kimlik|SSO|Tek oturumla birden çok sisteme yeniden giriş yapmadan erişim|90
+@t oran|FAR|Yetkisiz kişinin yanlışlıkla kabul edilme oranı|92
+@t oran|FRR|Yetkili kişinin yanlışlıkla reddedilme oranı|92
+@t oran|CER / EER|FAR ile FRR'nin eşit olduğu, küçük olması istenen nokta|92
+@l
+# Üç adım|88
+**Tanımlama → doğrulama → yetkilendirme.** Kullanıcı adı tanımlama, parola doğrulamadır.
+# Üç faktör|89
+| Kategori | Örnek |
+| Bildiği | Parola, PIN |
+| Sahip olduğu | Token, akıllı kart, tek kullanımlık parola |
+| Olduğu | Parmak izi, iris, ses, yazım ritmi |
+! Parola + güvenlik sorusu **tek faktördür**; ikisi de "bildiği" şeydir.
+# Tek oturum açma (SSO)|90
+**Avantaj:** daha güçlü tek parola, zaman kazancı, kolay yönetim, az destek talebi. **Dezavantaj:** **tek hata noktası**, uyum zorluğu, geliştirme maliyeti. **Kerberos** örnektir.
+# Biyometri|92
+- FAR yüksekse **yabancı girer** (güvenlik riski)
+- FRR yüksekse **çalışan giremez** (kullanım sorunu)
+- **CER ne kadar düşükse** cihaz o kadar iyi
+@s
+D|Biyometri|CER değeri düşük olan biyometrik cihaz daha etkilidir.|FAR ve FRR'nin eşitlendiği noktadır.|92
+Y|Biyometri|FRR, yetkisiz kişinin içeri alınma oranıdır.|Bu FAR'dır; FRR yetkili kişinin reddedilmesidir.|92
+Y|Faktörler|Parola ile PIN birlikte iki faktör oluşturur.|İkisi de "bildiği şey" kategorisindedir.|89
+D|SSO|SSO tek hata noktası riski taşır.|Merkez çökerse birçok sisteme giriş durur.|90
+D|Faktörler|Yazım ritmi davranışsal biyometrik özelliktir.|"Olduğu şey" kategorisindedir.|92
+Y|Kimlik adımları|Yetkilendirme kimlik doğrulamadan önce yapılır.|Önce tanımlama, sonra doğrulama, ardından yetkilendirme.|88
+Y|SSO|SSO parola sıfırlama taleplerini artırır.|Tek parola olduğu için talepler azalır.|91
+D|Tek kullanımlık parola|Parolası çalınan kullanıcının hesabına, tek kullanımlık parola da isteniyorsa kolayca girilemez.|İkinci faktör gerekir.|91
+@q coklu|3|Faktörler|89
+Hangileri gerçek anlamda iki faktörlüdür?
+I. Parola + tek kullanımlık parola üreten token
+II. Parola + anne kızlık soyadı
+III. Akıllı kart + parmak izi
+* I ve III ~ Farklı kategoriler birleşmiştir.
+- Yalnız I ~ III de iki kategoridir.
+- I ve II ~ II'de ikisi de bilinen şeydir.
+- II ve III ~ II tek faktördür.
+- I, II ve III ~ II tek kategoridir.
+= Say: bildiği, sahip olduğu, olduğu.
+@q senaryo|3|Biyometri|92
+Veri merkezi girişinde yetkisiz birinin kabul edilmesi kesinlikle istenmiyor, çalışanın birkaç kez denemesi sorun değil. Hangi ayar tercih edilir?
+* FAR'ı düşürmek, FRR'nin artmasını göze almak ~ Güvenlik önceliklidir.
+- FRR'yi düşürmek, FAR'ın artmasını göze almak ~ Yetkisiz girişi artırır.
+- İkisini de olabildiğince yükseltmek ~ Sistem işe yaramaz hale gelir.
+- CER'i yüksek cihaz seçmek ~ Düşük CER daha iyidir.
+- Biyometriyi kaldırıp yalnızca kullanıcı adı istemek ~ Doğrulama kalmaz.
+= Yabancı girmesin: FAR düşük.
+@topic g14|5|Erişim kontrol türleri ve prensipleri|92-95
+@t erisim|MAC|Merkezi yönetilen, kullanıcı ve veri sahibinin değiştiremediği zorunlu erişim kontrolü|92
+@t erisim|DAC|Nesne sahibinin hakları belirleyip devredebildiği isteğe bağlı erişim kontrolü|93
+@t erisim|Bilmesi gereken prensibi|Yetkinin görev için gerekenle sınırlandırılması|94
+@t erisim|Görevler ayrılığı|Bir işin tek kişide toplanmasını önleyen ilke|94
+@t erisim|Hesap verme sorumluluğu|Bir faaliyeti yapan kişiyle ilişkilendirebilme|94
+@l
+# MAC ve DAC|92
+| | MAC (zorunlu) | DAC (isteğe bağlı) |
+| Kim belirler? | Merkez/yönetici | **Nesne sahibi** |
+| Yetki devri | Yapılamaz | Yapılabilir |
+| Özellik | Katı ve sağlam | Esnek, kötüye kullanım riski |
+> Kendi klasörünü bir meslektaşına açabiliyorsan DAC, bunu yalnız merkez yapabiliyorsa MAC uygulanıyordur.
+# Uygulama adımları|93
+Envanter → sınıflandırma → gruplama/etiketleme → **erişim kontrol listesi**.
+Kontroller ağ, işletim sistemi, veritabanı ve uygulama katmanlarında uygulanır; ilk ikisi **genel destek sistemleridir**.
+# İlkeler|94
+- **Bilmesi gereken:** aşırı yetki verilmez
+- **Görevler ayrılığı:** kimse hatalı ya da hileli işi tek başına tamamlayamaz
+- **Hesap verebilirlik:** her işlem bir kişiyle eşleşir
+- Guest, Admin gibi varsayılan hesaplar kapatılır veya yeniden adlandırılır
+- Yönetici hesapları kısıtlanır, onayla verilir ve **kaydedilir**
+! Ortak hesap kullanılırsa hesap verebilirlik **kaybolur**.
+@s
+D|MAC|Zorunlu erişim kontrolünde kullanıcı yetkisini başkasına aktaramaz.|Yetkiyi merkez verir.|93
+Y|DAC|İsteğe bağlı erişim kontrolünün özelliği katı ve sağlam olmasıdır.|Bu MAC'in özelliğidir; DAC esnektir.|93
+D|DAC|DAC'ta nesne sahibi erişim haklarını belirler.|Hassas bilginin açığa çıkma riski vardır.|93
+Y|Varsayılan hesap|Administrator hesabı adı değiştirilmeden kullanılmalıdır.|Devre dışı bırakılmalı ya da yeniden adlandırılmalıdır.|94
+D|Hesap verme|Ortak kullanıcı hesabı, hesap verme sorumluluğunu zayıflatır.|İşlem kişiyle ilişkilendirilemez.|94
+Y|Bilmesi gereken|Kullanıcıya ileride gerekebilecek tüm yetkiler baştan verilir.|Yalnız görev için yeterli yetki verilir.|94
+D|Uygulama adımları|Erişim kontrol listesi, kaynaklar sınıflandırılıp gruplandırıldıktan sonra oluşturulur.|Süreç envanterle başlar.|93
+Y|Görevler ayrılığı|Görevler ayrılığında işin tamamını tek uzman yapar.|İş, hatayı ortaya çıkaracak biçimde bölünür.|94
+@q senaryo|3|DAC|93
+Bir proje lideri, kendi oluşturduğu dosyaya kimin erişeceğini sistem yöneticisine sormadan belirleyebiliyor. Hangi model uygulanıyor?
+* İsteğe bağlı erişim kontrolü (DAC) ~ Nesne sahibi karar verir.
+- Zorunlu erişim kontrolü (MAC) ~ Hakları merkez belirler.
+- Çok faktörlü doğrulama ~ Kimlik doğrulamayla ilgilidir.
+- Ağ erişim denetimi (NAC) ~ Cihazın ağa alınmasıyla ilgilidir.
+- Tek oturum açma (SSO) ~ Oturum yönetimidir.
+= Sahip belirliyorsa DAC.
+@q denetim|4|Hesap verme|94
+Üç veritabanı yöneticisi aynı "sysadmin" hesabını paylaşıyor. Bir tablo silinmiş, kim yaptığı bilinmiyor. Kök sorun hangisidir?
+* Bireysel hesap olmadığı için hesap verebilirliğin bulunmaması ~ Olay bir kişiyle eşleşmez.
+- Tablonun yalnızca okunabilir olması ~ Silinebildiği için bu doğru değildir.
+- Veritabanı yöneticilerinin sayısının az olması ~ Sayı kök neden değildir.
+- DAC yerine VLAN kullanılması ~ VLAN ağ bölümlemesidir.
+- İz kayıtlarının yalnızca işlem saatini tutması ~ Asıl eksik kişisel hesaptır.
+= Ortak hesap = sahipsiz işlem.

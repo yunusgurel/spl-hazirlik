@@ -1,0 +1,7 @@
+[
+  {"code": "1001", "name": "Dar Kapsamlı Sermaye Piyasası Mevzuatı ve Meslek Kuralları", "short": "Mevzuat ve Meslek Kuralları", "source": "31 Aralık 2025", "offset": 10, "pages": 177, "parts": ["Sermaye Piyasası Kanunu", "İlgili Diğer Düzenlemeler", "Meslek Kuralları, Etik ve Disiplin"]},
+  {"code": "1020", "name": "Bilgi Sistemleri Yönetimi ve Denetimi", "short": "BS Yönetimi ve Denetimi", "source": "30 Haziran 2026", "offset": 2, "pages": 200, "parts": ["Bilgi Sistemleri Yönetimi", "Bilgi Sistemleri Denetimi", "Mevzuat ve Çerçeveler"]},
+  {"code": "1021", "name": "Bilgi Sistemleri Geliştirilmesi ve Uygulanması", "short": "BS Geliştirilmesi", "source": "30 Haziran 2026", "offset": 6, "pages": 207, "parts": ["Proje Yönetimi", "Sistem Geliştirme Yaşam Döngüsü"]},
+  {"code": "1022", "name": "Bilgi Sistemleri İşletimi", "short": "BS İşletimi", "source": "30 Haziran 2026", "offset": 10, "pages": 133, "parts": ["Bilgi Sistemleri Altyapısı", "Bilgi Sistemleri Operasyonları", "Bilgi Sistemleri Sürekliliği"], "weights": [10, 8, 7]},
+  {"code": "1023", "name": "Bilgi Sistemleri Güvenliği", "short": "BS Güvenliği", "source": "30 Haziran 2026", "offset": 10, "pages": 114, "parts": ["Bilgi Güvenliği Yönetimi", "Varlık Yönetimi", "Fiziksel ve Çevresel Güvenlik", "Ağ Güvenliği", "Erişim Güvenliği", "Veri ve İz Kayıtlarının Güvenliği", "Üçüncü Taraflarla İletişim Güvenliği"]}
+]

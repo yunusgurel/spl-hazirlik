@@ -1,0 +1,434 @@
+@topic p9|2|Şelale, V ve yinelemeli modeller|85-94
+@t model|Şelale modeli|Aşamaları sırayla ilerleyen, gereksinimi baştan belli geliştirme|88
+@t model|V modeli|Her geliştirme aşamasını karşılık gelen testle eşleştiren yapı|90
+@t model|Yinelemeli model|Ürünü döngülerle parça parça geliştirip geri bildirim alma|92
+@t model|Doğrulama|Ürünün tasarıma ve gereksinime uygun yapıldığını kontrol etme|90
+@t model|Geçerleme|Kullanıcının gerçekten ihtiyaç duyduğu ürünün yapıldığını kontrol etme|90
+@l
+# Proje neden başlar?|86
+Yeni fırsat, mevcut iş süreci sorunu veya mevcut teknoloji sorunu.
+SDLC: planlama/analiz → tasarım → geliştirme → test → devreye alma → bakım.
+# Üç model|88
+| Model | Uygun durum | Zayıf yanı |
+| Şelale | Gereksinim net ve sabit | Değişiklik pahalı |
+| V | Kalite ve güvenilirlik önemli | Esnekliği az |
+| Yinelemeli | Gereksinim zamanla netleşir | Yönetim ve belge zor |
+**V modelinin** sol tarafı doğrulama, sağ tarafı geçerlemedir; testler baştan planlanır.
+> Asansör kontrol yazılımında V, yeni bir sosyal uygulamada yinelemeli model daha uygun olabilir.
+! "Doğru ürünü mü yaptık?" geçerleme; "Ürünü doğru mu yaptık?" doğrulamadır.
+@s
+D|Şelale|Şelale modeli gereksinimler net ve değişken değilse uygundur.|Aşamalar sıralı ilerler.|89
+Y|Yinelemeli|Yinelemeli modelde kullanıcı ürünü yalnız en sonda görebilir.|Döngü sonunda çalışan parça gösterilir.|93
+D|V modeli|V modelinde geliştirme aşamalarına karşılık gelen testler planlanır.|Doğrulama ve geçerleme ilişkisi kurulur.|90
+Y|V modeli|V modeli sık değişen gereksinime en esnek modeldir.|Sınırlı esneklik temel zayıflığıdır.|91
+D|Geçerleme|Geçerleme kullanıcı ihtiyacının karşılanıp karşılanmadığını araştırır.|"Doğru ürün mü?" sorusudur.|90
+Y|Doğrulama|Doğrulama müşterinin iş hedefini hiçe sayıp yalnız fiyatı kontrol etmektir.|Gereksinim ve tasarıma uygunluğu inceler.|90
+D|Şelale|Şelalede geç fark edilen gereksinim hatası yüksek maliyet yaratabilir.|Önceki aşamalara dönmek zordur.|90
+Y|SDLC|SDLC yalnızca kod yazma aşamasından oluşur.|Planlama, tasarım, test ve bakımı da kapsar.|85
+@q karsilastirma|3|Geliştirme modelleri|89
+I. Gereksinimler baştan kesin. II. Her tasarım aşaması karşılık gelen testle eşleştirilmeli. Modeller sırasıyla nedir?
+* Şelale – V ~ Sıralı geliştirme ve test eşleşmesi.
+- V – şelale ~ Eşleşme terstir.
+- Çevik – yinelemeli ~ İkisi de değişikliğe daha açıktır.
+- Prototip – şelale ~ I prototip gerektirmez.
+- DevOps – V ~ DevOps geliştirme-operasyon birlikteliğidir.
+= Sabit gereksinim şelale, eşli test V.
+@q senaryo|3|Doğrulama ve geçerleme|90
+Ekip, ekran tasarımına tam uygun ürün yapmış; kullanıcı ise asıl istediği işi yapamıyor. Hangisi başarısızdır?
+* Geçerleme ~ Yanlış ürün doğru biçimde yapılmıştır.
+- Doğrulama ~ Tasarıma uygunluk sağlanmıştır.
+- Birim testi ~ Tek kod parçası sorusu değildir.
+- Değişiklik yönetimi ~ Değişiklik anlatılmıyor.
+- Performans testi ~ Hız sorunu verilmemiştir.
+= Doğru yaptık ama doğru şeyi mi yaptık?
+@topic p10|2|Fizibilite, gereksinim ve yazılım edinimi|95-104, 172
+@t ihtiyac|İşlevsel gereksinim|Sistemin yapması beklenen somut iş|99
+@t ihtiyac|Teknik gereksinim|Altyapı, uyumluluk, hız ve veriyle ilgili koşul|100
+@t ihtiyac|Güvenlik gereksinimi|Tehdit ve erişim riskine göre gereken koruma|101
+@t ihtiyac|RFP (teklif talebi)|Tedarikçilerden karşılaştırılabilir ayrıntılı teklif istenmesi|102
+@t ihtiyac|Tek tedarikçiye bağımlılık|Kritik girdinin alternatifsiz kalması; bir aksaklığın işi durdurması|172
+@l
+# Fizibilite ve iş olurluk|95
+Soru: "Bu projeyi yapabilir miyiz ve **yapmaya değer mi?**" Alternatif, maliyet, zaman, risk, güvenlik ve fayda incelenir.
+# Gereksinimler|98
+**İş** (hangi işi yapacak?), **teknik** (nasıl çalışacak?), **güvenlik** (ne korunacak?).
+Kullanıcıların erken katılımı, eksik gereksinimi azaltır.
+! "Ekran mavi olsun" tasarım tercihi, "sipariş 2 saniyede açılsın" ölçülebilir performans gereksinimidir.
+# Satın alma|101
+İhtiyacı yaz → RFP → teklifleri karşılaştır → referans ve mali yapı → demo/kabul testi → sözleşme.
+**Yalnız fiyat** yeterli değildir. RFP; gereksinim, ölçeklenebilirlik, referans, **finansal istikrar**, dokümantasyon ve kabul testini de sorar (s. 102-103).
+> Fiyatı düşük ama verini dışarı aktarmayan yazılım ileride pahalıya gelebilir.
+@s
+D|Gereksinim|Kullanıcılar gereksinimlerin belirlenmesine erken katılmalıdır.|Eksik veya yanlış anlaşılmayı azaltır.|98
+Y|RFP|RFP seçilen tek firmaya sonradan gönderilen teşekkür yazısıdır.|Birden çok tekliften ayrıntılı ve karşılaştırılabilir yanıt istenir.|102
+D|Güvenlik|Güvenlik gereksinimleri kod yazılmadan önce tanımlanmaya başlar.|Tasarımı ve maliyeti etkiler.|101
+Y|Satın alma|En ucuz teklif her zaman en uygun tekliftir.|Destek, güvenlik ve çıkış maliyeti de değerlendirilir.|102
+D|Tek tedarikçi|Kritik girdinin tek firmadan alınması projeyi durma riskine açar.|Alternatifsizlik küçük aksaklığı büyütür.|172
+Y|Performans|"Sistem çok iyi çalışsın" ölçülebilir bir teknik gereksinimdir.|Süre ve yük değeri verilmelidir.|100
+D|Kabul testi|Satın alınan yazılım da işletme ihtiyacına göre kabul testine alınmalıdır.|Hazır ürün kendiliğinden uygun sayılmaz.|103
+Y|Gereksinim|Kullanıcı ihtiyacını analist tek başına tahmin etmelidir.|Paydaş görüşmesi gerekir.|99
+@q senaryo|3|Gereksinim türleri|99
+"Kullanıcı kimliğini doğrulasın", "500 kişiyi aynı anda desteklesin", "müşteri bilgisi yetkisiz açılmasın" sırasıyla hangi gereksinime örnektir?
+* İşlevsel – performans/teknik – güvenlik ~ İş, kapasite ve koruma.
+- Teknik – güvenlik – işlevsel ~ Sıra yanlıştır.
+- Güvenlik – teknik – mali ~ Kimlik doğrulama aynı zamanda işlevdir; üçüncü mali değildir.
+- İşlevsel – işlevsel – maliyet ~ Kapasite teknik gereksinimdir.
+- Yasal – proje – pazarlama ~ Örneklerle eşleşmez.
+= Ne yapacak, kaç kişiyi taşıyacak, neyi koruyacak?
+@q denetim|4|Yazılım satın alma|102
+Şirket tek teklif almış, firma referansını kontrol etmemiş ve sözleşmede verilerin dışa aktarımı yok. En doğru sonuç nedir?
+* Tedarikçi seçimi ve çıkış riski yeterince değerlendirilmemiştir ~ Karşılaştırma ve bağımlılık açığı vardır.
+- Hazır yazılım satın alındığı için tedarik süreci gerekmez ~ Hazır yazılımda da gerekir.
+- Dışa aktarım sorunu ancak yazılım çökerse önemlidir ~ Geçiş her zaman gerekebilir.
+- Tek teklif varsa ürün kesin güvenilirdir ~ Teklif sayısı güvenilirlik kanıtı değildir.
+- Referans eksikliği yalnız pazarlama birimini ilgilendirir ~ Tedarik riskidir.
+= En ucuz değil, kullanılabilir ve bırakılabilir olanı seç.
+@topic p11|2|Tasarım, geliştirme ve hata ayıklama|104-114
+@t gelistirme|Yazılım taban çizgisi|Tasarım ve kapsamın bu noktadan sonra kontrollü değişmesi|106
+@t gelistirme|Sürüm kontrolü|Koddaki her değişikliğin kaydedilip geri alınabilmesi|109
+@t gelistirme|Mantık yolu monitörü|Kodun hangi yoldan geçtiğini izleyen araç|109
+@t gelistirme|Bellek dökümü|Çalışma anındaki verinin kaydı; sızıntı araştırılabilir|110
+@t gelistirme|Çıktı analizörü|Beklenen ve gerçek sonucu karşılaştıran araç|111
+@t bakimtur|Doğrulayıcı bakım|Sistemin mevcut hatalarını gidermek için yapılan değişiklik|113
+@t bakimtur|Çevresel değişikliklere cevap|İşletim sistemi, tarayıcı veya harici entegrasyon değişince uyum sağlama|113
+@t bakimtur|Kusursuzlaştırma bakımı|Performans veya kullanım kolaylığını artırma|113
+@l
+# Tasarım|105
+İş isteğini ekran, veri, bağlantı ve güvenlik kurallarına çevirir. **Güvenlik tasarımda başlar**.
+Taban çizgisi **değişikliği yasaklamaz**; her değişiklik değerlendirme ve onayla yapılır (s. 106).
+# Geliştirme|109
+Kod standardı, inceleme, yetki ve sürüm kontrolü kullanılır. Birim testleri sırasında başlar.
+**Hata ayıklama:** mantık yolunu izle, bellek durumunu incele, çıktıyı karşılaştır.
+# Devreye alma ve bakım|112
+Kullanıcı kabulü → eğitim → veri aktarımı → canlı geçiş → izleme.
+| Bakım | Neden? |
+| Doğrulayıcı | Yanlış hesap yapıyor |
+| Çevresel | İşletim sistemi veya tarayıcı değişti |
+| Kusursuzlaştırma | Doğru ama yavaş |
+! Kitap hata gidermeye **doğrulayıcı** bakım der; günlük dildeki "düzeltici" karşılığıdır (s. 113).
+! Taban çizgisi "tasarım bir daha değişmez" demek değildir; **onaysız değişmez** demektir.
+@s
+Y|Taban çizgisi|Tasarım taban çizgisinden sonra hiçbir değişiklik yapılamaz.|Kontrollü değişiklik süreciyle yapılabilir.|106
+D|Güvenlik|Güvenlik kontrolleri tasarım sırasında planlanmalıdır.|Sonradan eklemek pahalı ve riskli olabilir.|105
+D|Hata ayıklama|Bellek dökümü bellek sızıntısını araştırmada kullanılabilir.|Çalışma anı kaydedilir.|110
+Y|Bakım|Tarayıcı güncellemesine uyum sağlamak kusursuzlaştırma bakımıdır.|Çevresel değişikliklere cevap vermedir.|113
+D|Bakım|Yanlış hesaplanan faizi düzeltmek doğrulayıcı bakımdır.|Hata giderilir.|113
+Y|Sürüm kontrolü|Geliştirici değişikliğini kayıt yapmadan canlı koda yazmalıdır.|Sürüm kontrolü ve onay gerekir.|109
+D|Çıktı analizörü|Çıktı analizörü beklenen ve gerçek sonucu karşılaştırabilir.|Farkı bildirir.|111
+Y|Devreye alma|Veri aktarımı ve kullanıcı eğitimi canlı geçiş için gereksizdir.|Doğru veri ve kullanım için gereklidir.|112
+@q karsilastirma|3|Bakım türleri|113
+Uygulama yeni işletim sistemi sürümüne uyarlanıyor, yanlış hesap gideriliyor, ekran hızı artırılıyor. Bakım nedenleri sırasıyla nedir?
+* Çevresel – doğrulayıcı – kusursuzlaştırma ~ Dış koşul, hata, iyileştirme.
+- Doğrulayıcı – çevresel – kusursuzlaştırma ~ İlk değişiklik ortama uyumdur.
+- Kusursuzlaştırma – doğrulayıcı – çevresel ~ İlk ve üçüncü yer değiştirmiş.
+- Çevresel – kusursuzlaştırma – doğrulayıcı ~ Yanlış hesap hatadır.
+- Doğrulayıcı – doğrulayıcı – çevresel ~ Hız artışı ortama uyum değildir.
+= Uy, düzelt, güzelleştir.
+@q denetim|4|Taban çizgisi|106
+Tasarım onaylandıktan sonra geliştirici ödeme akışını yazışma yapmadan değiştirmiş. Test ekibi eski tasarımı test ediyor. En temel sorun nedir?
+* Taban çizgisi sonrası kontrolsüz değişiklik ~ Etki incelemesi, onay ve test uyumu kopmuştur.
+- Tasarımın onaydan sonra değiştirilebilir olması ~ Kontrollü değişiklik mümkündür.
+- Test ekibinin yeni gereksinimi öğrenmek istemesi ~ Uygulanan değişikliği bilmeleri gerekir.
+- Ödeme akışının yazılım içinde bulunması ~ Asıl sorun yetkisiz değişikliktir.
+- Geliştiricinin tasarımı daha önce incelemesi ~ İnceleme yararlıdır.
+= Değiştirebilirsin, haber vermeden değiştiremezsin.
+@topic p12|2|Çevik, prototip, RAD ve modern geliştirme|115-128
+@t yeni|Çevik geliştirme|Kısa döngüler, müşteri iş birliği ve değişime uyumla ürün sunma|115
+@t yeni|Prototip|Fikri ve ihtiyacı görmek için hazırlanan erken model|118
+@t yeni|RAD|İyi tanımlanmış süreç, prototip ve araçlarla hızlı geliştirme|119
+@t yeni|Nesneye yönelik geliştirme|Veri ve davranışı birlikte tutan parçalarla program yazma|121
+@t yeni|Bileşen tabanlı geliştirme|Hazır parçaları arayüzleriyle birleştirme|122
+@t yeni|DevOps|Geliştirme ve işletim ekiplerini otomasyon ve ortak sorumlulukla buluşturma|126
+@t yeni|BPR|İş sürecini kökten yeniden tasarlama|125
+@t yeni|Tersine mühendislik|Var olan yazılımdan yapısını ve işleyişini çıkarma|126
+@l
+# Çevik|115
+Kısa yinelemeler, sık geri bildirim ve **çalışan ürün** sunar.
+! Çevik "belge yok, onay yok" demek **değildir**. Yalnız gerektiği kadar belge ve kontrollü değişiklik vardır.
+# Prototip ve RAD|118
+Prototip **ihtiyacı keşfetmek** içindir; güvenlik ve iç kontrolleri tamamlanmadan canlıda kullanılmamalıdır. RAD, prototipi JAD toplantıları ve CASE araçlarıyla hızlandırır (s. 119).
+# Parçadan yazılıma|121
+Nesneye yönelik yaklaşımda modüller tekrar kullanılabilir. Bileşen tabanlı yaklaşım hazır parçaları birleştirir; güvenilir parça ve uyumluluk incelenir.
+# DevOps ve BPR|126
+DevOps geliştirme + operasyon + otomasyondur; güvenlik sonradan eklenmez (DevSecOps).
+BPR ise yazılımdan önce **iş sürecini baştan** sorgular (s. 125).
+@s
+Y|Çevik|Çevik projelerde belge ve kontrol kullanılmaz.|Gerekli belge ve kontroller yine vardır.|117
+D|Prototip|Prototip, belirsiz kullanıcı ihtiyacını erken göstermek için kullanılabilir.|Geri bildirim sağlar.|118
+Y|Prototip|Gösterim prototipi güvenlik incelenmeden canlı ödemeyi yönetebilir.|Tam ürün ve güvenlik kontrolü gerekir.|118
+D|RAD|RAD kullanıcıyla birlikte prototip geliştirip çevrimi hızlandırabilir.|JAD ve CASE kullanabilir.|119
+D|Bileşen|Hazır bileşen kullanılırken uyumluluk ve kaynak güvenilirliği incelenir.|Parçaların riskleri birleşir.|123
+Y|DevOps|DevOps'ta operasyon ekibi yalnız hata oluşunca haberdar edilir.|Ekipler baştan sona birlikte çalışır.|126
+D|BPR|BPR mevcut süreci küçük ekran değişiklikleriyle süslemekten daha köklüdür.|Süreci baştan ele alır.|125
+Y|Tersine mühendislik|Tersine mühendislikte yalnız boş sayfadan yeni program yazılır.|Mevcut programdan yapı çıkarılır.|126
+@q senaryo|3|Prototip|118
+Kullanıcılar "Randevu ekranı nasıl olmalı?" sorusuna farklı yanıtlar veriyor. Tam yazılım pahalı. Önce ne yapmak uygundur?
+* Çalışan küçük bir prototip gösterip geri bildirim almak ~ İhtiyacı netleştirir.
+- Ürünü bitirip bir yıl sonra kullanıcıya göstermek ~ Yanlış ürün riski büyür.
+- Kullanıcıya veritabanı kodunu göndermek ~ İhtiyacı kolay anlatmaz.
+- Güvenliği tamamen kaldırmak ~ Tasarım kararını çözmez.
+- Gereksinimi hiç yazmamak ~ Belirsizlik artar.
+= Bilmiyorsan küçük model göster, konuş, düzelt.
+@q karsilastirma|4|Modern yöntemler|126
+I. Geliştirme ve işletim ekipleri aynı otomatik akışta çalışıyor. II. Şirket sipariş sürecini tümden yeniden kuruyor. Yaklaşımlar nedir?
+* DevOps – BPR ~ Ekip birlikteliği ve süreç dönüşümü.
+- BPR – DevOps ~ Eşleşme terstir.
+- RAD – tersine mühendislik ~ II mevcut yazılımın çözümlenmesi değildir.
+- Şelale – prototip ~ Verilen açıklamalar bunlar değildir.
+- Bileşen tabanlı – çevik ~ Bütün iş süreci yeniden tasarlanıyor.
+= Yazılım ekibi DevOps, bütün iş BPR.
+@topic p13|2|CASE, 4GL, altyapı ve kavram kanıtı|129-144
+@t altyapi|CASE|Analiz, tasarım, kod ve belgeyi destekleyen yazılım mühendisliği aracı|129
+@t altyapi|Kod üreteci|Tasarım veya kuraldan otomatik program üreten araç|132
+@t altyapi|4GL|Üst düzey ve az kodla uygulama geliştirme dili|134
+@t altyapi|Kavram kanıtı (POC)|Yeni fikrin temel koşullarda işe yaradığını küçük çapta gösterme|139
+@t altyapi|SLA|Hizmetin süre, çalışma ve destek düzeyini tanımlayan anlaşma|140
+@l
+# CASE ve kod üretimi|129
+Tasarım, belge ve kodu destekler. Hata ve süreyi azaltabilir; öğrenme, uyumluluk ve lisans riskleri vardır.
+! Otomatik üretilen kod **otomatik olarak güvenli** değildir; inceleme ve test gerekir.
+# 4GL|134
+SQL ve rapor araçları gibi üst düzey dillerdir. Az kodla hızlıdır; performans veya özelleştirme sınırı olabilir.
+# Altyapı edinimi|136
+1. Mevcut yapıyı incele
+2. Fonksiyon, performans, güvenlik ve kapasiteyi belirle
+3. Tasarla ve satın al
+4. **Kavram kanıtı** yap
+5. Teslim et, kur, bağla ve test et
+6. Üretime geç
+**POC** "işe yarar mı?" sorusuna cevap verir; tam canlı sistem değildir.
+> Yeni veritabanının 1 milyon kaydı küçük kopyada hızlı işlediğini görmek POC'dir.
+SLA ölçülebilir hizmet düzeyidir: yanıt süresi, çalışma süresi, destek vb. (s. 140).
+@s
+D|CASE|CASE araçları analiz, tasarım ve belge üretimini destekleyebilir.|Yalnız kod yazmakla sınırlı değildir.|129
+Y|Kod üreteci|Kod üretecinin çıktısı test edilmeden canlıya alınabilir.|Hatalı veya güvensiz olabilir.|133
+D|4GL|4GL az kodla rapor ve sorgu geliştirmeyi hızlandırabilir.|Bazı işlerde esneklik sınırlıdır.|134
+Y|POC|POC, bütün müşteriler için eksiksiz son sistemdir.|Küçük çaplı uygulanabilirlik denemesidir.|139
+D|SLA|SLA hizmet kesintisi ve destek süresi için ölçülebilir hedef koyabilir.|Sözleşmenin parçasıdır.|140
+Y|Altyapı|Yazılım seçimi yapılınca kapasite incelemeye gerek yoktur.|Donanım ve ağ gereksinimleri de belirlenir.|138
+D|Edinim|Altyapı kurulduktan sonra bağlantı ve kabul testleri yapılır.|Teslim almak tek başına yeterli değildir.|140
+Y|CASE|CASE araçları insan incelemesi ihtiyacını tamamen ortadan kaldırır.|Karar, güvenlik ve sonuç kontrolü gerekir.|133
+@q senaryo|3|POC|139
+Şirket büyük bir bulut geçişine karar vermeden önce kritik işlemlerin orada çalışıp çalışmadığını sınırlı veriyle deniyor. Bu nedir?
+* Kavram kanıtı ~ Küçük ölçekte uygulanabilirlik gösteriliyor.
+- Üretime tam geçiş ~ Müşterilerin tamamı taşınmadı.
+- Hizmet seviyesi raporu ~ SLA performansı ölçülmüyor.
+- 4GL ~ Programlama dili değildir.
+- Proje kapanışı ~ Karar öncesi denemedir.
+= Önce küçükte kanıtla.
+@q denetim|4|SLA|140
+Bulut firması yalnızca "sistem iyi çalışır" sözü vermiş. Yanıt süresi, kesinti ve yedekleme hedefi yazmıyor. En doğru öneri nedir?
+* Ölçülebilir SLA koşulları eklenmeli ~ Hizmet düzeyi izlenebilir olmalı.
+- Sözleşme aynen onaylanmalı ~ Kabul edilecek düzey belli değildir.
+- Kesinti süresini firma sonradan belirlemeli ~ Taraflar önce anlaşmalıdır.
+- Yedekleme bulutta sağlayıcıya göre değişmez ~ Sorumluluk ve hedef yazılmalıdır.
+- Sadece yıllık ücret yeniden pazarlığa açılmalı ~ Asıl risk ölçülmeyen hizmettir.
+= "İyi" değil; süre ve yüzde yaz.
+@topic p14|2|Yazılım test düzeyleri ve türleri|144-160
+@t test1|Birim testi|Tek fonksiyon veya kod parçasının kontrolü|145
+@t test1|Entegrasyon testi|Parçaların birlikte doğru çalıştığını kontrol etme|146
+@t test1|Sistem testi|Bütün uygulamanın uçtan uca denenmesi|149
+@t test1|Kullanıcı kabul testi|İşi yapan kişinin ürünü gerçek koşulda deneyip onaylaması|149
+@t test2|Alfa testi|Kurum içindeki geliştirici veya kalite ekibinin denemesi|150
+@t test2|Beta testi|Gerçek kullanıcıların dış ortamda sınırlı kullanımı|151
+@t test2|Regresyon testi|Değişiklikten sonra önceden çalışan işlerin tekrar denenmesi|154
+@t test2|Paralel test|Aynı veriyi eski ve yeni sisteme verip sonucu karşılaştırma|155
+@t kutu2|Beyaz kutu testi|Kodun içini ve dallarını bilerek sınama|152
+@t kutu2|Kara kutu testi|İç yapıyı bilmeden girdi ve çıktıyı deneme|153
+@l
+# Test sırası|145
+**Birim → entegrasyon → sistem → kullanıcı kabul.**
+| Yöntem | Neyi görür? |
+| Birim | Kod parçası |
+| Entegrasyon | Parçalar arasındaki veri |
+| Sistem | Bütün yazılım |
+| Kabul | Kullanıcının işi |
+Büyük patlama her parçayı bir kerede; tümdengelim önce üst parçayı (**koçan/stub**); tümevarım önce alt parçayı (**sürücü/driver**) test eder (s. 146-147, 158).
+# Özel testler|150
+**Alfa:** kurum içi. **Beta:** gerçek kullanıcı. **Regresyon:** "bozulan bir şey var mı?" **Paralel:** eski ve yeni sonuç aynı mı?
+Beyaz kutuda kodu **görürsün**; kara kutuda yalnız giriş ve sonucu görürsün.
+! Hata düzeltince önce **onay testi**, sonra **regresyon testi** yapılır.
+@s
+D|Birim testi|Birim testi hatayı küçük kod parçasında bulmayı kolaylaştırır.|Erken test düzeyidir.|145
+Y|Entegrasyon testi|Entegrasyon testi yalnız kullanıcı eğitimi ölçer.|Parçaların birlikte çalışmasını ölçer.|146
+D|Regresyon|Yeni ödeme özelliğinden sonra eski ödeme türlerinin de denenmesi regresyon testidir.|Önceden çalışan işlev korunur.|154
+Y|Beyaz kutu|Beyaz kutu testinde kodun içi hiç bilinmez.|Bu kara kutudur.|153
+D|Alfa ve beta|Alfa kurum içinde, beta gerçek kullanıcıyla yapılabilir.|Beta sınırlı dış denemedir.|151
+Y|Tümevarım|Tümevarım yaklaşımı daima en üst modülle başlar.|Alt modüllerden başlar; tümdengelim üstten başlar.|158
+D|Paralel test|Paralel testte eski ve yeni sisteme aynı girdi verilir.|Sonuçlar karşılaştırılır.|155
+Y|Kabul testi|Kabul testini kullanıcı işi bilmese de yalnız geliştirici tamamlar.|Son kullanıcı iş ihtiyacını doğrular.|149
+@q karsilastirma|3|Test türleri|153
+I. Geliştirici kodun her koşulunu inceliyor. II. Kullanıcı yalnızca doğru tutarı girip ekran sonucuna bakıyor. III. Hata düzelttikten sonra eski işlemler tekrar deneniyor. Testler nedir?
+* Beyaz kutu – kara kutu – regresyon ~ Kod içi, dış davranış, eski işler.
+- Kara kutu – beyaz kutu – paralel ~ I ve II terstir.
+- Beyaz kutu – regresyon – kara kutu ~ III eski işlevdir.
+- Alfa – beta – paralel ~ Kişi ve ortam bilgisi yetmez.
+- Birim – kabul – sistem ~ III regresyon amacıdır.
+= İçini gör, dışını dene, eskisini koru.
+@q senaryo|3|Entegrasyon|146
+Ekran, ödeme ve muhasebe modülleri tek başına çalışıyor; ama ödeme tutarı muhasebeye yanlış geçiyor. İlk hangi test düzeyi bunu yakalar?
+* Entegrasyon testi ~ Modüller arası veri kontrol edilir.
+- Birim testi ~ Tek modüle odaklanır.
+- Beta testi ~ Daha sonra gerçek kullanıcıyla yapılır.
+- Beyaz kutu ~ Bu test tekniğidir; sorulan test düzeyi değildir.
+- Kod taban çizgisi ~ Test değildir.
+= Parçalar sağlam, bağlantı bozuk: entegrasyon.
+@q siralama|3|Hata sonrası test|177
+Kritik hata düzeltildi. Güvenli kapanış sırası hangisidir?
+* Düzeltmeyi onayla → regresyonu çalıştır → sonucu kaydet → kapat ~ Hata ve yan etki incelenir.
+- Hemen kapat → sonra kullanıcıdan şikâyet bekle ~ Önce kanıt gerekir.
+- Regresyonu çalıştır → düzeltmeyi yap → kapat ~ Düzeltme önce gerekir.
+- Canlıya koy → bir ay sonra test et ~ Kontrol gecikir.
+- Yalnız geliştirici çalıştığını söylesin → kapat ~ Bağımsız kayıtlı test gerekir.
+= Bu hata düzeldi mi, başka şey bozuldu mu?
+@topic p15|2|Üretime geçiş, eğitim ve kritik başarı|160-174
+@t gecis|Paralel geçiş|Eski ve yeni sistemin bir süre birlikte çalıştırılması|162
+@t gecis|Aşamalı geçiş|Yeni sistemi bölüm veya özellik sırasıyla kullanıma alma|162
+@t gecis|Ani geçiş|Eski sistemi belirli anda kapatıp yenisini açma|162
+@t gecis|Geri dönüş planı|Sorun olunca eski güvenli duruma dönmenin adımları|161
+@t basari|Üretkenlik|Aynı kaynakla daha çok doğru iş yapabilme|167
+@t basari|Kalite|Hata, tutarsızlık ve sahtecilik düzeyi|167
+@t basari|Ekonomik değer|Toplam maliyete karşılık sağlanan iş yararı|168
+@l
+# Geçiş yöntemleri|162
+| Yöntem | Avantaj | Risk/bedel |
+| Paralel | Karşılaştırma ve kolay dönüş | Çift çalışma maliyeti |
+| Aşamalı | Risk parçalanır | Uzun sürer |
+| Ani | Hızlı ve ucuz | Hata bütün işi durdurabilir |
+Veri taşırken kayıt sayısı, toplam ve örnek kayıtlar karşılaştırılır. Denetim izi saklanır.
+# Go-live öncesi|161
+Test onayı → veri kontrolü → sorumlular → kullanıcı eğitimi → yedek → **geri dönüş planı** → canlı → izleme.
+! Geri dönüş planı canlı geçişten **sonra düşünülmez**.
+# Eğitim|163
+Rolüne göre, uygulamalı ve geçişten yeterince önce verilir. Eğiticiler ayrıca eğitilebilir.
+# Kritik başarı|166
+Üretkenlik, kalite, ekonomik değer, müşteri hizmeti. Riskler: iş, proje, tedarikçi, paydaş, teknoloji (s. 170-173).
+@s
+D|Paralel geçiş|Paralel geçiş eski ve yeni sonuçları karşılaştırmayı kolaylaştırır.|Bir süre iki sistem çalışır.|162
+Y|Ani geçiş|Ani geçiş hata durumunda en düşük riski garanti eder.|Tüm iş aynı anda etkilenebilir.|162
+D|Geri dönüş|Geri dönüş adımları canlı geçişten önce test edilmelidir.|Acil durumda uygulanabilir olmalıdır.|161
+Y|Eğitim|Eğitim bütün çalışanlara aynı ayrıntıda verilmelidir.|Rol ve ihtiyaca göre düzenlenir.|164
+D|Veri taşıma|Taşınan veride kayıt sayısı ve toplam kontrolü yapılabilir.|Eksik veya fazla kayıt bulunur.|161
+Y|Aşamalı geçiş|Aşamalı geçişte bütün işlevler tek anda açılır.|Bölüm veya modül sırasıyla geçilir.|162
+D|Kritik başarı|Müşteri şikâyetine dönüş süresi başarı ölçütü olabilir.|Müşteri hizmetini gösterir.|169
+Y|Canlı geçiş|Kabul testi onayı canlı geçişten önce gerekli değildir.|Onay ve sorumluluk belgelenmelidir.|163
+@q senaryo|4|Geçiş yöntemi|162
+Bankanın sistemi değiştiriliyor. Hata maliyeti çok yüksek; şirket bir ay iki sistemi çalıştırabilecek kaynağa sahip. En uygun yöntem hangisidir?
+* Paralel geçiş ~ Sonuçları karşılaştırır ve geri dönüşü kolaylaştırır.
+- Ani geçiş ~ Hata tüm hizmeti etkiler.
+- Geçişi tamamen iptal etmek ~ İhtiyaca yanıt vermez.
+- Yalnız yeni sistemi gece gizlice açmak ~ Eğitim ve kontrol yoktur.
+- Verileri kontrol etmeden aşamalı geçmek ~ Aşama olsa da veri doğrulanmalıdır.
+= Hata pahalı, çift işletim mümkün: paralel.
+@q denetim|4|Go-live|163
+Veriler taşınmış, sistem açılmış; fakat yedek yok, son test onayı eksik ve kullanıcılar eğitilmemiş. En doğru sonuç nedir?
+* Canlı geçiş koşulları sağlanmamıştır ~ Geri dönüş, kabul ve kullanım riski vardır.
+- Veriler taşındıysa bütün geçiş tamamdır ~ Teknik kopya yeterli değildir.
+- Yalnız yedek eksiktir; test ve eğitim sonra yapılabilir ~ Kritik kontroller önce gerekir.
+- Kullanıcı sorun bildirmezse onay gerekmez ~ Sessizlik onay değildir.
+- Geri dönüş yalnız ani geçişte gerekir ~ Bütün yöntemlerde güvenlik planıdır.
+= Test, eğitim, yedek, onay, sonra canlı.
+@topic p16|2|Hata, değişiklik, CI/CD ve bakım|174-190
+@t bakim|Hata yaşam döngüsü|Kaydı açma, önceliklendirme, düzeltme, yeniden test ve kapatma|177
+@t bakim|Acil değişiklik|Kesinti, veri kaybı veya ciddi güvenlik riski için hızlandırılmış düzeltme|184
+@t bakim|Rollback|Yeni sürümü geri alıp son güvenli duruma dönme|186
+@t bakim|Sürekli entegrasyon (CI)|Kodun sık birleştirilip otomatik derlenmesi ve test edilmesi|175
+@t bakim|Sürekli dağıtım (CD)|Testi geçen sürümün otomatik ve kontrollü yayımlanması|175
+@t bakim|Kök neden analizi|Belirtiyi değil, hatanın tekrarlanmasını sağlayan sebebi bulma|182
+@l
+# Hata yönetimi|177
+Kaydet → önceliklendir → ata → düzelt → **onay testi** → **regresyon** → kapat.
+| Öncelik | Etki |
+| Kritik | İşlem durur, veri veya güvenlik tehlikede |
+| Yüksek | Büyük iş etkisi, geçici yol yok |
+| Orta | İş yürür, düzeltme gerekir |
+| Düşük | Küçük etki |
+Kapanışı mümkünse düzeltenden **farklı** kişi yapar (s. 183).
+# Değişiklik|183
+Normal değişiklik: talep → etki → onay → test → canlı → kapanış. Acil değişiklikte süre kısalır, **kayıt ve onay kalkmaz**; belge en kısa sürede tamamlanır.
+! "Önce sistemi ayağa kaldır" doğru olabilir; **sonra kök neden** araştırılmalıdır (s. 183).
+# CI/CD ve geri dönüş|175
+CI kodu her değişiklikte birleştirip test eder. CD onaylı ve başarılı sürümü canlı ortama ulaştırır. Sürüm, test ve yetki kaydı saklanır; rollback prova edilir (s. 186).
+@s
+Y|Acil değişiklik|Acil değişiklikte kayıt ve onay gerekmez.|Hızlandırılır ama kontrol ve kayıt sürer.|184
+D|Hata yönetimi|Düzeltilen hatanın tekrarını kontrol etmek onay testidir.|Yan etkiler ayrıca regresyonla incelenir.|177
+D|CI|CI her kod değişikliğinde otomatik test çalıştırabilir.|Bütünleşme hatalarını erken bulur.|175
+Y|Rollback|Rollback yeni özelliği doğrudan daha fazla kullanıcıya açmaktır.|Önceki güvenli sürüme dönmektir.|186
+D|Kök neden|Aynı hatanın yeniden oluşmasını azaltmak için kök neden araştırılır.|Yalnız belirtiyi gidermek yetmez.|182
+Y|Değişiklik|Geliştirici kendi testini yaparsa bağımsız kontrol hiçbir zaman gerekmez.|Farklı kişinin kontrolü görevler ayrılığını destekler.|183
+D|Öncelik|Veri kaybı riski olan hata kritik kabul edilebilir.|Etki büyüktür.|184
+Y|CD|CD onaysız her kodu testsiz canlıya alır.|Onay, test ve kayıt otomasyonla uygulanır.|175
+@q denetim|4|Acil değişiklik|185
+Gece çöken sistem geliştirici tarafından çalıştırılmış. Sabah hiçbir kayıt, onay ve test sonucu bulunmuyor. Denetçinin önerisi nedir?
+* Olayın kaydını tamamlayıp test ve bağımsız incelemeyi yapmak ~ Acil çözüm sonrası kontrol kapatılır.
+- Sistem çalıştığı için dosyayı kapatmak ~ Yetkisiz veya hatalı değişiklik belirsiz kalır.
+- Sadece geliştiriciden bir sonraki sefere dikkat etmesini istemek ~ Kontrol açığı giderilmez.
+- Bütün acil değişiklikleri yasaklamak ~ Kesintiye hızlı müdahale gerekebilir.
+- Onayı müşteriden aylar sonra almak ~ İç kontrol ve teknik test önceliklidir.
+= Acil olabilir, kayıtsız olamaz.
+@q siralama|3|Hata yaşam döngüsü|177
+Hatanın doğru işlem sırası hangisidir?
+* Kaydet → önceliklendir → düzelt → onay ve regresyon testi → kapat ~ İzlenebilir akış.
+- Kapat → kaydet → düzelt → test et ~ Kapanış en sondadır.
+- Düzelt → kullanıcıdan gizle → kapat ~ Kayıt ve test yoktur.
+- Önceliklendir → kapat → regresyon → kaydet ~ Kayıt başta, kapanış sondadır.
+- Kaydet → sil → test et → düzelt ~ Hata kaydı silinmez.
+= Gör, yaz, düzelt, kanıtla, kapat.
+@topic p17|2|Girdi, işlem ve çıktı kontrolleri|191-203
+@t girdi|Sıra kontrolü|Numaraların eksiksiz ve beklenen düzende gelmesi|199
+@t girdi|Limit kontrolü|Değerin bir üst sınırı aşmaması|199
+@t girdi|Aralık kontrolü|Değerin alt ve üst sınır arasında olması|199
+@t girdi|Geçerlilik kontrolü|Değerin izinli kod veya biçimde olması|199
+@t girdi|Makullük kontrolü|İşe göre inandırıcı ve beklenen değer olması|199
+@t girdi|Kontrol basamağı|Numaranın sonuna eklenen, yazım hatası yakalayan hesaplanmış sayı|199
+@t islem|Çalıştırmalar arası toplam|İşin her aşamasında kayıt ve tutarın aynı kalıp kalmadığını kontrol etme|200
+@t islem|Yeniden hesaplama|Sonucu bağımsız biçimde tekrar hesaplama|200
+@t cikti|Mutabakat|Bir raporu başka kayıt veya kaynakla karşılaştırma|201
+@t cikti|Çıktı dağıtım kontrolü|Raporun yalnız yetkili alıcıya ulaşması|201
+@l
+# Üç kontrol noktası|191
+| Aşama | Soru | Örnek |
+| Girdi | Doğru ve yetkili veri mi? | Limit, biçim, yetki |
+| İşlem | Veri hesaplanırken bozuldu mu? | Toplam, yeniden hesaplama |
+| Çıktı | Sonuç doğru kişiye doğru ulaştı mı? | Mutabakat, rapor dağıtımı |
+# Girdi kontrolleri|199
+Sıra: 101, 102, **104** → 103 eksik. Limit: en çok 10.000 TL. Aralık: 100-10.000 TL. Geçerlilik: yalnız E veya B.
+**Makullük:** 5 yaşındaki çalışanın 30 yıllık deneyimi olmamalıdır.
+! Limit **tek sınır**, aralık **iki sınırdır**.
+# İşlem ve dosya|200
+Kayıt sayısı ve toplam giriş-çıkışta eşleşir. Dosya sürümü, erişim, log ve yedek kontrol edilir. Düzelten ve onaylayan **farklı** olur.
+# Çıktı|201
+Dağıtım, denkleştirme, hata raporu, saklama ve alıcı kaydı. Gizli raporun yazıcıda unutulması da **çıktı kontrolü** sorunudur.
+@s
+D|Aralık kontrolü|Yaş alanında 18-65 sınırı aralık kontrolüdür.|İki sınır vardır.|199
+Y|Limit kontrolü|Limit kontrolü değerin izinli harflerden biri olmasını denetler.|Bu geçerlilik kontrolüdür.|199
+Y|Çıktı|Gizli raporun yanlış kişiye gönderilmesi işlem kontrolü sorunudur.|Çıktı dağıtım kontrolü sorunudur.|201
+D|İşlem|İşlem öncesi ve sonrası kayıt toplamını karşılaştırmak işlem kontrolüdür.|Eksik kayıt fark edilir.|200
+D|Sıra kontrolü|Fatura 101 ile 103 arasında 102'nin yokluğu sıra kontrolünde bulunur.|Eksik numara araştırılır.|199
+Y|Makullük|250 yaşındaki müşteri verisi makullük kontrolünden geçmelidir.|Gerçek dışı değer reddedilir veya incelenir.|199
+D|Kontrol basamağı|Kontrol basamağı uzun numaradaki yazım hatalarını yakalayabilir.|Hesaplanan sayı eşleşmez.|199
+Y|Kontroller|Girdi kontrolü iyi yapılırsa işlem ve çıktı kontrollerine gerek yoktur.|Veri sonradan da bozulabilir veya yanlış dağıtılabilir.|191
+@q karsilastirma|3|Girdi kontrolleri|199
+Para alanı 100-5.000 TL kabul ediyor; il kodu yalnız iki haneli mevcut kod kabul ediyor; faturalarda 203 atlanmış. Kontroller nedir?
+* Aralık – geçerlilik – sıra ~ İki sınır, izinli kod, eksik numara.
+- Limit – makullük – sıra ~ Para alanında alt sınır da vardır; il kodu izinli değerdir.
+- Geçerlilik – aralık – kontrol basamağı ~ Eşleşmeler yanlıştır.
+- Sıra – limit – geçerlilik ~ Alanlarla uyuşmaz.
+- Makullük – sıra – dağıtım ~ İki sınır ve eksik fatura tanınmamıştır.
+= Aralık iki sınır, geçerli değer, kaçırılmış numara.
+@q senaryo|4|Üç kontrol|191
+Maaş verisi doğru girilmiş, program sosyal kesintiyi iki kez düşmüş, bordro ise doğru kişiye ulaşmış. Sorun hangi kontrol noktasında oluşmuştur?
+* İşlem kontrolü ~ Hesaplama sırasında hata olmuştur.
+- Girdi kontrolü ~ İlk veri doğrudur.
+- Çıktı dağıtım kontrolü ~ Rapor doğru kişiye gitmiştir.
+- Proje portföy yönetimi ~ Uygulama hesaplamasıyla ilgisizdir.
+- Yetkilendirme ~ Kimin erişebildiği sorusu değildir.
+= Doğru girdi, yanlış hesap: işlem.
+@q denetim|4|Çıktı kontrolü|201
+Maaş dosyasında kişi sayısı kaynakla aynı, tutarlar farklı. Ayrıca rapor herkese açık klasöre konmuş. En doğru bulgu nedir?
+* Tutar mutabakatı ve çıktı erişimi hatalıdır ~ Doğruluk ve gizlilik ayrı ihlaldir.
+- Kişi sayısı aynıysa bütün rapor doğrudur ~ Tutar farkını gizleyebilir.
+- Yalnız erişim hatası vardır; tutar farkı normaldir ~ İki sorun da vardır.
+- Yalnız girdi kontrolü gereklidir ~ Çıktı ve işlem kontrolü de gerekir.
+- Rapor klasöre konduğu için dağıtım kontrolü vardır ~ Yetkili alıcı kontrol edilmemiştir.
+= Adet doğru olsa da para ve alıcıyı kontrol et.
