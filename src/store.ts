@@ -15,6 +15,7 @@ export const merge = (a: State, b: State): State => {
   for (const [k, t] of Object.entries(cur.topics)) { const o = r.topics[k]; r.topics[k] = o ? { read: t.read ?? o.read, mini: t.mini ?? o.mini, hist: t.hist.length >= o.hist.length ? t.hist : o.hist, fmts: [...new Set([...o.fmts, ...t.fmts])] } : t }
   for (const f of ['days', 'concepts'] as const) for (const [k, v] of Object.entries(cur[f])) { const o = r[f][k]; r[f][k] = o ? [Math.max(o[0], v[0]), Math.max(o[1], v[1])] : v }
   for (const [k, v] of Object.entries(cur.mix)) r.mix[k] = Math.max(r.mix[k] ?? 0, v)
+  r.saved = { ...old.saved }; for (const [k, v] of Object.entries(cur.saved ?? {})) if (Math.abs(v) >= Math.abs(r.saved[k] ?? 0)) r.saved[k] = v
   r.exams = [...new Map([...old.exams, ...cur.exams].map(e => [e.id, e])).values()].sort((x, y) => x.id - y.id)
   return r
 }

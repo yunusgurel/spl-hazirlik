@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { LEVEL_LABEL, TYPE_LABEL, examBy, grade, needsReteach, partNos, sectionFor, topicOf } from './engine'
+import { DuelResult, reportText } from './Extra'
 import type { ExamResult, Live, Question, State } from './types'
-import { Bar, Icon, SectionView, pageRef, pct, tone } from './ui'
+import { Bar, Icon, SectionView, pageRef, pct, share, tone } from './ui'
 
 const L = 'ABCDE'
-type Props = { s: State; update(f: (s: State) => State): void; live: Live; setLive(l: Live | null): void; close(): void; openTopic(id: string): void }
+type Props = { s: State; update(f: (s: State) => State): void; live: Live; setLive(l: Live | null): void; close(): void; openTopic(id: string): void; say(m: string): void }
 
 export const QuestionBody = ({ q }: { q: Question }) => <>
   <div className="stem">{q.stem.split('\n').map((x, i) => <p key={i}>{x}</p>)}</div>
@@ -29,9 +30,14 @@ export const Explain = ({ q, choice }: { q: Question; choice: number | null }) =
 
 const clock = (ms: number) => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}` }
 
+const Tools = ({ q, s, update, say }: { q: Question; s: State; update: Props['update']; say(m: string): void }) => {
+  const id = q.ids[0], on = (s.saved?.[id] ?? 0) > 0, can = !id.startsWith('calc')
+  return <div className="tools">{can && <button aria-pressed={on} onClick={() => { update(st => ({ ...st, saved: { ...st.saved, [id]: on ? -Date.now() : Date.now() } })); say(on ? 'Kayıt kaldırıldı.' : 'Kaydedildi. Yanlışlar sekmesinde bulabilirsin.') }}><Icon n="star" size={18} />{on ? 'Kaydedildi' : 'Kaydet'}</button>}<button onClick={async () => { const r = await share(reportText(q)); if (r !== 'shared') say(r === 'copied' ? 'Soru metni kopyalandı. Uygulamayı hazırlayana gönder.' : 'Kopyalanamadı.') }}><Icon n="flag" size={18} />Hata bildir</button></div>
+}
+
 export const Quiz = (p: Props) => p.live.end ? <Result {...p} /> : <Run {...p} />
 
-const Run = ({ s, update, live, setLive, close, openTopic }: Props) => {
+const Run = ({ s, update, live, setLive, close, openTopic, say }: Props) => {
   const exam = live.mode === 'exam', q = live.qs[live.i], done = live.done[live.i]
   const [now, setNow] = useState(Date.now()), [ask, setAsk] = useState(false), [map, setMap] = useState(false)
   const top = useRef<HTMLDivElement>(null), finished = useRef(false)
@@ -49,6 +55,7 @@ const Run = ({ s, update, live, setLive, close, openTopic }: Props) => {
         const g = live.picks[i] !== null && x.options[live.picks[i]!].ok, a = (parts[x.topic] ??= [0, 0]); a[1]++; if (g) { a[0]++; ok++ }
       })
       const r: ExamResult = { id: live.start, exam: topicOf[live.qs[0].topic].exam, title: live.title, score: Math.round(ok / live.qs.length * 100), ok, total: live.qs.length, secs: Math.round((Math.min(end, live.limit ?? end) - live.start) / 1000), parts }
+      if (live.duel) return n
       return { ...n, exams: [...n.exams.filter(e => e.id !== r.id), r] }
     })
     if (live.mode === 'mini' && live.topic) {
@@ -64,6 +71,16 @@ const Run = ({ s, update, live, setLive, close, openTopic }: Props) => {
 
   const submit = () => { if (live.picks[live.i] === null) return; update(st => grade(st, q, live.picks[live.i], live.unsure[live.i])); set({ done: at(live.done, true) }) }
   const go = (i: number) => { setMap(false); set({ i }) }
+  const key = useRef<(e: KeyboardEvent) => void>(() => {})
+  key.current = e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || ask) return
+    const k = '12345'.includes(e.key) ? +e.key - 1 : 'abcde'.indexOf(e.key.toLowerCase())
+    if (e.key.length === 1 && k >= 0 && k < 5 && !done) set({ picks: at(live.picks, k) })
+    else if (e.key === 'Enter' && !(e.target as HTMLElement).closest('button,a,input,summary')) { if (done) live.i === live.qs.length - 1 ? finish() : go(live.i + 1); else if (!exam) submit(); else if (live.i < live.qs.length - 1) go(live.i + 1) }
+    else if (exam && e.key === 'ArrowRight' && live.i < live.qs.length - 1) go(live.i + 1)
+    else if (exam && e.key === 'ArrowLeft' && live.i) go(live.i - 1)
+  }
+  useEffect(() => { const f = (e: KeyboardEvent) => key.current(e); addEventListener('keydown', f); return () => removeEventListener('keydown', f) }, [])
   const last = live.i === live.qs.length - 1, blank = live.picks.filter(x => x === null).length
   const reteach = done && !q.options[live.picks[live.i]!].ok && needsReteach(s, q.topic)
   return <div className="quiz" ref={top}>
@@ -82,6 +99,7 @@ const Run = ({ s, update, live, setLive, close, openTopic }: Props) => {
         return <button key={i} role="radio" aria-checked={sel} disabled={done} className={(sel ? 'sel ' : '') + (done ? o.ok ? 'ok' : sel ? 'no' : 'dim' : '')} onClick={() => set({ picks: at(live.picks, exam && sel ? null : i) })}><b>{L[i]}</b><span>{o.t}</span></button>
       })}</div>
       {done && <Explain q={q} choice={live.picks[live.i]} />}
+      {done && <Tools q={q} s={s} update={update} say={say} />}
       {reteach && <div className="reteach"><h2>Bu konuda üst üste iki yanlış oldu. Önce kısaca tekrar edelim.</h2><SectionView topic={q.topic} s={sectionFor(q.topic, q.page)} /><button className="btn ghost" onClick={() => { openTopic(q.topic) }}>Konunun tamamını aç</button></div>}
     </main>
     <footer className="qfoot">
@@ -94,21 +112,23 @@ const Run = ({ s, update, live, setLive, close, openTopic }: Props) => {
   </div>
 }
 
-const Result = ({ live, setLive, close, openTopic }: Props) => {
+const Result = ({ s, update, live, setLive, close, openTopic, say }: Props) => {
   const good = live.qs.map((q, i) => live.picks[i] !== null && q.options[live.picks[i]!].ok), ok = good.filter(Boolean).length, n = live.mode === 'exam' ? live.qs.length : live.done.filter(Boolean).length || live.qs.length
-  const [only, setOnly] = useState(true), score = Math.round(ok / n * 100), exam = live.mode === 'exam', code = topicOf[live.qs[0].topic].exam
+  const [only, setOnly] = useState(true), score = Math.round(ok / n * 100), exam = live.mode === 'exam', secs = live.end ? Math.round((Math.min(live.end, live.limit ?? live.end) - live.start) / 1000 / live.qs.length) : 0, code = topicOf[live.qs[0].topic].exam
   const by: Record<string, [number, number]> = {}
   live.qs.forEach((q, i) => { const a = (by[q.topic] ??= [0, 0]); a[1]++; if (good[i]) a[0]++ })
   const rows = Object.entries(by).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1])
   const bye = () => { setLive(null); close() }
   return <div className="page result">
     <div className={'score ' + tone(score / 100)}><strong>{exam ? score : `${ok}/${n}`}</strong><p>{exam ? `SPL ${code} · ${n} soruda ${ok} doğru` : live.title}</p>
-      {exam && <p>{score >= 60 ? 'Lisans için gereken 60 ortalamanın üzerinde.' : score >= 50 ? 'Konu barajı olan 50’yi geçtin, ama lisans için ortalamanın 60 olması gerekiyor.' : 'Konu barajı olan 50’nin altında.'}</p>}
+      {exam && secs > 0 && <p>Soru başına {secs} saniye{live.limit ? ' (sınavda 108 saniye var)' : ''}</p>}
+      {exam && !live.duel && <p>{score >= 60 ? 'Lisans için gereken 60 ortalamanın üzerinde.' : score >= 50 ? 'Konu barajı olan 50’yi geçtin, ama lisans için ortalamanın 60 olması gerekiyor.' : 'Konu barajı olan 50’nin altında.'}</p>}
       {live.mode === 'mini' && <p>{ok >= 2 ? 'Mini kontrol tamam. Şimdi konu sorularına geçebilirsin.' : 'Konuyu bir kez daha gözden geçir, sonra yeniden dene.'}</p>}</div>
+    {live.duel && <DuelResult live={live} ok={ok} say={say} />}
     {exam && <section className="card"><h2>Bölüm başarısı</h2>{partNos(code).map(p => { const r = rows.filter(([t]) => topicOf[t].part === p), a = r.reduce((x, y) => x + y[1][0], 0), b = r.reduce((x, y) => x + y[1][1], 0); return b ? <div className="line" key={p}><span>{examBy[code].parts[p - 1]}</span><b>{a}/{b}</b><Bar v={a / b} tone={tone(a / b)} label={examBy[code].parts[p - 1]} /></div> : null })}</section>}
     {rows.length > 1 && <section className="card"><h2>Konu konu sonuç</h2>{rows.map(([t, [a, b]]) => <button className="line tap" key={t} onClick={() => openTopic(t)}><span>{topicOf[t].title}</span><b>{a}/{b}</b><Bar v={a / b} tone={tone(a / b)} label={`${topicOf[t].title} ${pct(a / b)}`} /></button>)}</section>}
     <section><div className="row between"><h2>Soruların açıklaması</h2><button className="btn text" onClick={() => setOnly(!only)}>{only ? 'Hepsini göster' : 'Yalnız yanlışlar'}</button></div>
-      {live.qs.map((q, i) => (only && good[i]) || (!exam && !live.done[i]) ? null : <details className="card review" key={q.uid}><summary><Icon n={good[i] ? 'check' : 'x'} size={18} /><span>{i + 1}. {q.stem.split('\n')[0]}</span></summary><QuestionBody q={q} /><ul className="plain">{q.options.map((o, j) => <li key={j} className={o.ok ? 'ok' : j === live.picks[i] ? 'no' : ''}><b>{L[j]}</b> {o.t}</li>)}</ul><Explain q={q} choice={live.picks[i]} /></details>)}
+      {live.qs.map((q, i) => (only && good[i]) || (!exam && !live.done[i]) ? null : <details className="card review" key={q.uid}><summary><Icon n={good[i] ? 'check' : 'x'} size={18} /><span>{i + 1}. {q.stem.split('\n')[0]}</span></summary><QuestionBody q={q} /><ul className="plain">{q.options.map((o, j) => <li key={j} className={o.ok ? 'ok' : j === live.picks[i] ? 'no' : ''}><b>{L[j]}</b> {o.t}</li>)}</ul><Explain q={q} choice={live.picks[i]} /><Tools q={q} s={s} update={update} say={say} /></details>)}
       {only && good.every(Boolean) && <p className="empty">Hepsi doğru. Açıklanacak yanlış yok.</p>}</section>
     <div className="stickybtn"><button className="btn" onClick={bye}>Tamam</button></div>
   </div>

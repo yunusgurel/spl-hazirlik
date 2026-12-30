@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CALC, FORMATS, NEED, accuracy, bankOf, buildExam, buildMini, buildReview, buildSet, current, dayKey, daysLeft, dueIds, examAccuracy, examBy, examDate, examProgress, exams, items, lookup, nextTopic, partAccuracy, partName, partNos, shares, status, terms, topicOf, topicsOf, unsureIds, weakTopics, wrongIds } from './engine'
+import { CALC, FORMATS, NEED, accuracy, bankOf, buildDaily, buildExam, buildMini, buildReview, buildSet, current, dayKey, daysLeft, dueIds, estimate, examAccuracy, findLessons, examBy, examDate, examProgress, exams, items, lookup, nextTopic, partAccuracy, partName, partNos, shares, status, streak, terms, topicOf, topicsOf, unsureIds, weakTopics, wrongIds } from './engine'
 import type { Format } from './engine'
+import { Cards, DuelInvite, Heat, ReadAloud, Summary, duelSet, newDuel, parseDuel, savedIds } from './Extra'
 import { Quiz } from './Quiz'
 import { empty, merge, useStore, valid } from './store'
 import type { Live, Question, State } from './types'
@@ -12,7 +13,7 @@ const EXAM_MIN = 45
 
 export default function App() {
   const { s, update, live, setLive, cloud } = useStore()
-  const [tab, setTab] = useState<Tab>('home'), [topic, setTopic] = useState<string | null>(null), [settings, setSettings] = useState(false), [play, setPlay] = useState(() => !!live && live.mode === 'exam' && !live.end), [msg, setMsg] = useState('')
+  const [tab, setTab] = useState<Tab>('home'), [topic, setTopic] = useState<string | null>(null), [settings, setSettings] = useState(false), [play, setPlay] = useState(() => !!live && live.mode === 'exam' && !live.end), [msg, setMsg] = useState(''), [over, setOver] = useState<{ k: 'cards'; ids: string[]; title: string } | { k: 'sum' } | null>(null), [duel, setDuel] = useState(() => parseDuel(location.hash))
 
   useEffect(() => {
     const root = document.documentElement, mq = matchMedia('(prefers-color-scheme: dark)')
@@ -20,7 +21,9 @@ export default function App() {
     f(); mq.addEventListener('change', f); const o = new MutationObserver(f); o.observe(root, { attributeFilter: ['data-theme'] })
     return () => { mq.removeEventListener('change', f); o.disconnect() }
   }, [s.settings.theme])
-  useEffect(() => { window.scrollTo(0, 0) }, [tab, topic, settings, play])
+  useEffect(() => { window.scrollTo(0, 0) }, [tab, topic, settings, play, over])
+  useEffect(() => { const f = () => { const d = parseDuel(location.hash); if (d) setDuel(d) }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f) }, [])
+  const endDuel = () => { setDuel(null); try { history.replaceState(null, '', location.pathname + location.search) } catch { /* çerçeve içinde olabilir */ } }
   useEffect(() => { if (!msg) return; const t = setTimeout(() => setMsg(''), 3200); return () => clearTimeout(t) }, [msg])
 
   const e = current(s)
@@ -30,33 +33,35 @@ export default function App() {
     const n = qs.length, now = Date.now()
     setLive({ mode, title, qs, i: 0, picks: Array(n).fill(null), done: Array(n).fill(false), unsure: Array(n).fill(false), start: now, exam: topicOf[qs[0].topic].exam, ...x }); setPlay(true)
   }
-  const openTopic = (id: string) => { setTopic(id); setTab('topics'); setPlay(false); setSettings(false); update(st => ({ ...st, lastTopic: id, settings: { ...st.settings, exam: topicOf[id].exam } })) }
-  const nav = (t: Tab) => { setTab(t); setTopic(null); setSettings(false); setPlay(false) }
-  const ctx: Ctx = { e, s, update, start, openTopic, nav, resume: live && !live.end ? { title: live.exam && live.exam !== e ? `${live.exam} · ${live.title}` : live.title, i: live.i, n: live.qs.length, same: !live.exam || live.exam === e, go: () => setPlay(true) } : null }
+  const openTopic = (id: string) => { setTopic(id); setTab('topics'); setPlay(false); setSettings(false); setOver(null); update(st => ({ ...st, lastTopic: id, settings: { ...st.settings, exam: topicOf[id].exam } })) }
+  const nav = (t: Tab) => { setOver(null); setTab(t); setTopic(null); setSettings(false); setPlay(false) }
+  const ctx: Ctx = { over: setOver, e, s, update, start, openTopic, nav, resume: live && !live.end ? { title: live.exam && live.exam !== e ? `${live.exam} · ${live.title}` : live.title, i: live.i, n: live.qs.length, same: !live.exam || live.exam === e, go: () => setPlay(true) } : null }
 
-  if (play && live) return <Quiz key={live.start} s={s} update={update} live={live} setLive={setLive} close={() => setPlay(false)} openTopic={openTopic} />
+  const toast = msg && <div className="toast" role="status">{msg}</div>
+  const invite = duel && <DuelInvite d={duel} no={endDuel} go={() => { const [t, q, x] = duelSet(duel); endDuel(); start('exam', t, q, x) }} />
+  if (play && live) return <><Quiz key={live.start} s={s} update={update} live={live} setLive={setLive} close={() => setPlay(false)} openTopic={openTopic} say={setMsg} />{invite}{toast}</>
   return <>
-    <div className="page">
+    {over ? over.k === 'cards' ? <Cards s={s} update={update} ids={over.ids} title={over.title} close={() => setOver(null)} /> : <Summary e={e} close={() => setOver(null)} openTopic={openTopic} /> : <div className="page">
       {!settings && !(tab === 'topics' && topic) && <ExamBar s={s} e={e} set={setExam} />}
       {settings ? <Settings s={s} e={e} update={update} close={() => setSettings(false)} cloud={cloud} say={setMsg} />
         : tab === 'home' ? <Home {...ctx} gear={() => setSettings(true)} />
           : tab === 'topics' ? topic ? <TopicPage key={topic} id={topic} back={() => setTopic(null)} {...ctx} /> : <Topics {...ctx} />
             : tab === 'quiz' ? <Practice key={e} {...ctx} /> : tab === 'wrong' ? <Wrong key={e} {...ctx} /> : tab === 'exam' ? <Exam {...ctx} /> : <Stats {...ctx} setExam={setExam} />}
-    </div>
+    </div>}
     <nav className="tabs" aria-label="Ana gezinme">{TABS.map(([t, l]) => <button key={t} aria-current={tab === t && !settings ? 'page' : undefined} onClick={() => nav(t)}><Icon n={t === 'topics' ? 'book' : t} />{l}</button>)}</nav>
-    {msg && <div className="toast" role="status">{msg}</div>}
+    {invite}{toast}
   </>
 }
 
-interface Ctx { /** seçili sınav kodu */ e: string; s: State; update(f: (s: State) => State): void; start(m: Live['mode'], t: string, q: Question[], x?: Partial<Live>): void; openTopic(id: string): void; nav(t: Tab): void; resume: { title: string; i: number; n: number; same: boolean; go(): void } | null }
+interface Ctx { over(o: { k: 'cards'; ids: string[]; title: string } | { k: 'sum' }): void; /** seçili sınav kodu */ e: string; s: State; update(f: (s: State) => State): void; start(m: Live['mode'], t: string, q: Question[], x?: Partial<Live>): void; openTopic(id: string): void; nav(t: Tab): void; resume: { title: string; i: number; n: number; same: boolean; go(): void } | null }
 
 const ExamBar = ({ s, e, set }: { s: State; e: string; set(c: string): void }) => <nav className="exambar" aria-label="Sınav seç">{exams.map(x => <button key={x.code} aria-pressed={x.code === e} ref={n => { if (n && x.code === e && n.parentElement) n.parentElement.scrollLeft = n.offsetLeft - 80 }} onClick={() => set(x.code)}><b>{x.code}</b><small>{pct(examProgress(s, x.code))}</small></button>)}</nav>
 
-const Home = ({ e, s, start, openTopic, nav, resume: any, gear }: Ctx & { gear(): void }) => {
+const Home = ({ over, e, s, start, openTopic, nav, resume: any, gear }: Ctx & { gear(): void }) => {
   const resume = any?.same ? any : null // başka sınavda yarım kalan oturum burada açılmaz
   const topics = topicsOf[e], st = topics.map(t => status(s, t.id)), overall = st.reduce((a, b) => a + b.pct, 0) / topics.length / 100, doneN = st.filter(x => x.done).length
   const [n, ok] = s.days[dayKey()] ?? [0, 0], goal = s.settings.goal, wrong = wrongIds(s, e), due = dueIds(s, e), left = daysLeft(s, e), nx = nextTopic(s, e), nxs = status(s, nx.id)
-  const acc = examAccuracy(s, e), weak = weakTopics(s, e).slice(0, 4), remain = topics.length - doneN
+  const acc = examAccuracy(s, e), weak = weakTopics(s, e).slice(0, 4), remain = topics.length - doneN, est = estimate(s, e), run = streak(s), today = [...new Set([...due, ...wrong])].length
   const cont = () => resume ? resume.go() : !nxs.checks.read ? openTopic(nx.id) : !nxs.checks.mini ? start('mini', 'Mini kontrol', buildMini(s, nx.id), { topic: nx.id }) : start('practice', nx.title, buildSet(s, { topics: [nx.id], n: 10 }), { topic: nx.id })
   return <>
     <section className="hero">
@@ -68,7 +73,9 @@ const Home = ({ e, s, start, openTopic, nav, resume: any, gear }: Ctx & { gear()
     </section>
     {left === null && <button className="card tap hint" onClick={gear}><span>Sınav tarihini gir. Günlük konu sayısını ve tekrar aralıklarını ona göre ayarlayayım.</span><Icon n="next" /></button>}
     {left !== null && left > 0 && remain > 0 && <p className="planline">Yetişmek için günde yaklaşık <b>{Math.ceil(remain / Math.max(1, left - 1))} konu</b> bitirmelisin ({remain} konu kaldı).</p>}
-    <section className="card"><div className="row between"><h2>Bugünkü hedef</h2><b>{n} / {goal} soru</b></div><Bar v={n / goal} tone={n >= goal ? 'good' : ''} label="Günlük hedef" />{n > 0 && <small>Bugünkü başarı {pct(ok / n)} · tüm sınavların toplamı</small>}</section>
+    <section className="card"><h2>Bugünün karması</h2><p>{today ? `${Math.min(6, today)} tekrar` : 'Yeni sorular'}, sıradaki konu ve zayıf yerlerinden 15 soru.</p><button className="btn" onClick={() => start('practice', 'Bugünün karması', buildDaily(s, e))}>Karmayı başlat</button><div className="row"><button className="btn ghost ic" onClick={() => over({ k: 'cards', ids: topics.map(t => t.id), title: `SPL ${e} · tüm konular` })}><Icon n="card" size={18} />Kartlar</button><button className="btn ghost ic" onClick={() => over({ k: 'sum' })}><Icon n="list" size={18} />Son gün özeti</button></div></section>
+    {est.n >= 30 && <section className="card"><div className="row between"><h2>Tahmini puan</h2><b className="est">{est.lo}–{est.hi}</b></div><div className="range" role="img" aria-label={`Tahmini puan aralığı ${est.lo} ile ${est.hi} arası, baraj 50`}><i style={{ left: est.lo + '%', width: Math.max(2, est.hi - est.lo) + '%' }} className={est.lo >= 60 ? 'good' : est.v >= 50 ? 'mid' : 'bad'} /><u style={{ left: '50%' }} /><u style={{ left: '60%' }} /></div><small>Çizgiler 50 barajını ve 60 ortalamayı gösterir. {est.all - est.seen > 0 ? `Henüz soru çözmediğin ${est.all - est.seen} konu düşük sayıldı. ` : ''}Uygulamadaki cevaplarına dayanan kaba bir tahmindir.</small></section>}
+    <section className="card"><div className="row between"><h2>Bugünkü hedef</h2><b>{n} / {goal} soru</b></div><Bar v={n / goal} tone={n >= goal ? 'good' : ''} label="Günlük hedef" />{(n > 0 || run > 1) && <small>{[n > 0 ? `Bugünkü başarı ${pct(ok / n)}` : '', run > 1 ? `${run} gündür aralıksız` : '', 'tüm sınavların toplamı'].filter(Boolean).join(' · ')}</small>}</section>
     <div className="tiles">
       <button onClick={() => nav('topics')}><b>{doneN}<i>/{topics.length}</i></b>Tamamlanan konu</button>
       <button onClick={() => nav('stats')}><b>{pct(acc?.v)}</b>Bu sınavda başarı</button>
@@ -79,30 +86,33 @@ const Home = ({ e, s, start, openTopic, nav, resume: any, gear }: Ctx & { gear()
   </>
 }
 
-const Topics = ({ e, s, openTopic }: Ctx) => {
+const Topics = ({ over, e, s, openTopic }: Ctx) => {
   const [find, setFind] = useState(''), f = find.trim().toLocaleLowerCase('tr')
-  const hits = useMemo(() => f.length < 2 ? [] : bankOf.terms[e].filter(t => (t.term + ' ' + t.def).toLocaleLowerCase('tr').includes(f)).sort((a, b) => +b.term.toLocaleLowerCase('tr').includes(f) - +a.term.toLocaleLowerCase('tr').includes(f)).slice(0, 30), [f, e])
+  const hits = useMemo(() => f.length < 2 ? [] : bankOf.terms[e].filter(t => (t.term + ' ' + t.def).toLocaleLowerCase('tr').includes(f)).sort((a, b) => +b.term.toLocaleLowerCase('tr').includes(f) - +a.term.toLocaleLowerCase('tr').includes(f)).slice(0, 30), [f, e]), les = useMemo(() => findLessons(f, e), [f, e]), other = useMemo(() => f.length < 2 ? [] : exams.filter(x => x.code !== e).flatMap(x => bankOf.terms[x.code].filter(t => t.term.toLocaleLowerCase('tr').includes(f)).slice(0, 4)), [f, e])
   return <><Head title="Konular" sub="Önce anlatım, sonra mini kontrol, sonra sorular." />
-    <input id="ara" type="search" placeholder={`${e} içinde kavram ara`} aria-label="Kavram ara" value={find} onChange={e => setFind(e.target.value)} />
-    {f.length >= 2 ? <section className="card gloss">{hits.map(t => <button key={t.id} className="term tap" onClick={() => openTopic(t.topic)}><b>{t.term}</b><span>{t.def}</span><small className="ref">{pageRef(t.page, t.topic)}</small></button>)}{!hits.length && <p className="empty">Bu kelimeyle eşleşen kavram yok.</p>}</section>
-      : partNos(e).map(p => <section key={p}><div className="row between part"><h2>{p}. {examBy[e].parts[p - 1]}</h2><span>{pct(partAccuracy(s, e, p)?.v)}</span></div>{topicsOf[e].filter(t => t.part === p).map(t => { const x = status(s, t.id); return <button key={t.id} className="card tap topic" onClick={() => openTopic(t.id)}><div className="row between"><b>{t.title}</b>{x.done ? <span className="done"><Icon n="check" size={16} />Tamam</span> : <span>%{x.pct}</span>}</div><small>Kitap s. {t.pages}{x.acc !== null ? ` · Başarı ${pct(x.acc)}` : ''}</small><Bar v={x.pct / 100} tone={x.done ? 'good' : ''} label={t.title} /></button> })}</section>)}
+    <input id="ara" type="search" placeholder="Kavram veya konu ara" aria-label="Kavram ara" value={find} onChange={e => setFind(e.target.value)} />
+    {f.length >= 2 ? <section className="card gloss">{hits.map(t => <button key={t.id} className="term tap" onClick={() => openTopic(t.topic)}><b>{t.term}</b><span>{t.def}</span><small className="ref">{pageRef(t.page, t.topic)}</small></button>)}{les.map((l, i) => <button key={'l' + i} className="term tap" onClick={() => openTopic(l.topic)}><b>{l.h}</b><span>Ders: {topicOf[l.topic].title}</span><small className="ref">{pageRef(l.page, l.topic)}</small></button>)}{other.map(t => <button key={t.id} className="term tap" onClick={() => openTopic(t.topic)}><b>{t.term}</b><span>{t.def}</span><small className="ref">SPL {topicOf[t.topic].exam} · {topicOf[t.topic].title}</small></button>)}{!hits.length && !les.length && !other.length && <p className="empty">Bu kelimeyle eşleşen kavram veya ders yok.</p>}</section>
+      : <><div className="row"><button className="btn ghost ic" onClick={() => over({ k: 'sum' })}><Icon n="list" size={18} />Son gün özeti</button><button className="btn ghost ic" onClick={() => over({ k: 'cards', ids: topicsOf[e].map(t => t.id), title: `SPL ${e} · tüm konular` })}><Icon n="card" size={18} />Kartlar</button></div>{partNos(e).map(p => <section key={p}><div className="row between part"><h2>{p}. {examBy[e].parts[p - 1]}</h2><span>{pct(partAccuracy(s, e, p)?.v)}</span></div>{topicsOf[e].filter(t => t.part === p).map(t => { const x = status(s, t.id); return <button key={t.id} className="card tap topic" onClick={() => openTopic(t.id)}><div className="row between"><b>{t.title}</b>{x.done ? <span className="done"><Icon n="check" size={16} />Tamam</span> : <span>%{x.pct}</span>}</div><small>Kitap s. {t.pages}{x.acc !== null ? ` · Başarı ${pct(x.acc)}` : ''}</small><Bar v={x.pct / 100} tone={x.done ? 'good' : ''} label={t.title} /></button> })}</section>)}</>}
   </>
 }
 
-const TopicPage = ({ id, back, s, update, start }: Ctx & { id: string; back(): void }) => {
+const TopicPage = ({ over, openTopic, id, back, s, update, start }: Ctx & { id: string; back(): void }) => {
   const t = topicOf[id], x = status(s, id), key = terms.filter(k => k.topic === id), [show, setShow] = useState<Record<string, 1>>({})
   const mark = () => update(st => ({ ...st, topics: { ...st.topics, [id]: { ...(st.topics[id] ?? { hist: '', fmts: [] }), read: 1 } } }))
   const mini = () => { mark(); start('mini', 'Mini kontrol', buildMini(s, id), { topic: id }) }
   const go = (n: number, format?: Format) => start('practice', t.title, buildSet(s, { topics: [id], n, format }), { topic: id })
   return <article><Head title={t.title} sub={`SPL ${t.exam} · ${partName(id)} · Kitap s. ${t.pages}`} onBack={back} />
+    <ReadAloud t={t} />
     <h2 className="big">Konu anlatımı</h2>
     {t.lesson.map((l, i) => <SectionView key={i} s={l} topic={id} />)}
     <h2 className="big">Ezberlenecek kavramlar</h2><p className="muted">Tanımı önce kendin söyle, sonra dokunup kontrol et.</p>
     <div className="gloss card">{key.map(k => <button key={k.id} className="term tap" aria-expanded={!!show[k.id]} onClick={() => setShow(o => { const n = { ...o }; if (n[k.id]) delete n[k.id]; else n[k.id] = 1; return n })}><b>{k.term}</b>{show[k.id] ? <><span>{k.def}</span><small className="ref">{pageRef(k.page, id)}</small></> : <small>Tanımı göster</small>}</button>)}</div>
+    <button className="btn ghost ic" onClick={() => over({ k: 'cards', ids: [id], title: t.title })}><Icon n="card" size={18} />Bu kavramları kartla çalış</button>
     <section className="card next"><h2>{x.checks.mini ? 'Konu soruları' : 'Mini kontrol'}</h2>
       {x.checks.mini ? <><button className="btn" onClick={() => go(10)}>10 karışık soru</button><div className="row"><button className="btn ghost" onClick={() => go(8, 'oncul')}>Öncüllü</button><button className="btn ghost" onClick={() => go(6, 'senaryo')}>Senaryolu</button><button className="btn ghost" onClick={() => go(8, 'tanim')}>Tanım</button></div><button className="btn text" onClick={mini}>Mini kontrolü yeniden yap</button></>
         : <><p>3 kısa soruyla konuyu anlayıp anlamadığını gör. En az 2 doğru yeterli.</p><button className="btn" onClick={mini}>Anlatımı okudum, başla</button></>}</section>
     <section className="card"><h2>Tamamlanma koşulları</h2><ul className="checks">{([[x.checks.read, 'Konu anlatımı okundu'], [x.checks.mini, 'Mini kontrol geçildi'], [x.checks.right, `${NEED.right} farklı bilgi doğru yanıtlandı (${Math.min(x.right, NEED.right)}/${NEED.right})`], [x.checks.acc, `Son sorularda en az %75 başarı (${pct(x.acc)})`], [x.checks.fmts, `${NEED.fmts} farklı soru türünde doğru (${Math.min(s.topics[id]?.fmts.length ?? 0, NEED.fmts)}/${NEED.fmts})`]] as [boolean, string][]).map(([c, l]) => <li key={l} className={c ? 'ok' : ''}>{c ? <Icon n="check" size={18} /> : <i />}{l}</li>)}</ul></section>
+    {(() => { const l = topicsOf[t.exam], nx = l[l.indexOf(t) + 1]; return nx ? <button className="card tap hint" onClick={() => openTopic(nx.id)}><span><small>Sonraki konu</small><br />{nx.title}</span><Icon n="next" /></button> : null })()}
   </article>
 }
 
@@ -130,14 +140,14 @@ const describe = (id: string) => {
   const o = (x as (typeof items)[number]); return { topic: o.topic, head: o.stem.split('\n')[0], sub: `Cevap: ${o.options.find(a => a.ok)!.t}. ${o.key}`, page: o.page }
 }
 const Wrong = ({ e, s, start }: Ctx) => {
-  const w = wrongIds(s, e), u = unsureIds(s, e), [v, setV] = useState<'w' | 'u'>('w'), list = v === 'w' ? w : u, [max, setMax] = useState(30)
+  const w = wrongIds(s, e), u = unsureIds(s, e), k = savedIds(s, e), [v, setV] = useState<'w' | 'u' | 'k'>('w'), list = v === 'w' ? w : v === 'u' ? u : k, [max, setMax] = useState(30)
   return <><Head title="Yanlış defteri" sub="Bir kayıt, üst üste iki doğru cevapla kapanır." />
-    <Chips label="Liste" value={v} set={x => { setV(x); setMax(30) }} opts={[['w', `Yanlışlarım (${w.length})`], ['u', `Emin olmadıklarım (${u.length})`]]} />
-    {list.length ? <><button className="btn" onClick={() => start('review', v === 'w' ? 'Yanlışlarım' : 'Emin olmadıklarım', buildReview(s, list, 15))}>Farklı sorularla tekrar et</button>
+    <Chips label="Liste" value={v} set={x => { setV(x); setMax(30) }} opts={[['w', `Yanlışlarım (${w.length})`], ['u', `Emin olmadıklarım (${u.length})`], ['k', `Kaydettiklerim (${k.length})`]]} />
+    {list.length ? <><button className="btn" onClick={() => start('review', v === 'w' ? 'Yanlışlarım' : v === 'u' ? 'Emin olmadıklarım' : 'Kaydettiklerim', buildReview(s, list, 15))}>Farklı sorularla tekrar et</button>
       <p className="muted">Aynı bilgi, mümkün olduğunda başka bir soru biçimiyle sorulur. Cevabı görmek için karta dokun.</p>
-      {list.slice(0, max).map(id => { const d = describe(id); return <details className="card review" key={id}><summary><span>{d.head}</span></summary><p>{d.sub}</p><small className="ref">{d.topic && topicOf[d.topic].title}{d.page ? ` · ${pageRef(d.page, d.topic)}` : ''}{` · ${s.items[id].n - s.items[id].ok} yanlış`}</small></details> })}
+      {list.slice(0, max).map(id => { const d = describe(id); return <details className="card review" key={id}><summary><span>{d.head}</span></summary><p>{d.sub}</p><small className="ref">{d.topic && topicOf[d.topic].title}{d.page ? ` · ${pageRef(d.page, d.topic)}` : ''}{s.items[id] && s.items[id].n > s.items[id].ok ? ` · ${s.items[id].n - s.items[id].ok} yanlış` : ''}</small></details> })}
       {list.length > max && <button className="btn text" onClick={() => setMax(max + 30)}>Daha fazla göster</button>}</>
-      : <p className="empty">{v === 'w' ? 'Açık yanlışın yok. Soru çözdükçe hataların burada birikecek.' : 'Soru çözerken “Emin değilim” işaretlediklerin burada görünür.'}</p>}
+      : <p className="empty">{v === 'w' ? 'Açık yanlışın yok. Soru çözdükçe hataların burada birikecek.' : v === 'u' ? 'Soru çözerken “Emin değilim” işaretlediklerin burada görünür.' : 'Açıklamanın altındaki “Kaydet” düğmesine bastığın sorular burada görünür.'}</p>}
   </>
 }
 
@@ -148,6 +158,7 @@ const Exam = ({ e, s, start, resume }: Ctx) => {
     {resume && <button className="card tap hint" onClick={resume.go}><span>Devam eden: {resume.title} ({resume.i + 1}/{resume.n}). Yeni sınav başlatırsan silinir.</span><Icon n="next" /></button>}
     <section className="card"><h2>Gerçek sınav düzeni</h2><p>25 soru, 45 dakika, beş seçenek. SPL kılavuzuna göre yanlışlar doğruyu götürmez; konu barajı 50, lisans için ortalama 60 gerekir.</p><button className="btn" onClick={() => go(25)}>25 soruluk denemeyi başlat</button></section>
     <section className="card"><h2>Uzun deneme</h2><p>50 soru, 90 dakika. Daha fazla konuyu tek seferde ölçer.</p><button className="btn ghost" onClick={() => go(50)}>50 soruyu başlat</button></section>
+    <section className="card"><h2>Arkadaşınla yarış</h2><p>Sen çöz, linki gönder; arkadaşın aynı soruları çözsün. Sonuçlarınız karşılaştırılır. Üyelik gerekmez.</p><div className="row">{[10, 25].map(n => <button key={n} className="btn ghost" onClick={() => { const [t, q, x] = duelSet(newDuel(e, n)); start('exam', t, q, x) }}>{n} soru</button>)}</div></section>
     {src > 0 && <section className="card"><h2>Kaynak soruları</h2><p>Kitaptaki {src} değerlendirme sorusu. Yeni sorulardan ayrı tutulur.</p><button className="btn ghost" onClick={() => start('exam', 'Kaynak soruları', buildSet(s, { topics: topicsOf[e].map(t => t.id), n: 99, format: 'kaynak' }), { limit: Date.now() + src / 25 * EXAM_MIN * 6e4 })}>Süreli çöz</button></section>}
     <p className="muted">Sorular önce görmediklerinden seçilir; 25 soru bölümlere {shares(e, 25).join(', ')} olarak dağılır. Bu dağılım uygulamanın tercihidir, SPL konu başına soru sayısı açıklamamıştır.</p>
     {past.length > 0 && <section className="card"><h2>Geçmiş denemeler</h2>{[...past].reverse().slice(0, 10).map(e => <div className="line" key={e.id}><span>{new Date(e.id).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' })} · {e.title} · {Math.round(e.secs / 60)} dk</span><b>{e.score}</b><Bar v={e.score / 100} tone={tone(e.score / 100)} label="Puan" /></div>)}</section>}
@@ -165,6 +176,7 @@ const Stats = ({ e, s, openTopic, start, setExam }: Ctx & { setExam(c: string): 
   return <><Head title="İstatistik" sub={`Toplam ${tot} soru çözdün. Aşağıda ${e} sonuçların var.`} />
     {every}
     <section className="card"><h2>{worst ? `En çok zaman ayırman gereken: ${name(worst.p)}` : 'Bölüm başarısı'}</h2>{parts.map(({ p, a }) => <div className="line" key={p}><span>{name(p)}</span><b>{pct(a?.v)}</b><Bar v={a?.v ?? 0} tone={tone(a?.v ?? null)} label={name(p)} /></div>)}</section>
+    <Heat s={s} />
     <section className="card"><h2>Son 7 gün</h2><div className="week">{days.map(({ d, v }) => <div key={+d}><b>{v[0] || ''}</b><i style={{ height: Math.max(2, v[0] / top * 90) }} className={v[0] >= s.settings.goal ? 'hit' : ''} /><span>{d.toLocaleDateString('tr-TR', { weekday: 'short' })}</span></div>)}</div><small>Koyu sütunlar günlük hedefin tutulduğu günlerdir.</small></section>
     {low.length > 0 && <section className="card"><h2>Zayıf konular</h2>{low.map(t => { const a = accuracy(s.topics[t.id])!; return <button className="line tap" key={t.id} onClick={() => openTopic(t.id)}><span>{t.title}</span><b>{pct(a)}</b><Bar v={a} tone={tone(a)} label={t.title} /></button> })}<button className="btn" onClick={() => start('practice', 'Zayıf konular', buildSet(s, { topics: low.map(t => t.id), n: 15, adaptive: true }))}>Bu konulardan 15 soru</button></section>}
     {mix.length > 0 && <section className="card"><h2>Karıştırdığın tanımlar</h2>{mix.map(([k, n]) => { const [a, b] = k.split('|').map(i => terms.find(t => t.id === i)); return a && b ? <div className="versus" key={k}><p><b>{a.term}</b><span>{a.def}</span></p><p><b>{b.term}</b><span>{b.def}</span></p><small>{n} kez karıştırıldı</small></div> : null })}</section>}

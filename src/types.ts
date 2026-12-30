@@ -37,12 +37,15 @@ export interface State {
   concepts: Record<string, [number, number]>
   mix: Record<string, number>
   exams: ExamResult[]
+  /** kaydedilen sorular: artı zaman = kayıtlı, eksi zaman = kaldırıldı */
+  saved?: Record<string, number>
   lastTopic?: string
   settings: Settings
 }
 /** Devam eden çalışma veya sınav */
 export interface Live {
   mode: 'practice' | 'mini' | 'exam' | 'review'; title: string; topic?: string; exam?: string
+  /** arkadaşla yarış: tohum ve varsa rakibin sonucu */ duel?: { seed: string; ok?: number; secs?: number; stale?: boolean }
   qs: Question[]; i: number; picks: (number | null)[]; done: boolean[]; unsure: boolean[]
   start: number; limit?: number; end?: number
 }

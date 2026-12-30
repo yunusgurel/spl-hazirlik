@@ -30,12 +30,22 @@ const byId = new Map<string, Item | Term | Stmt>([...items, ...terms, ...stmts].
 export const lookup = (id: string) => byId.get(id)
 
 // ---- yardımcılar -------------------------------------------------
+let rng: () => number = Math.random
+const R = () => rng()
+/** Aynı tohumla aynı soruları üretir (arkadaşla yarış için). */
+export const seeded = <T,>(seed: string, f: () => T): T => {
+  let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619)
+  rng = () => { h = h + 0x6D2B79F5 | 0; let t = Math.imul(h ^ h >>> 15, 1 | h); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }
+  try { return f() } finally { rng = Math.random }
+}
+/** İçerik sürümü: iki tarafın soru bankası aynı mı? */
+export const VERSION = (() => { let h = 5381; for (const x of [...own, ...terms, ...stmts]) for (const c of x.id) h = Math.imul(h, 33) ^ c.charCodeAt(0); return (h >>> 0).toString(36).slice(0, 5) })()
 export const shuffle = <T,>(a: T[]): T[] => {
   const r = [...a]
-  for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]] }
+  for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [r[i], r[j]] = [r[j], r[i]] }
   return r
 }
-const rnd = (n: number) => Math.floor(Math.random() * n)
+const rnd = (n: number) => Math.floor(R() * n)
 const pick = <T,>(a: T[]): T => a[rnd(a.length)]
 const uid = () => Math.random().toString(36).slice(2, 10)
 export const dayKey = (t = Date.now()) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }
@@ -49,10 +59,10 @@ export const daysLeft = (s: State, e: string) => {
 /** Önce görülmemiş, sonra tekrar zamanı gelmiş, sonra en az bilinen */
 const need = (s: State, id: string) => {
   const m = s.items[id]
-  if (!m) return 2 + Math.random()
-  if (m.open) return 3 + Math.random()
-  if (m.due <= Date.now()) return 1.5 + Math.random()
-  return Math.random() - m.box * 0.2
+  if (!m) return 2 + R()
+  if (m.open) return 3 + R()
+  if (m.due <= Date.now()) return 1.5 + R()
+  return R() - m.box * 0.2
 }
 const ranked = <T extends { id: string }>(s: State, a: T[]) => a.map(x => [need(s, x.id), x] as const).sort((p, q) => q[0] - p[0]).map(p => p[1])
 
@@ -66,7 +76,7 @@ export const fromItem = (it: Item): Question => ({
 export const makePremise = (s: State, pool: Stmt[], focus?: Stmt, used?: Set<string>): Question | null => {
   const free = pool.filter(x => !used?.has(x.id) && x.id !== focus?.id)
   const want = [1, 2, 2, 3, 1, 2, 3][rnd(7)]
-  const askFalse = Math.random() < 0.22
+  const askFalse = R() < 0.22
   const chosen: Stmt[] = focus ? [focus] : []
   const list = ranked(s, free)
   // askFalse iken aranan küme yanlış ifadelerdir
@@ -123,7 +133,7 @@ const cousins = (t: Term) => {
 }
 /** Tanım sorusu: çeldiriciler aynı kavram ailesinden gelir. */
 export const makeTerm = (t: Term): Question => {
-  const five = shuffle([t, ...cousins(t).slice(0, 4)]), reverse = Math.random() < 0.4
+  const five = shuffle([t, ...cousins(t).slice(0, 4)]), reverse = R() < 0.4
   return {
     uid: uid(), kind: 'term', topic: t.topic, level: reverse ? 2 : 1, type: 'tanim', concept: t.term, page: t.page,
     stem: reverse ? `“${t.term}” aşağıdakilerden hangisinde doğru tanımlanmıştır?` : `Aşağıdaki tanım hangi kavrama aittir?\n“${t.def}”`,
@@ -222,7 +232,7 @@ export const buildSet = (s: State, o: { topics: string[]; n: number; format?: Fo
   if (f === 'kaynak') return shuffle(sourceItems.filter(i => ts.has(i.topic))).slice(0, o.n).map(fromItem)
   const order: string[] = []
   while (order.length < o.n) {
-    const w = shuffle(o.topics).map(t => [t, o.adaptive ? Math.random() * (1.25 - (accuracy(s.topics[t]) ?? 0.45)) : Math.random()] as const).sort((a, b) => b[1] - a[1])
+    const w = shuffle(o.topics).map(t => [t, o.adaptive ? R() * (1.25 - (accuracy(s.topics[t]) ?? 0.45)) : R()] as const).sort((a, b) => b[1] - a[1])
     order.push(...w.slice(0, o.adaptive ? Math.max(3, Math.ceil(w.length * 0.6)) : w.length).map(x => x[0]))
   }
   const push = (x: Question | null) => {
@@ -239,7 +249,7 @@ export const buildSet = (s: State, o: { topics: string[]; n: number; format?: Fo
   const mk: Record<string, (t: string) => boolean> = {
     static: t => stat(t),
     premise: t => {
-      const wide = o.topics.length > 3 && Math.random() < 0.3
+      const wide = o.topics.length > 3 && R() < 0.3
       const pool = wide ? stmts.filter(x => ts.has(x.topic) && topicOf[x.topic].part === topicOf[t].part) : stm(t)
       return push(makePremise(s, pool, undefined, used))
     },
@@ -250,7 +260,7 @@ export const buildSet = (s: State, o: { topics: string[]; n: number; format?: Fo
   }
   const fallback = f === 'karisik' ? ['static', 'premise', 'term', 'pick', 'match'] : []
   for (let k = 0; out.length < o.n && k < o.n * 40; k++) {
-    const t = k < o.n * 5 ? order[k % order.length] : pick(o.topics), r = Math.random()
+    const t = k < o.n * 5 ? order[k % order.length] : pick(o.topics), r = R()
     if (f === 'senaryo' || f === 'ayirt') { if (!stat(t, STATIC_OF[f]) && f === 'ayirt') mk.match(t) }
     else if (f === 'oncul') mk.premise(t)
     else if (f === 'tanim') mk.term(t)
@@ -291,13 +301,13 @@ export const variantOf = (s: State, id: string, used: Set<string>): Question | n
   const x = lookup(id)
   if (id.startsWith('calc')) { const c = CALC.find(c => c.id === id); for (let i = 0; c && i < 12; i++) { const r = c.make(); if (r) return r } return null }
   if (!x) return null
-  if ('def' in x) return (Math.random() < 0.4 && makeMatch(x)) || makeTerm(x)
-  if ('ok' in x) { const pool = stmts.filter(y => y.topic === x.topic); return (Math.random() < 0.65 && makePremise(s, pool, x, used)) || makePick(s, pool, x) || makePremise(s, pool, x) }
+  if ('def' in x) return (R() < 0.4 && makeMatch(x)) || makeTerm(x)
+  if ('ok' in x) { const pool = stmts.filter(y => y.topic === x.topic); return (R() < 0.65 && makePremise(s, pool, x, used)) || makePick(s, pool, x) || makePremise(s, pool, x) }
   const it = x as Item
   const alt = ranked(s, own.filter(i => i.topic === it.topic && i.concept === it.concept && i.id !== it.id && !used.has(i.id)))[0]
-  if (alt && Math.random() < 0.6) return { ...fromItem(alt), credit: id }
+  if (alt && R() < 0.6) return { ...fromItem(alt), credit: id }
   const st = stmts.filter(y => y.topic === it.topic && y.concept === it.concept)
-  if (st.length && Math.random() < 0.5) { const f = pick(st), r = makePremise(s, stmts.filter(y => y.topic === it.topic), f, used); if (r) return { ...r, credit: id } }
+  if (st.length && R() < 0.5) { const f = pick(st), r = makePremise(s, stmts.filter(y => y.topic === it.topic), f, used); if (r) return { ...r, credit: id } }
   return fromItem(it)
 }
 export const buildReview = (s: State, ids: string[], n: number): Question[] => {
@@ -384,3 +394,49 @@ export const sectionFor = (t: string, page: number) => {
 export const weakTopics = (s: State, e: string) => topicsOf[e].filter(t => (s.topics[t.id]?.hist.length ?? 0) >= 3).sort((a, b) => accuracy(s.topics[a.id])! - accuracy(s.topics[b.id])!)
 export const nextTopic = (s: State, e: string) => { const l = topicsOf[e]; return l.find(t => t.id === s.lastTopic && !status(s, t.id).done) ?? l.find(t => !status(s, t.id).done) ?? l[0] }
 export type { Kind }
+
+// ---- günlük karma, kartlar, tahmin, özet -----------------------------
+const EMPTY: State = { v: 1, updated: 0, items: {}, topics: {}, days: {}, concepts: {}, mix: {}, exams: [], settings: { goal: 30, examDate: '', theme: 'auto' } }
+/** Tekrar + yanlış + sıradaki konu + zayıf konu karışımı. */
+export const buildDaily = (s: State, e: string, n = 15): Question[] => {
+  const out = buildReview(s, [...new Set([...dueIds(s, e), ...wrongIds(s, e)])], Math.round(n * 0.4)), used = new Set(out.flatMap(q => q.ids))
+  const add = (qs: Question[], k: number) => { for (const q of qs) { if (k <= 0 || out.length >= n) break; if (q.ids.some(i => used.has(i))) continue; q.ids.forEach(i => used.add(i)); out.push(q); k-- } }
+  const nx = nextTopic(s, e), weak = weakTopics(s, e).slice(0, 4).map(t => t.id)
+  if (s.topics[nx.id]?.read) add(buildSet(s, { topics: [nx.id], n: 6 }), 4)
+  if (weak.length) add(buildSet(s, { topics: weak, n: 6, adaptive: true }), 3)
+  add(buildSet(s, { topics: topicsOf[e].map(t => t.id), n: n + 8 }), n)
+  return shuffle(out)
+}
+/** Arkadaşla yarış: kişinin geçmişinden bağımsız, tohumla belirlenen sorular. */
+export const buildDuel = (e: string, seed: string, n: number) => seeded(`${e}.${seed}.${n}`, () => buildExam(EMPTY, n, e))
+export const cardQueue = (s: State, topics: string[], n = 20): Term[] => ranked(s, terms.filter(t => topics.includes(t.topic))).slice(0, n)
+/** Kart cevabı yalnız tekrar zamanını değiştirir; konu tamamlama ve başarı oranına sayılmaz. */
+export const gradeCard = (s: State, id: string, good: boolean): State => {
+  const now = Date.now(), m: Mem = { ...(s.items[id] ?? { n: 0, ok: 0, box: 0, due: 0, last: 0, streak: 0 }) }
+  const left = daysLeft(s, topicOf[(lookup(id) as Term).topic].exam), cap = left !== null && left >= 0 ? Math.max(0.4, left / 3) : 99
+  m.last = now; m.box = good ? Math.min(5, m.box + 1) : 0; m.due = now + Math.min(cap, STEPS[m.box]) * DAY
+  return { ...s, items: { ...s.items, [id]: m } }
+}
+/** Kaba puan tahmini: konu başarıları bölüm ağırlığıyla birleşir; çalışılmayan konu düşük sayılır. */
+export const estimate = (s: State, e: string) => {
+  const sh = shares(e, 100); let v = 0, n = 0, seen = 0
+  partNos(e).forEach((p, i) => { const ts = topicsOf[e].filter(t => t.part === p); for (const t of ts) { const h = (s.topics[t.id]?.hist ?? '').slice(-30), k = [...h].filter(c => c === '1').length; n += h.length; if (h.length) seen++; v += sh[i] / ts.length * (k + 1.2) / (h.length + 4) } })
+  const d = 100 * Math.sqrt(Math.max(0.04, v / 100 * (1 - v / 100)) / 25)
+  return { v: Math.round(v), lo: Math.max(0, Math.round(v - d)), hi: Math.min(100, Math.round(v + d)), n, seen, all: topicsOf[e].length }
+}
+export const streak = (s: State) => { let k = 0, t = Date.now(); if (!s.days[dayKey(t)]) t -= DAY; while (s.days[dayKey(t)]) { k++; t -= DAY } return k }
+const WORD = new Set('bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz yarısı yarı'.split(' '))
+const UNIT = /^(iş|gün|ay|yıl|saat|hafta|kez|kere|kişi|asil|yedek|bileşen|ilke|tam|yıldan|yıla|aydan|bin|milyon|kata)/
+/** Metni düz ve sayı parçalarına ayırır; tek sıradaki parçalar sayıdır. */
+export const splitNums = (t: string) => {
+  const w = t.split(' '), out = ['']
+  w.forEach((x, i) => {
+    let j = i + 1; while (WORD.has(w[j])) j++
+    const num = /^[("“≤≥]?%?\d/.test(x) || (WORD.has(x.toLocaleLowerCase('tr')) && (/^yarı/.test(x) || UNIT.test(w[j] ?? '')))
+    if (num === (out.length % 2 === 0)) out[out.length - 1] += (out[out.length - 1] ? ' ' : '') + x; else out.push(x)
+  })
+  return out
+}
+/** Rakam içeren doğru bilgiler (yanlış ifadelerde düzeltmesi). */
+export const numbersOf = (e: string) => bankOf.stmts[e].map(x => ({ id: x.id, topic: x.topic, page: x.page, t: x.ok ? x.t : `${x.concept}: ${x.why}` })).filter(x => x.t.length > 28 && splitNums(x.t).length > 1)
+export const findLessons = (f: string, e: string) => f.length < 3 ? [] : topicsOf[e].flatMap(t => t.lesson.filter(l => JSON.stringify([l.h, l.b]).toLocaleLowerCase('tr').includes(f)).map(l => ({ topic: t.id, h: l.h, page: l.page }))).slice(0, 12)

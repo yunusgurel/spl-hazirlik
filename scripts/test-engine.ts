@@ -43,5 +43,21 @@ for (let i = 0; i < 2; i++) for (const q of E.buildSet(g, { topics: ['a1'], n: 1
 if (!E.status(g, 'a1').done) fail('konu bitirilemiyor ' + JSON.stringify(E.status(g, 'a1')))
 for (const t of E.terms) { const w = t.term.toLocaleLowerCase('tr').split(/[ (]/)[0]; if (w.length > 4 && t.def.toLocaleLowerCase('tr').includes(w)) console.log('ipucu?', t.term, '->', t.def) }
 for (const k of new Set(E.terms.filter(t => !E.topicOf[t.topic]).map(t => t.id))) fail(k)
+// Yarış: herkes aynı soruları görür; günlük karma tekrarsızdır; tahmin aralığı geçerlidir
+{
+  const sig = (q: any[]) => JSON.stringify(q.map(x => [x.stem, x.premises?.map((p: any) => p.id), x.options.map((o: any) => o.t)]))
+  for (const { code } of E.exams) for (const n of [10, 25]) {
+    const a = E.buildDuel(code, 'abc12', n); for (let i = 0; i < 50; i++) Math.random()
+    const b = E.buildDuel(code, 'abc12', n), c = E.buildDuel(code, 'abd12', n)
+    if (a.length !== n || sig(a) !== sig(b)) { console.log('HATA yarış farklı', code, n); process.exit(1) }
+    if (sig(a) === sig(c)) { console.log('HATA yarış tohumu etkisiz'); process.exit(1) }
+    let s: any = { v: 1, updated: 0, items: {}, topics: {}, days: {}, concepts: {}, mix: {}, exams: [], settings: { goal: 30, examDate: '', theme: 'auto' } }
+    for (let r = 0; r < 25; r++) { const d = E.buildDaily(s, code); const ids = d.flatMap((q: any) => q.ids); if (d.length !== 15 || new Set(ids).size !== ids.length) { console.log('HATA karma', code, d.length, ids.length - new Set(ids).size); process.exit(1) } for (const q of d) s = E.grade(s, q, Math.floor(Math.random() * 5), false) }
+    const e = E.estimate(s, code); if (!(e.lo <= e.v && e.v <= e.hi)) { console.log('HATA tahmin', e); process.exit(1) }
+  }
+  const x = E.splitNums('Son yıl en az üç iş günü ve %20 oranı aranır.'); console.log(x, 'sürüm', E.VERSION, 'rakamlı bilgi', E.exams.map((e: any) => E.numbersOf(e.code).length).join('/'))
+  if (E.splitNums('a on yıl b').join(' ') !== 'a on yıl b') { console.log('HATA bölme'); process.exit(1) }
+  console.log('EK KONTROLLER GEÇTİ')
+}
 console.log(kinds, trueCount, 'durum boyutu', JSON.stringify(s).length, bad ? `${bad} HATA` : 'TÜM KONTROLLER GEÇTİ')
 process.exit(bad ? 1 : 0)

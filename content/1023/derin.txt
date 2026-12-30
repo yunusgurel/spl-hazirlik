@@ -1,0 +1,105 @@
+@in g7
+@l
+# OSI ile TCP/IP eşleşmesi|41
+| OSI | TCP/IP | Örnek |
+| 7 Uygulama, 6 Sunum, 5 Oturum | **Uygulama** | HTTP, DNS |
+| 4 Taşıma | **Taşıma** | TCP, UDP |
+| 3 Ağ | **İnternet** | IP, ICMP |
+| 2 Veri bağlantısı, 1 Fiziksel | **Ağ erişim** | Ethernet, Wi-Fi |
+! TCP/IP'de ayrı **sunum ve oturum katmanı yoktur**.
+# IPv4 ve IPv6|53
+| | IPv4 | IPv6 |
+| Adres | 32 bit | **128 bit** |
+| Başlık | 20-60 bayt | 40 bayt |
+| Yayın (broadcast) | Var | **Yok** |
+| Kendine dönüş adresi | 127.0.0.1 | ::1 |
+| IPsec | İsteğe bağlı | Dâhilî |
+# Port aralıkları ve DNS|42
+Portlar 1-65535 arasındadır; **1-1023** yaygın hizmetlere ayrılmıştır. DNS'in tepesinde **13 kök sunucu**, altında **TLD** sunucuları vardır (s. 44).
+# Üç gönderim türü|50
+**Unicast** tek alıcıya, **multicast** gruba, **broadcast** ağdaki herkese gider.
+@t yayin|Unicast|Verinin tek bir hedef cihaza gönderilmesi|50
+@t yayin|Multicast|Verinin seçilmiş bir gruba gönderilmesi|50
+@t yayin|Broadcast|Verinin ağdaki bütün cihazlara gönderilmesi|50
+@t yayin|TLD sunucusu|Kök sunucunun altında, .com veya .tr gibi üst alanları yöneten bilgisayar|44
+@t yayin|Alt ağ maskesi|IP adresinin ağ ve cihaz kısmını ayıran değer|50
+@s
+D|TCP/IP|OSI'nin oturum, sunum ve uygulama katmanları TCP/IP'de tek uygulama katmanıdır.|TCP/IP'de bunlar ayrı değildir.|41
+Y|IPv6|IPv6'da broadcast adresi yaygın olarak kullanılır.|IPv6 broadcast kullanmaz.|53
+D|IPv6|IPv6 adresi 128, IPv4 adresi 32 bittir.|IPv6 adres alanı daha büyüktür.|53
+Y|DNS|DNS hiyerarşisinin en tepesinde TLD sunucuları bulunur.|En tepede kök sunucular vardır; TLD onların altındadır.|44
+D|Portlar|1-1023 arasındaki portlar yaygın ağ uygulamalarına ayrılmıştır.|Port aralığı 65535'e kadar gider.|42
+@q karsilastirma|3|OSI ve TCP/IP|41
+IP, TCP ve Ethernet TCP/IP modelinin hangi katmanlarındadır?
+* İnternet – taşıma – ağ erişim ~ OSI'de 3, 4 ve 1-2. katmanlardır.
+- Taşıma – internet – ağ erişim ~ IP ile TCP yer değiştirmiştir.
+- İnternet – uygulama – taşıma ~ TCP uygulama katmanında değildir.
+- Ağ erişim – taşıma – internet ~ IP ile Ethernet yer değiştirmiştir.
+- Uygulama – taşıma – ağ erişim ~ IP uygulama protokolü değildir.
+= IP internet, TCP taşıma, Ethernet ağ erişim.
+@q karsilastirma|3|Gönderim türleri|50
+Bir cihaz I. yalnız yazıcıya, II. ağdaki herkese, III. seçilmiş yayın grubuna veri gönderiyor. Türler nedir?
+* Unicast – broadcast – multicast ~ Tek, herkes, grup.
+- Broadcast – unicast – multicast ~ I ve II yer değiştirmiştir.
+- Unicast – multicast – broadcast ~ II ve III yer değiştirmiştir.
+- Multicast – broadcast – unicast ~ I ve III yer değiştirmiştir.
+- Multicast – unicast – broadcast ~ Hiçbiri uyuşmaz.
+= Uni bir, multi grup, broad herkes.
+@q senaryo|3|IPv6|53
+Bir cihazın adresi 2001:db8::5, kendine dönüş adresi ::1. Aynı cihaz için hangisi doğrudur?
+* Broadcast yerine başka gönderim türü kullanır ~ IPv6'da broadcast yoktur.
+- Adresi 32 bitten oluşur ~ Bu IPv4'tür.
+- Kendine dönüş adresi 127.0.0.1'dir ~ Bu IPv4'tür.
+- IPsec desteği protokolde bulunmaz ~ IPv6'da dâhilîdir.
+- Başlığı 20-60 bayt arasında değişir ~ IPv6 başlığı 40 bayttır.
+= IPv6: 128 bit, 40 bayt, broadcast yok.
+@in g9
+@l
+# Hangi alanda hangi risk?|61
+| Alan | Tipik risk |
+| Yerel ağ | Katmansız düz ağ, yetkisiz erişim, şifresiz veri |
+| Yerel-uzak arası | İç kaynağa izinsiz giriş, güvenlik cihazı açığı |
+| Uzak alan ağı | Hizmet dışı bırakma, şifresiz aktarım, sağlayıcı zayıflığı |
+| Uzaktan erişim | Evden bağlanan kullanıcının ağı tehlikeye atması |
+@s
+D|Ağ alanları|Katmansız düz ağ tasarımı yerel alan ağı riskidir.|Saldırgan ağda kolay yayılır.|61
+Y|Ağ alanları|Hizmet sağlayıcısının altyapı zayıflığı yalnız iş istasyonunun riskidir.|Uzak alan ağı riskidir.|61
+@in g11
+@l
+# Üç savunma katmanı|73
+**Uygulama → işletim sistemi → ağ altyapısı.** İşletim sisteminde güncelleme, gereksiz hizmeti kapatma ve bütünlük kontrolü; ağda dar geçit ve vekil hizmet kullanılır.
+# Bölgeler arası bağlantı|77
+Bağlantının geldiği bölgeden şüphe varsa o bölge **düşük güvenlikli** kabul edilir. Risk büyüdükçe önlem de artar.
+@s
+D|Güvenlik bölgeleri|Güvenliği belirsiz bölgeden gelen bağlantı yüksek riskli sayılır.|Önlem buna göre alınır.|77
+Y|Derinliğine savunma|İşletim sistemi kullanılmayan bütün hizmetler açık tutularak korunur.|Gereksiz hizmetler kapatılır.|73
+@in g12
+@l
+# Güvenlik duvarı için iyi uygulama|80
+- **Varsayılan reddet**, yalnız gerekeni aç
+- Yazılı politika ve basit tasarım
+- Kuralları düzenli gözden geçir
+- Güncellemeyi **uygulamadan önce test et**
+- Yapılandırma yedeğini **farklı ortamda** sakla
+- Tek duvara güvenme; katman ekle
+@s
+D|Güvenlik duvarı|Güvenlik duvarında varsayılan olarak reddet yaklaşımı önerilir.|Yalnız gereken trafiğe izin verilir.|80
+Y|Güvenlik duvarı|Yapılandırma yedeği yalnız güvenlik duvarının kendi üzerinde saklanmalıdır.|Yedek farklı bir ortamda tutulur.|80
+@q denetim|4|Güvenlik duvarı|80
+Güvenlik duvarı kuralı "hepsine izin ver, bilinen kötüleri engelle" biçiminde. Kurallar üç yıldır incelenmemiş. En doğru öneri nedir?
+* Varsayılan reddete geçip kuralları gözden geçirmek ~ İki eksik birlikte giderilir.
+- Yalnızca engel listesini uzatmak ~ Bilinmeyen trafik yine geçer.
+- Aynı kurallı ikinci bir duvar eklemek ~ Hatalı yaklaşım tekrarlanır.
+- Güncellemeleri test etmeden hemen yüklemek ~ Kesinti riski doğar.
+- Bütün internet erişimini sürekli kapatmak ~ İş gereksinimi göz ardı edilir.
+= Önce kapat, sonra gerekeni aç, düzenli incele.
+@in g4
+@l
+# Fiziksel denetim soruları|19
+- Güvenlik sınırları ve güvenli alanlar belirli mi?
+- Personel, araç ve **ziyaretçi** giriş-çıkışı kayıtlı mı?
+- Yetkiler **düzenli** gözden geçiriliyor mu?
+- Kurumdan çıkan varlık **onay ve kayıtla** mı çıkıyor?
+@s
+D|Fiziksel denetim|Kurum dışına çıkan bilgi varlığı için onay ve kayıt süreci aranır.|Yetkisiz çıkış önlenir.|19
+Y|Fiziksel denetim|Ziyaretçi girişleri kayıt altına alınmasa da olur, yalnız personel yeterlidir.|Ziyaretçiler için de prosedür ve kayıt gerekir.|19

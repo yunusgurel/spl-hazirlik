@@ -1,0 +1,296 @@
+@topic m17|1|Kurulun tedbirleri, suçlar ve idari para cezaları|51-63
+@t tedbir|Kanuna aykırı ihraç tedbiri|Toplanan paranın iadesi veya ortaklığın tasfiyesi için dava yolu|52
+@t tedbir|Malvarlığını azaltıcı işlem tedbiri|Aykırılığın giderilmesini isteme ve imza yetkisini kaldırma|53
+@t tedbir|Erişimin engellenmesi|İnternetten izinsiz faaliyet veya reklamda, kararın Erişim Sağlayıcıları Birliğine gönderilmesi|56
+@t tedbir|İşlem yasağı|Makul şüphe altındaki kişinin borsada geçici veya sürekli işlem yapmasının önlenmesi|56
+@t suc|Güveni kötüye kullanma|Örtülü kazanç aktarımının da girdiği, hapis cezası üç yıldan az olamayan suç|59
+@t suc|Kayıtları bozma suçu|Yatırım kuruluşundaki kayıtları yok etme, değiştirme veya erişilmez kılma|60
+@t suc|Defter saklamama suçu|Yasal kayıtları kasten usulüne uygun tutmama veya süresince korumama|61
+@l
+# Kurul neyi denetler?|51
+SPKn hükümlerinin, diğer kanunların sermaye piyasasıyla ilgili hükümlerinin ve **her türlü sermaye piyasası faaliyet ve işleminin** uygulanmasını denetler.
+# Kanuna aykırı ihraç|52
+1. Kurul ihbar gönderir
+2. Muhatap **en geç 30 gün** içinde para topladığı kişileri ve tutarı ilan eder, Kurula iletir
+3. İhbardan itibaren **1 yılda** sonuç ortadan kalkmazsa Kurul iade veya tasfiye için dava açabilir
+! Tedbir yalnız halka arzda değil, daha geniş olan **ihraç** kavramında uygulanır.
+# Kurumlara uygulanabilecek tedbirler|54
+- Faaliyeti sınırlama, geçici durdurma, yetki iptali
+- Çalışanın lisansını geçici veya sürekli iptal
+- İmza yetkisini kaldırma, yöneticiyi görevden alıp **ilk genel kurula kadar** yenisini atama
+- Tedricî tasfiye ve gerektiğinde iflas isteme
+# Suç ve ceza tablosu|59
+| Fiil | Hapis | Sayfa |
+| İzinsiz kripto varlık hizmet sağlayıcılığı | 3-5 yıl | 59 |
+| Güveni kötüye kullanma | 3 yıldan az olamaz | 59 |
+| Kayıtları bozma, yok etme | 2-5 yıl | 60 |
+| Defter tutmama veya saklamama (kasten) | 6 ay-2 yıl | 61 |
+Örtülü kazanç aktarımında **etkin pişmanlık** hükümleri vardır (s. 60).
+# İdari para cezası|63
+Pay alım teklifini süresinde yapmayana, **teklife konu payların toplam bedeline kadar** idari para cezası verilir. Fiil tüzel kişinin faaliyeti içindeyse ayrıca tüzel kişiye de ceza verilir.
+@s
+D|Kanuna aykırı ihraç|Kanuna aykırı ihraçta muhatap, topladığı parayı ve ilgilileri en geç 30 gün içinde ilan eder.|Bilgiler Kurula da iletilir.|52
+Y|Kanuna aykırı ihraç|Kanuna aykırı ihraç tedbirleri yalnızca halka arz yapılmışsa uygulanabilir.|Kanun daha geniş olan ihraç kavramını kullanır; halka arz şart değildir.|52
+D|Kanuna aykırı ihraç|Aykırı ihracın sonuçları ihbardan sonra bir yılda giderilmezse Kurul dava açabilir.|Dava iade veya tasfiye amaçlıdır.|52
+D|Kurum tedbirleri|Kurul, sermaye piyasası kurumunun yöneticisini görevden alıp ilk genel kurula kadar yenisini atayabilir.|Kurumlara uygulanabilen tedbirlerdendir.|54
+Y|Kurum tedbirleri|Kurul çalışanın lisansını yalnız geçici olarak iptal edebilir, sürekli iptal edemez.|Lisans geçici veya sürekli iptal edilebilir.|54
+Y|Kripto varlık|Yurt dışındaki platformun Türkiye'de yerleşik kişilere hizmet sunması izinsiz faaliyet sayılmaz.|Türkiye'de yerleşik kişilere yönelik faaliyet izinsiz hizmet sağlayıcılığı sayılır.|55
+D|Kripto varlık|İzinsiz kripto varlık hizmet sağlayıcılığının cezası üç yıldan beş yıla kadar hapistir.|Ayrıca adli para cezası verilir.|59
+Y|Defter ve belge|Defterleri kasten saklamamanın cezası üç yıldan beş yıla kadar hapistir.|Altı aydan iki yıla kadar hapistir.|61
+D|Belge saklama|İlişkili taraf işlemlerinin emsale uygunluğunu gösteren belgeler en az sekiz yıl saklanır.|Yükümlülük halka açık ortaklıklar içindir.|61
+Y|İdari para cezası|Tüzel kişinin faaliyeti içinde işlenen kabahatte yalnız gerçek kişiye ceza verilir.|Tüzel kişiye de ayrıca idari para cezası verilir.|63
+@q karsilastirma|4|Suç ve ceza|59
+I. Aracı kurum çalışanı işlem kayıtlarını siliyor. II. Şirket defterlerini kasten saklamıyor. III. İzinsiz kripto platformu işletiliyor. Hapis cezaları sırasıyla nedir?
+* 2-5 yıl – 6 ay-2 yıl – 3-5 yıl ~ Kayıt bozma, defter saklamama, izinsiz hizmet.
+- 3-5 yıl – 6 ay-2 yıl – 2-5 yıl ~ I ve III yer değiştirmiştir.
+- 6 ay-2 yıl – 2-5 yıl – 3-5 yıl ~ I ve II yer değiştirmiştir.
+- 2-5 yıl – 3-5 yıl – 6 ay-2 yıl ~ II ve III yer değiştirmiştir.
+- 3-5 yıl – 2-5 yıl – 6 ay-2 yıl ~ Hiçbiri uyuşmaz.
+= Kayıt bozma 2-5, izinsiz kripto 3-5, defter 6 ay-2 yıl.
+@q siralama|3|Kanuna aykırı ihraç|52
+Kanuna aykırı ihraçta sürecin sırası hangisidir?
+* İhbar → 30 günde ilan → 1 yılda giderilmezse dava ~ Kitaptaki akış budur.
+- Dava → ihbar → 1 yılda ilan → 30 günde iade ~ Dava en sona kalır.
+- İhbar → 1 yılda ilan → 30 günde giderilmezse dava ~ Süreler yer değiştirmiştir.
+- İlan → 30 günde ihbar → 1 yılda dava ~ Önce Kurulun ihbarı gelir.
+- İhbar → derhâl iflas → 30 günde ilan ~ İflas bu akışın adımı değildir.
+= 30 gün ilan, 1 yıl giderme, sonra dava.
+@q senaryo|3|İdari para cezası|63
+Zorunlu pay alım teklifi süresinde yapılmıyor. Teklife konu payların toplam bedeli 90 milyon TL. İdari para cezasının üst sınırı nedir?
+* 90 milyon TL ~ Teklife konu payların toplam bedeline kadardır.
+- 45 milyon TL ~ Yarısı sınır değildir.
+- 180 milyon TL ~ İki kat menfaat kuralı bu durum için değildir.
+- 18 milyon TL ~ Yüzde yirmi vergi öncesi kâra ilişkindir.
+- 900 bin TL ~ Yüzde bir hasılata ilişkindir.
+= Teklif yapmayana ceza: payların bedeline kadar.
+@q denetim|4|Kripto varlık|55
+Yurt dışında kurulu bir platform Türkçe reklamla Türkiye'deki kişilere kripto alım satımı sunuyor; SPK izni yok. Hangisi doğrudur?
+* İzinsiz faaliyettir ~ Türkiye'de yerleşiklere yönelik sunum yeterlidir.
+- Merkezi yurt dışında olduğu için SPK karışamaz ~ Kural hizmetin kime yöneldiğine bakar.
+- Yalnız reklamı durdurursa faaliyetine devam edebilir ~ Asıl sorun izinsiz hizmettir.
+- Müşteri kendisi başvurduysa bütün işlemler izinli sayılır ~ Kitapta böyle bir izin yoktur.
+- Kripto varlıklar SPKn kapsamının dışındadır ~ Kanun bu hizmeti düzenler.
+= Merkez değil, hedef kitle önemli.
+@topic m18|2|Pay sahipliği hakları: TTK ve kurumsal yönetim ilkeleri|83-106
+@t ttk|Eşit işlem ilkesi|Eşit şartlardaki pay sahiplerine aynı davranma; aykırı yönetim kurulu kararı batıldır|83
+@t ttk|Şirkete borçlanma yasağı|Sermaye borcunu ödemeyen veya şirket zararı kapanmamışken ortağın şirketten para alamaması|83
+@t ttk|Oydan yoksunluk|Ortağın kendisi, eşi veya altsoyuyla şirket arasındaki kişisel işte oy verememesi|84
+@t ttk|Hâkimiyetin hukuka aykırı kullanılması|Hâkim şirketin bağlı şirketi kayba uğratıp o yıl içinde denkleştirmemesi|86
+@t ky|Yatırımcı ilişkileri bölümü|Pay sahiplerinin yazılı bilgi isteklerini yanıtlayan ve kayıtları tutan birim|99
+@t ky|Sürdürülebilirlik ilkeleri uyum raporu|Çevresel ve sosyal ilkelere uyumu, uyulmuyorsa gerekçesini anlatan belge|96
+@l
+# TTK'daki pay sahibi hakları|83
+| Konu | Kural |
+| Oy | Tek payı olanın da **en az bir oyu** vardır (s. 84) |
+| Temsil | Temsilcinin **pay sahibi olması gerekmez** (s. 84) |
+| Genel kurula çağrı | Yönetim kurulu toplanamıyorsa **tek pay sahibi** mahkeme izniyle çağırabilir (s. 84) |
+| Yönetim kurulu süresi | En çok **3 yıl** (s. 88) |
+| Görevden alma | Haklı sebep varsa **gündemde olmasa da** mümkündür (s. 89) |
+! Riskin erken saptanması komitesi, payları **borsada işlem gören** şirketlerde zorunludur (s. 89).
+# Alacaklıların korunması|88
+Sermaye azaltımında alacaklılar, **üçüncü ilandan itibaren 2 ay** içinde ödeme veya teminat isteyebilir. İflasta yönetim kurulu üyeleri, **son 3 yılda** aldıkları uygun ücreti aşan paradan sorumlu olabilir.
+# Genel kurul ve bilgi|103
+Genel kurulda yanıtlanamayan soru, en geç **30 gün** içinde internet sitesinde yanıtlanır. İnternet sitesinde en az **son 5 yılın** bilgisi bulunur; %5'ten yüksek paya sahip gerçek kişilerin tablosu **en az 6 ayda bir** güncellenir (s. 104).
+Bağış politikası **genel kurul onayına** sunulur (s. 103).
+# Uyum süreleri|96
+- İlk kez halka açılan ortaklık: borsada işlem başladıktan sonra **6 ay** içinde yükümlülüklere uyar (s. 100)
+- Sürdürülebilirlik uyum raporu: genel kuruldan **en az 3 hafta** önce KAP'ta (s. 96)
+! Sürdürülebilirlik ilkelerini uygulamak **gönüllüdür**; uygulamıyorsan nedenini açıklamak gerekir (s. 95).
+@s
+D|Oy hakkı|Tek bir paya sahip olan ortağın da en az bir oy hakkı vardır.|Oy, payların itibari değeriyle orantılı kullanılır.|84
+Y|Temsil|Genel kurulda pay sahibini yalnızca başka bir pay sahibi temsil edebilir.|Pay sahibi olmayan kişi de temsilci olabilir.|84
+D|Yönetim kurulu|Yönetim kurulu üyeleri en çok üç yıl süreyle seçilir.|TTK madde 362 kuralıdır.|88
+Y|Yönetim kurulu|Gündemde madde yoksa yönetim kurulu üyesi hiçbir durumda görevden alınamaz.|Haklı sebep varsa genel kurul kararıyla görevden alınabilir.|89
+D|Eşit işlem|Eşit işlem ilkesine aykırı yönetim kurulu kararı batıldır.|Pay sahipleri eşit şartlarda eşit işlem görür.|83
+Y|Genel kurul|Genel kurulda yanıtlanmayan sorular bir sonraki yılın toplantısında cevaplanır.|En geç 30 gün içinde internet sitesinde yanıtlanır.|103
+D|İnternet sitesi|Kurumsal internet sitesinde en az son beş yıllık bilgiler bulunur.|Kamuyu aydınlatma ilkesidir.|104
+Y|Sürdürülebilirlik|Sürdürülebilirlik ilkelerinin tamamını uygulamak bütün halka açık ortaklıklara zorunludur.|Uygulama gönüllüdür; uygulanmama gerekçesi açıklanır.|95
+D|Risk komitesi|Payları borsada işlem gören şirket, riskin erken saptanması için uzman komite kurar.|Komite tehlikeleri erken teşhis eder.|89
+Y|Bağış|Bağış politikasını yalnız yönetim kurulu belirler, genel kurula sunulmaz.|Politika genel kurulun onayına sunulur.|103
+@q senaryo|3|Genel kurul|84
+Yönetim kurulu üyeleri istifa etmiş, kurul toplanamıyor. Şirkette yalnız %1 payı olan Selin genel kurulu toplamak istiyor. Ne yapabilir?
+* Mahkeme izniyle çağırabilir ~ Bu durumda tek pay sahibi yeterlidir.
+- Payı %5'e ulaşana kadar beklemelidir ~ Bu durum için oran aranmaz.
+- Noter ihtarıyla kendisi doğrudan çağırabilir ~ Mahkeme izni gerekir.
+- Yalnız SPK'dan toplantı isteyebilir ~ Yol mahkemeden izin almaktır.
+- Çağrı hakkı bulunmaz ~ Özel durum istisnası vardır.
+= Kurul toplanamıyorsa tek ortak + mahkeme izni.
+@q denetim|4|Uyum süreleri|100
+Payları 1 Şubat'ta borsada işlem görmeye başlayan şirket, 1 Eylül'de hâlâ yatırımcı ilişkileri bölümünü kurmamıştır. Sonuç nedir?
+* Altı aylık süre aşılmıştır ~ Süre 1 Ağustos'ta dolmuştur.
+- Bir yıllık süre henüz dolmamıştır ~ Süre bir yıl değildir.
+- Bölüm kurmak yalnız bankalara zorunludur ~ Yükümlülük bu ortaklığı da kapsar.
+- İlk genel kurula kadar beklenebilir ~ Süre borsada işlem tarihinden başlar.
+- Süre üç yıldır ~ Kitaptaki süre altı aydır.
+= İlk kez borsaya gelen: 6 ayda uyum.
+@q karsilastirma|3|Kurumsal yönetim süreleri|103
+Genel kurulda yanıtlanmayan soru, büyük ortak tablosu ve internet sitesindeki geçmiş bilgi için süreler sırasıyla nedir?
+* 30 gün – 6 ay – 5 yıl ~ Yanıt, güncelleme, arşiv.
+- 6 ay – 30 gün – 5 yıl ~ İlk ikisi yer değiştirmiştir.
+- 30 gün – 1 yıl – 3 yıl ~ Son ikisi yanlıştır.
+- 15 gün – 6 ay – 10 yıl ~ İlk ve son yanlıştır.
+- 3 hafta – 30 gün – 5 yıl ~ İlk ikisi yanlıştır.
+= Yanıt 30 gün, tablo 6 ay, arşiv 5 yıl.
+@q senaryo|3|Oydan yoksunluk|84
+Şirket, ortak Kaan'ın eşinden bina alacak. Genel kurulda bu alım oylanırken Kaan ne yapabilir?
+* Oy kullanamaz ~ Eşiyle şirket arasındaki kişisel iş için oydan yoksundur.
+- Payı oranında oy kullanabilir ~ Kişisel iş istisnadır.
+- Yalnız ret oyu verebilir ~ Oy hakkının tamamı kullanılamaz.
+- Temsilci göndererek oy kullanabilir ~ Temsil yoksunluğu kaldırmaz.
+- Oyları iki kat sayılır ~ Böyle bir kural yoktur.
+= Eşin işi, senin işindir: oy yok.
+@topic m19|3|Davranış kuralları: örnek olaylar|146-172
+@t davranis|Sadakat|Müşteri veya işveren çıkarını kendi çıkarının önünde tutma|161
+@t davranis|Özen ve basiret|Tavsiyeyi araştırılmış, güncel ve güvenilir bilgiye dayandırma|165
+@t davranis|Çıkar çatışması|Kişinin kazancı ile görevinin gerektirdiği tarafsızlığın karşı karşıya gelmesi|169
+@t davranis|Makul çaba|Bilginin kaynağını, güncelliğini, varsayımını ve tarafsızlığını sorgulama|165
+@t davranis|Kötüleyici beyan|Başka kurum veya çalışan hakkında yanlış, itibar zedeleyen açıklama|166
+@t davranis|Yönetici gözetimi|Kurallara uyulmasını sağlayacak süreçleri kurup güncelleme sorumluluğu|164
+@l
+# Hediye ve menfaat|147
+En doğru yol, bağımsızlığı tehdit edebilecek hediyeyi **reddetmektir**. İşverenin bilgisi dışında müşteriden ek kazanç alınacaksa **yazılı izin** gerekir; e-posta da yazılı sayılır (s. 163).
+> Analist, raporunu yazdığı şirketin loca davetini kabul ederse raporunun tarafsızlığı sorgulanır.
+# Piyasa bozucu eylem mi, suç mu?|152
+Piyasa bozucu eylemin yaptırımı **idari para cezasıdır**. İçsel bilginin kullanılmış olması **şart değildir**.
+! Televizyonda "al" deyip ertesi gün kendi paylarını satmak, **iletişim yoluyla** piyasa bozucu eylemdir (s. 153).
+# Doğru anlatım|167
+Koruma amaçlı fonda anaparanın **kesinlikle** alınacağı söylenemez. Geçmiş veriyle test edilen modelin zayıf sonuçları da müşteriye anlatılır.
+# İşten ayrılırken|161
+Müşteri listesi, veri tabanı ve sunumlar götürülmez. Ancak sadakat, **aile yükümlülüklerini ihmal etmeyi** gerektirmez.
+# Çıkar çatışması nerede doğar?|169
+- Tavsiye verdiğin araçta kendi pozisyonun varsa
+- Değerlemeyi yapan, ücreti değerlenen kişiden alıyorsa
+- Büyük müşteriye halka arzda öncelik isteniyorsa
+- Primin, müşterinin yaptığı işlem sayısına bağlıysa
+Amaç bütün çatışmaları yok etmek değil, **doğru yönetmek ve açıklamaktır** (s. 170).
+@s
+D|Hediye|Bağımsızlığı tehdit edebilecek hediye teklifini reddetmek en doğru yoldur.|Tarafsızlık böyle korunur.|147
+Y|Piyasa bozucu eylem|Bir davranışın piyasa bozucu eylem sayılması için içsel bilgi kullanılması şarttır.|İçsel bilgi kullanılmış olması önemli değildir.|152
+D|Piyasa bozucu eylem|Piyasa bozucu eylemler idari para cezasıyla cezalandırılır.|Suçtan ayrı düzenlenmiştir.|152
+Y|Yazılı izin|Müşteriden ek menfaat için alınan izin e-postayla verilirse geçersizdir.|E-posta yazılı iletişim sayılır.|163
+Y|Yönetici sorumluluğu|Yönetici elinden gelen bütün çabayı gösterse de her ihlalde kuralı çiğnemiş sayılır.|Gerekli çaba gösterildiyse ihlal onun kural ihlali anlamına gelmez.|164
+D|Gerçek dışı gösterim|Başkasının analizini kendi yapmış gibi sunmak gerçek dışı gösterimdir.|Analizin doğru olması bunu değiştirmez.|166
+Y|Koruma amaçlı fon|Koruma amaçlı fonda anaparanın alınacağı müşteriye kesin garanti olarak anlatılabilir.|Anaparanın tamamının alınacağı kesin değildir.|167
+D|Sadakat|Sadakat kuralı, önemli ailevi yükümlülüklerin ihmal edilmesini gerektirmez.|Her konuda işveren çıkarı öne konmaz.|161
+D|Çıkar çatışması|Portföyde bulunan senedin kişisel hesaba da alınması çıkar çatışması doğurabilir.|Tipik çatışma durumlarındandır.|170
+Y|Kamuya açık bilgi|Kamu kurumunun sitesindeki yeni veriyi yazılımla herkesten hızlı fark edip kullanmak etik ihlaldir.|Veri kamuya açık olduğundan etik dışı sayılmaz.|171
+@q senaryo|4|Kamuya açık bilgi|171
+Bir yazılım, TÜİK'in sitesine konan enflasyon verisini basın bülteninden önce fark ediyor. Portföy yöneticisi veriyi kullanıp önce kendi tahvillerini, sonra fonun paylarını satıyor. Hangi davranış sorunludur?
+* Kendi işlemini fondan önce yapması ~ Müşteri işlemleri önce gelir.
+- Yazılımla açık veriyi hızlı fark etmesi ~ Veri kamuya açıktır, kitap bunu ihlal saymaz.
+- Enflasyon verisini yatırım kararında kullanması ~ Kamuya açık veri kullanılabilir.
+- Fonun paylarını veri sonrasında satması ~ Araştırmaya dayalı karar olabilir.
+- Hem yazılımı kullanması hem fon adına işlem yapması ~ İkisi de tek başına ihlal değildir.
+= Bilgi serbest olabilir; önce müşteri, sonra sen.
+@q senaryo|4|Yönetici sorumluluğu|164
+Uyum yöneticisi, kişisel işlem yasağını e-postayla duyurmuş ve imza karşılığı herkese dağıtmıştır. Bir portföy yöneticisi yine de yasağı çiğner. Kitaptaki örneğe göre hangisi doğrudur?
+* Uyum yöneticisi görevini yapmıştır ~ Duyuru ve imzalı dağıtım yeterli görülür; uyumu teftiş birimi denetler.
+- Uyum yöneticisi ihlali işlemiş sayılır ~ İhlali yapan portföy yöneticisidir.
+- Portföy yöneticisi kuralı bilmediğini söyleyebilir ~ İmza karşılığı tebliğ edilmiştir.
+- İhlal yalnız fon zarar ettiyse oluşur ~ Zarar şartı yoktur.
+- Kural e-postayla duyurulduğu için geçersizdir ~ E-posta ve imzalı dağıtım yapılmıştır.
+= Duyur ve imzalat; uyumu teftiş denetler.
+@q senaryo|3|Gerçek dışı gösterim|166
+Cem, araştırma birimindeki arkadaşının sağlam analizini televizyonda "hazırladığım çalışma" diye sunuyor. Doğru değerlendirme nedir?
+* Kural ihlalidir ~ Emeği kendisininmiş gibi göstermek gerçek dışı gösterimdir.
+- Analiz sağlamsa ihlal yoktur ~ Doğruluk, sahipliği değiştirmez.
+- Aynı kurumda çalıştıkları için serbesttir ~ Kaynak belirtilmelidir.
+- Yalnız arkadaşı şikâyet ederse ihlaldir ~ Şikâyet şart değildir.
+- Yalnız ücret aldıysa ihlaldir ~ Ücret belirleyici değildir.
+= Doğru analiz de olsa sahibini söyle.
+@q karsilastirma|3|Çıkar çatışması|169
+Aşağıdakilerden hangisinde tipik bir çıkar çatışması yoktur?
+* Müşteriye risk formunu eksiksiz açıklamak ~ Görevin kendisidir.
+- Tavsiye edilen senede kişisel hesapta sahip olmak ~ Kişisel kazanç tavsiyeyi etkileyebilir.
+- Primi müşterinin işlem sayısına göre almak ~ Gereksiz işlem yaptırma isteği doğar.
+- Değerlenen şirketten doğrudan ücret almak ~ Tarafsızlık etkilenebilir.
+- Halka arzda büyük müşteriye öncelik istemek ~ Eşit davranma bozulabilir.
+= Kazancın kararını etkiliyorsa çatışma var.
+@in m1
+@l
+# Sermaye piyasası kurumları ve borsa|3
+Şirket hangi aracı, hangi fiyattan, ne zaman ihraç edeceğini profesyonel yardımla belirler; bu yardımı veren kuruluşlara **sermaye piyasası kurumu** denir (SPKn md. 35). Borsa hem **likidite** hem **itibar** sağlar: kote olan şirket belirli ölçütleri karşılamış demektir.
+@t kurumx|Kotasyon kriteri|Bir şirketin borsaya kabulü için aranan büyüklük ve nitelik ölçütü|3
+@t kurumx|Likidite|Sahip olunan aracın kolayca ve değer kaybetmeden paraya çevrilebilmesi|3
+@s
+D|Borsa|Borsa, işlem gören şirkete likiditenin yanında itibar da kazandırır.|Giriş ölçütlerini karşıladığını gösterir.|3
+Y|Borsa|Borsanın tek işlevi likidite sağlamaktır.|İtibar sağlama işlevi de vardır.|3
+@in m3
+@l
+# Bağımsız denetim nerede zorunlu?|15
+Finansal tablolar **Türkiye Muhasebe Standartlarına** göre hazırlanır; standartları **KGK** yayımlar. Bağımsız denetim halka arzda, borsa başvurusunda, önemli nitelikteki işlemlerde ve şirketi önemli ölçüde etkileyen gelişmelerde istenebilir.
+@s
+D|Finansal raporlama|Türkiye Muhasebe Standartlarını Kamu Gözetimi Kurumu yayımlar.|İhraççılar tablolarını bu standartlara göre hazırlar.|15
+Y|Finansal raporlama|Türkiye Muhasebe Standartlarını yayımlama yetkisi Borsa İstanbul'dadır.|Yetki KGK'dadır.|15
+@in m7
+@l
+# Fonun iki faydası|38
+**Riski dağıtma:** Küçük parayla çok sayıda varlığa ortak olunur. **Profesyonel yönetim:** Portföyü uzman yönetir. Buna karşılık fon malvarlığı **rehnedilemez, haczedilemez, teminat gösterilemez**.
+# MKK'nın sorumluluğu|44
+Kayıtların yanlış tutulmasından MKK ve üyeleri **kusurları oranında** sorumludur. MKK'yı **Kurul** denetler.
+@s
+D|MKK|MKK ve üyeleri yanlış kayıt nedeniyle doğan zarardan kusurları oranında sorumludur.|Sorumluluk hak sahibine karşıdır.|44
+Y|Fon malvarlığı|Yatırım fonunun malvarlığı bankaya teminat olarak gösterilebilir.|Rehnedilemez, haczedilemez ve teminat gösterilemez.|38
+@q senaryo|3|MKK|44
+Yanlış kayıt nedeniyle yatırımcı 100 bin TL zarar ediyor. Kusurun %70'i üye kuruluşta, %30'u MKK'dadır. Sorumluluk nasıl belirlenir?
+* Kusur oranında: 70 ve 30 bin ~ Sorumluluk kusura göredir.
+- Yarı yarıya: 50 ve 50 bin ~ Kusurlar eşit değildir.
+- Tamamı MKK'dan: 100 bin ~ Üyenin kusuru daha fazladır.
+- Tamamı üyeden: 100 bin ~ MKK'nın da kusuru vardır.
+- Yatırımcıdan: 0 TL ödenir ~ Zarar karşılıksız bırakılmaz.
+= MKK ve üye: kusuru kadar.
+@in m9
+@l
+# Güncelleme süreleri|72
+KAP'taki genel bilgiler değişirse ihraççı **en geç 2 iş günü** içinde günceller. %5 ve üzeri paya sahip olanların tablosunu ise **MKK derhâl** günceller.
+# Payları borsada işlem görmeyen ihraççılar|75
+Pay veya oy oranı **%25, %50 veya %67**'ye ulaşır ya da altına düşerse açıklama yapılır.
+! Borsada işlem görende eşik %5'ten başlar; işlem görmeyende **%25'ten** başlar.
+@s
+D|Genel bilgiler|KAP'taki ihraççı bilgisi değişince en geç iki iş gününde güncellenir.|%5 tablosu ayrı kurala tabidir.|72
+Y|Genel bilgiler|%5 ve üzeri paya sahip olanların tablosunu ihraççı ayda bir günceller.|Tabloyu MKK derhâl günceller.|72
+@q karsilastirma|4|Pay eşikleri|75
+Payları borsada işlem görmeyen bir ihraççıda ortağın payı %8'den %26'ya çıkıyor. Açıklama gerekir mi?
+* Evet, %25 eşiği aşılmıştır ~ Bu ihraççılarda eşikler %25, %50, %67'dir.
+- Evet, %10 eşiği aşılmıştır ~ Bu eşik bu grup için sayılmamıştır.
+- Hayır, ilk eşik %50'dir ~ İlk eşik %25'tir.
+- Hayır, borsada işlem görmeyende açıklama olmaz ~ Açıklama yükümlülüğü vardır.
+- Hayır, açıklama yalnız %67'de yapılır ~ %25 ve %50 de eşiktir.
+= Borsa dışı eşikler: 25, 50, 67.
+@in m11
+@l
+# Bağımsız üye adaylığı|108
+Aday listesi genel kuruldan **en az 60 gün önce** Kurula gider; Kurul olumsuz görüşünü **30 gün** içinde bildirir. Son **10 yılda 6 yıldan fazla** aynı şirkette üyelik yapmış olmak bağımsızlığı bozar.
+İstisna: haklı gerekçe ve Kurulun uygun görüşüyle, ölçütlerden bazılarını sağlamayan kişi **en çok 1 yıl** seçilebilir (s. 93).
+@s
+D|Bağımsız üye|Son on yılda altı yıldan fazla üyelik yapan kişi bağımsızlık ölçütünü karşılamaz.|Süre aynı şirketteki üyeliktir.|108
+Y|Bağımsız üye|Bağımsız üye aday listesi genel kuruldan 15 gün önce Kurula gönderilir.|En az 60 gün önce gönderilir.|108
+@q senaryo|4|Bağımsız üye|108
+Aday, aynı şirkette son on yılın yedi yılında yönetim kurulu üyeliği yapmış. Kurulun uygun görüşü alınırsa ne olur?
+* Geçici olarak en çok 1 yıl seçilebilir ~ Haklı gerekçeli istisnadır.
+- Üç yıl için bağımsız üye seçilebilir ~ İstisna bir yılla sınırlıdır.
+- Hiçbir koşulda seçilemez ~ Kurul onayıyla geçici istisna vardır.
+- Ölçütü sağladığı için onay gerekmez ~ Altı yıl aşılmıştır.
+- Süresiz olarak seçilebilir ~ İstisna geçicidir.
+= 10 yılda 6'yı aştıysa: ancak Kurul onayı + 1 yıl.
+@in m13
+@l
+# Fon içinde fon sınırı|124
+| Yatırım | Fon toplam değerine oran |
+| Tek yatırım fonu veya yabancı fon | En çok **%10** |
+| Türkiye'de kurulu tek borsa yatırım fonu | En çok **%20** |
+
+Garantili ve koruma amaçlı fonların fiyatı **ayda en az 2 kez** ilan edilir; borsa dışı türevlerde karşı taraf riski **%20'yi** aşamaz (s. 132).
+# İzahname değişikliği ve birleşme|133
+Değişiklik duyurusu, izin yazısından sonra **6 iş günü** içinde yapılır; yürürlük yayımdan **en az 30 gün** sonradır.
+Birleşmede **değiştirme oranı = devralan fonun birim değeri / sona eren fonun birim değeri**. Yeni pay sayısı = eski pay sayısı / oran (s. 134).
+> 1.000 payın var. Eski fon 2 TL, yeni fon 4 TL: oran 2, yeni pay sayın 500.
+# Gider ve TEFAS|135
+Toplam gider sınırı aşılırsa fazla tutar, dönemi izleyen **5 iş günü** içinde fona iade edilir. **TEFAS**, farklı kurumların fonlarını tek platformda alıp satmayı sağlar.
+@t fonx|TEFAS|Farklı kurucuların fonlarının tek elektronik platformda alınıp satılması|135
+@t fonx|Değiştirme oranı|Birleşen iki fonun birim pay değerlerinin birbirine bölünmesi|134
+@s
+D|Fon sınırları|Türkiye'de kurulu tek bir borsa yatırım fonuna fonun en çok %20'si yatırılabilir.|Diğer tek fonlarda sınır %10'dur.|124
+Y|Garantili fon|Garantili fonların pay fiyatı yılda iki kez hesaplanır.|En az ayda iki kez hesaplanıp ilan edilir.|132
+D|Fon gideri|Gider sınırını aşan tutar dönemi izleyen beş iş günü içinde fona iade edilir.|Kurucu ve portföy saklayıcısı sorumludur.|135
+Y|İzahname değişikliği|İzahname değişikliği duyurulduğu gün yürürlüğe girer.|Yayımdan en az 30 gün sonra yürürlüğe girer.|133

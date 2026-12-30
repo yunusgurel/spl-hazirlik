@@ -1,0 +1,146 @@
+@topic p18|1|Denetçi gözüyle proje, risk alma ve kapanış|4-9, 58-60, 79-80
+@t risksinif|Dış kaynaklı, öngörülemeyen risk|Mevzuat değişikliği veya doğal afet gibi kontrol edilemeyen olay|58
+@t risksinif|Dış kaynaklı, öngörülebilen risk|Pazar, enflasyon veya vergi gibi beklenebilen ama kontrol edilemeyen etken|58
+@t kapan2|Kullanıcı kabul belgesi|Test sonucunu ve beklenen çıktının karşılanıp karşılanmadığını gösteren onay|79
+@t kapan2|Canlıya geçiş kontrol listesi|Her adımın sorumlusunu, zamanını ve sonucunu gösteren belge|79
+@t kapan2|Proje Yönetim Ofisi (PMO)|Süreç kalitesini artırıp başarıyı güvenceye almayı amaçlayan birim|25
+@t kapan2|Proje portföy veritabanı|Projelerin sahibi, hedefi, türü, durumu ve maliyetinin zorunlu kaydı|25
+@l
+# Her projede dört temel soru|7
+| Soru | Konu |
+| Neden yapıyoruz? | Gerekçe, sponsor |
+| Ne üreteceğiz? | Kapsam, bütçe, kaynak |
+| Nasıl izleyeceğiz? | İlerleme kontrolü |
+| Kim, neye göre kabul edecek? | Sonuç kabulü |
+Denetçi ayrıca onay, değişiklik, sorun, maliyet ve raporlama süreçlerini inceler (s. 8-9).
+# Risk ne zaman alınmaz?|59
+- Kurum kaybı **kaldıramayacaksa**
+- Sonuç çok ağırsa
+- Yararı **belirlenmemişse** (s. 60)
+- Hedefe katkısı yetersizse
+Beklenen kazanç, göze alınan zarara **değmelidir**.
+# Canlıya geçiş ve kabul|79
+Kontrol listesi tamamlanır, yedek ve kurtarma planı **test edilir**, kabul belgesinde **teknik ve işlevsel** ölçütler bulunur. Denetim sonuçları PMO'ya aktarılır; açıkların **kök nedeni** bulunur (s. 80).
+! Kabul belgesi "program açıldı" değil, "**istenen işi yapıyor**" demelidir.
+@s
+D|Portföy veritabanı|Proje portföy yönetimi için portföy veritabanı zorunludur.|Sahip, hedef, durum ve maliyet bilgisi tutulur.|25
+Y|Kabul belgesi|Kabul belgesinde yalnız teknik ölçütlerin bulunması yeterlidir.|İşlevsel ölçütler de değerlendirilir.|79
+D|Risk alma|Yararı tanımlanmamış bir risk alınmamalıdır.|Beklenen kazanç net olmalıdır.|60
+Y|Risk alma|Kurumun kaldıramayacağı kayıp, kazanç yüksekse göze alınmalıdır.|Kayba tahammül yoksa risk alınmaz.|59
+D|Risk sınıfları|Enflasyon dış kaynaklı ve öngörülebilen bir risktir.|Yine de proje tarafından kontrol edilemez.|58
+Y|Risk sınıfları|Doğal afet projenin içinden kaynaklanan teknik bir risktir.|Dış kaynaklı, öngörülemeyen ve kontrol edilemeyen risktir.|58
+D|Planlama|Proje planı proje boyunca güncellenir.|Bir kez hazırlanıp değişmeden uygulanmaz.|26
+Y|Kapanış|Denetim açıkları kapanışta çözülünce sonraki projeler için kaydedilmez.|Kök neden bulunur ve prosedür güncellenir.|80
+@q denetim|4|Kabul belgesi|79
+Kabul belgesinde "Sunucu çalışıyor, hata yok" yazıyor. Kullanıcı ise rapor alamıyor. Eksik olan nedir?
+* İşlevsel kabul ölçütü ~ Belge yalnız teknik durumu göstermiş.
+- Sunucunun yedek güç kaynağı ~ Sorun işlevle ilgilidir.
+- Projenin nesne kırılımı ~ Kabul sorununu göstermez.
+- Sponsorun kod incelemesi ~ Sponsorun görevi değildir.
+- Maliyet tahmin yöntemi ~ Kabulle ilgisi yoktur.
+= Çalışıyor mu değil, işi görüyor mu?
+@q karsilastirma|3|Risk sınıfları|58
+Deprem ve vergi artışı proje riski olarak sırasıyla nasıl sınıflandırılır?
+* Dış, öngörülemeyen – dış, öngörülebilen ~ İkisi de kontrol edilemez.
+- Dış, öngörülebilen – dış, öngörülemeyen ~ Eşleşme terstir.
+- İç, teknik – dış, öngörülebilen ~ Deprem iç risk değildir.
+- Dış, öngörülemeyen – iç, teknik ~ Vergi iç risk değildir.
+- İç, teknik – iç, teknik olmayan ~ İkisi de dış kaynaklıdır.
+= Afet öngörülemez, vergi beklenebilir; ikisini de yönetemezsin.
+@q senaryo|3|Risk alma|59
+Projenin kazanç ihtimali yüksek, fakat başarısız olursa şirket iflas edecek. Kitaptaki ölçüte göre karar ne olmalıdır?
+* Risk alınmamalıdır ~ Kurum kaybı kaldıramaz.
+- Kazanç yüksek olduğu için alınmalıdır ~ Kayba tahammül önce gelir.
+- Risk kayda geçirilmeden alınmalıdır ~ Kayıtsızlık riski artırır.
+- Karar proje çalışanlarının oyuna bırakılmalıdır ~ Ölçüt bu değildir.
+- Kazanç iki katına çıkarsa kaygı kalmaz ~ Kaybın büyüklüğü değişmez.
+= Kaldıramayacağın kaybı göze alma.
+@topic p19|2|Test, veri bütünlüğü ve sürüm denetimi|143-181
+@t surum|Check-in|Bir öğeyi kontrollü ortama geri koyma|160
+@t test3|Karma (sandviç) test|Modüllerin bir kısmını üstten, bir kısmını alttan birleştirerek sınama|147
+@t test3|Uyumluluk testi|Çıktıların metodoloji, standart ve hedef ortama uygunluğunu inceleme|156
+@t test3|Veri bütünlüğü testi|Veritabanındaki kaydın doğru, tam, tutarlı ve yetkili olduğunu sınama|156
+@t test3|İzlenebilirlik matrisi|Her gereksinimin tasarım ve teste taşındığını gösteren tablo|174
+@t metrik|Hatalı build oranı|Birleştirilen kodun derlenip çalışmama sıklığı|180
+@l
+# Tümdengelim ve tümevarım|159
+| | Üstten alta | Alttan üste |
+| İlk görülen | Ana işlev | Alt modül hataları |
+| Zayıf yan | Alt hata geç bulunur | Birleştirme sona kalır |
+**Karma** yöntem ikisini birlikte kullanır (s. 147).
+# RFP'ye yazılacaklar|143
+Ölçeklenebilirlik, birlikte çalışma, **finansal istikrar**, **kaynak kod mevcudiyeti**, müşteri referansı, dokümantasyon, kabul testi, destek ve ürün deneyimi. Gizli projede tedarikçilerle **gizlilik sözleşmesi** yapılır.
+# İyi hata kaydı|181
+Ortam (test, kabul, canlı), cihaz veya tarayıcı, kullanıcı rolü, **adım adım oluşum**, öncelik ve tür yazılır. Yüksek öncelikte **iş etkisi** açıklanır.
+# Test otomasyonu|178
+Her kod güncellemesinde çalışır. En uygun alanlar: **regresyon**, kritik iş akışı, arayüz kontrolü. İzlenen ölçüler: entegrasyon süresi, hatalı build oranı, test başarısı, çözüm süresi (s. 180).
+# Denetçi neye bakar?|160
+Hata takibi, kritik raporların doğruluğu, paralel test ve kabul sonuçları, kullanıcı görüşmesi, güvenliğin tasarlandığı gibi çalışması.
+@s
+D|Veri bütünlüğü|Veri bütünlüğü testi veriye erişim yetkisini de kontrol eder.|Doğruluk ve tutarlılıkla birlikte incelenir.|157
+Y|Tümevarım|Aşağıdan yukarı yaklaşımda ana işlev ilk günden görülür.|Önce alt modüller sınanır; üst düzey birleştirme sona kalır.|159
+D|Karma test|Karma entegrasyon testi iki yaklaşımı birlikte kullanır.|Modüllerin bir kısmı üstten, bir kısmı alttan sınanır.|147
+Y|Test otomasyonu|Regresyon testleri otomasyona uygun değildir.|Otomasyona en uygun testlerdendir.|178
+D|Hata kaydı|Hata kaydında hatanın oluştuğu ortam ve adımlar yazılır.|Hatanın yeniden üretilmesini sağlar.|181
+Y|RFP|Teklif talebinde kaynak kodun erişilebilirliği sorulmaz.|Değerlendirilmesi gereken unsurlardandır.|143
+D|İzlenebilirlik|İzlenebilirlik matrisi gereksinimin süreçte kaybolmadığını gösterir.|Denetçi için önemli bir kanıttır.|174
+Y|Görevler ayrılığı|İşlemi başlatan kişinin aynı işlemi onaylaması uygundur.|Bir kişi bu adımlardan yalnız birini yapmalıdır.|165
+@q denetim|4|Hata kaydı|181
+Hata kaydında yalnız "Ekran bozuk, acil" yazıyor. Geliştirici hatayı bulamıyor. En çok hangi bilgi işe yarar?
+* Ortam, kullanıcı rolü ve oluşum adımları ~ Hata yeniden üretilebilir.
+- Hatayı yazanın kıdemi ve birimi ~ Hatanın nedenini göstermez.
+- Projenin toplam bütçesi ve süresi ~ Hatayla ilgisi yoktur.
+- Kayıttaki "acil" sözcüğünün tekrarı ~ Bilgi eklemez.
+- Yazılımın satın alma tarihi ve fiyatı ~ Oluşumu açıklamaz.
+= Nerede, kim, hangi adımla?
+@q senaryo|3|İzlenebilirlik|174
+Müşterinin istediği bir özellik tasarımda var ama hiçbir testte yok; canlıda çalışmadığı görülüyor. Hangi araç bunu önceden gösterirdi?
+* İzlenebilirlik matrisi ~ Gereksinimi teste bağlar.
+- Gantt şeması ~ Takvimi gösterir.
+- Karar ağacı ~ Seçenekleri karşılaştırır.
+- Bellek dökümü ~ Çalışma anındaki veriyi gösterir.
+- S-eğrisi ~ Harcamanın zamana dağılımını gösterir.
+= Her gereksinimin bir testi olmalı.
+@q karsilastirma|3|Test yaklaşımları|159
+Ekip yöneticilere ana ekranı en erken göstermek istiyor. Hangi yaklaşım uygundur, bedeli nedir?
+* Yukarıdan aşağı; alt hatalar geç bulunur ~ Üst işlev önce görülür.
+- Aşağıdan yukarı; alt hatalar geç bulunur ~ Bu yöntemde alt hata erken bulunur.
+- Yukarıdan aşağı; ana işlev en son görülür ~ Tam tersidir.
+- Aşağıdan yukarı; ana işlev ilk gün görülür ~ Üst düzey sona kalır.
+- Büyük patlama; hatanın yeri hemen bulunur ~ Her şey birden birleşince yer bulmak zorlaşır.
+= Ekranı erken görürsün, alttaki hatayı geç.
+@in p4
+@l
+# Yazılım maliyetini ne artırır?|33
+Kaynak kod dili, yürütme süresi kısıtı, depolama kısıtı, hedef makine, **güvenlik ortamı** ve **personel deneyimi**. Tahmin proje boyunca güncellenir. Web veya karmaşık yazılımda **COCOMO** gibi başka yöntemler daha uygun olabilir (s. 31).
+@s
+D|Maliyet sürücüleri|Personel deneyimi yazılım maliyetini etkileyen etkenlerdendir.|Güvenlik ortamı ve kod dili de etkiler.|34
+Y|Maliyet tahmini|Maliyet tahmini proje başında bir kez yapılır ve değiştirilmez.|Proje ilerledikçe güncellenir.|30
+@in p5
+@l
+# PERT ve zaman kutulamanın zayıf yanı|38
+PERT'in üç tahmini **öznel yargıya** dayanır ve kesin tarih değil, olası aralık verir (s. 66). Zaman kutulama **esnekliği azaltır**, işi monotonlaştırabilir (s. 43).
+@s
+D|PERT|PERT'teki üç süre tahmini kişisel yargıya dayandığı için yanılabilir.|Sübjektif oluşu zayıf yanıdır.|38
+Y|Zaman kutulama|Zaman kutulama beklenmeyen sorunlarda sınırsız esneklik sağlar.|Esnekliği sınırlıdır.|43
+@in p12
+@l
+# RAD ve DevOps'un sınırları|120
+RAD, **güvenlik ve taşınabilirlik** gibi işlev dışı gereksinimleri geri planda bırakabilir. DevOps hızlı dağıtım sağlar; bu yüzden **erişim yetkisi ve işlem kaydı** daha da önemlidir (s. 127-128).
+@s
+D|RAD|RAD güvenlik gibi işlev dışı gereksinimleri yeterince öne çıkarmayabilir.|Kalite tanımı daha çok kullanıcı işlevine dayanır.|120
+Y|DevOps|DevOps'ta hızlı dağıtım yapıldığından işlem kaydı tutmaya gerek kalmaz.|İzlenebilirlik ve kayıt daha da önemlidir.|128
+@in p13
+@l
+# CASE ve 4GL'nin bedeli|130
+CASE'te ilk dönemde öğrenme nedeniyle **verim düşer**, maliyet artar. 4GL insan diline yakındır ama **daha yavaş** çalışabilir ve **daha çok kaynak** kullanabilir (s. 135).
+@s
+D|4GL|4GL programları daha yavaş çalışabilir ve daha çok kaynak isteyebilir.|Buna karşılık geliştirme hızlanır.|135
+Y|CASE|CASE aracı kullanılmaya başlandığı ilk gün verimi mutlaka artırır.|İlk aşamada öğrenme nedeniyle verim düşük olur.|130
+@in p11
+@l
+# Paket programı uyarlama|107
+Satın alınan pakette önce **parametre ayarı** denenir; kodu değiştirmek son seçenektir. Gerekirse diğer sistemlerle **arayüz** geliştirilir.
+@s
+D|Yapılandırma|Paket programda kod değiştirmek yerine genellikle parametre ayarı kullanılır.|Güncelleme ve bakım kolaylaşır.|107
+Y|Yapılandırma|Satın alınan paket hiçbir ayar yapılmadan her işletmeye tam uyar.|İşletme gereksinimine göre yapılandırılır.|107

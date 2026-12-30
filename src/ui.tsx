@@ -10,11 +10,18 @@ const P: Record<string, string> = {
   exam: 'M12 7v5l3 2M12 4a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9 1h6',
   stats: 'M4 20V10M10 20V4M16 20v-7M21 20H3',
   back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', gear: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 4v6M8 14v6',
+  star: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z', flag: 'M5 21V4M5 4h13l-3 4.5 3 4.5H5', play: 'M7 4.5v15l12-7.5z', stop: 'M6 6h12v12H6z', card: 'M4 7h13v13H4zM8 7V3h13v13h-4', list: 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01', duel: 'M7 21v-8M17 21V8M12 21V3M3 21h18', share: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8',
   check: 'M5 12l5 5 9-10', x: 'M6 6l12 12M18 6L6 18',
 }
 export const Icon = ({ n, size = 22 }: { n: string; size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={P[n]} /></svg>
 )
+/** Paylaş menüsünü açar, yoksa panoya kopyalar. */
+export const share = async (text: string): Promise<'shared' | 'copied' | 'no'> => {
+  try { if (navigator.share && matchMedia('(pointer:coarse)').matches) { await navigator.share({ text }); return 'shared' } } catch (e) { if ((e as Error).name === 'AbortError') return 'shared' }
+  try { await navigator.clipboard.writeText(text); return 'copied' } catch { return 'no' }
+}
+export const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 export const Bar = ({ v, tone, label }: { v: number; tone?: string; label: string }) => (
   <div className={'bar ' + (tone ?? '')} role="progressbar" aria-label={label} aria-valuenow={Math.round(v * 100)} aria-valuemin={0} aria-valuemax={100}><i style={{ width: Math.max(0, Math.min(1, v)) * 100 + '%' }} /></div>
 )

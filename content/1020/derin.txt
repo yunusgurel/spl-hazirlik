@@ -1,0 +1,216 @@
+@topic y20|3|BSYUE Tebliği: varlık, erişim, uygulama ve mobil güvenlik|120-137
+@t env|Hizmet envanteri|Hizmetin tanımı, kullanıcıları, sahibi, seviye taahhüdü ve bağımlılıklarının kaydı|133
+@t env|Süreç envanteri|Tanım, sahip, girdi-çıktı ve bağımlılıkların kaydı|133
+@t uyg|Oturum zaman aşımı|İşlem yapılmayan bağlantının belirli süre sonunda kapatılması veya kilitlenmesi|122
+@t uyg|Yapılandırma ayarı|Her bileşen türü için belirlenen temel güvenli değer|122
+@t uyg|Kalıcı çerez|Tarayıcıda oturumdan sonra da duran, süresi sınırlandırılması gereken kayıt|129
+@t uyg|Olay müdahale planı|İhlalde yapılacakları anlatan, yılda en az bir kez denenen belge|135
+@t uyg|Korelasyon kuralı|Farklı kayıtları birlikte değerlendirip olası saldırıyı erken bildiren ölçüt|135
+@l
+# Yılda en az bir kez|120
+| İş | Sayfa |
+| Görevler ayrılığını gözden geçirme | 120 |
+| Klima, UPS, jeneratör, yangın sistemi bakımı | 120 |
+| Dış hizmet değerlendirme raporu | 125 |
+| Risk analizi | 132 |
+| Olay müdahale planı testi | 135 |
+! Tebliğ sorularında en sık karşılaşacağın süre: **yılda en az bir**.
+# Diğer süreler|132
+- İç denetimi yapacak kişinin SPL'ye bildirimi: işe başlamadan sonra **10 iş günü**
+- Sızma testi raporu: tamamlanınca **1 ay** içinde, en geç izleyen yılın **31 Ocak** günü (s. 133)
+- Birincil sistem tümden devre dışıysa faaliyete dönüş: en geç **24 saat** (s. 137)
+- Kamera kaydı: borsa, MKK, Takasbank, geniş yetkili aracı kurum ve kripto hizmet sağlayıcıda **en az 1 yıl** (s. 120)
+# Uygulama ortamları|128
+**Geliştirme, test ve gerçek ortam** ayrılır. Geliştirici, zorunlu olmadıkça gerçek ortama erişemez. Canlıya almadan önce kabul ölçütleri belirlenir ve **onay** alınır.
+# Müşteri işleminde ispat|129
+İki faktörlü kimlik doğrulama yoksa, işlemi müşterinin yaptığını **işletme ispatlar**.
+# Mobil uygulama|137
+Aynı hesapla **birden fazla cihazda eş zamanlı oturum** engellenir. Cihaz üreticisinin yönettiği PIN veya parmak izi, tek başına "müşterinin bildiği" ya da "biyometrik" unsur **sayılmaz**.
+@s
+D|İspat yükü|İki faktörlü doğrulama kullanılmayan işlemi müşterinin yaptığını işletme ispatlar.|İspat yükümlülüğü işletmededir.|129
+Y|İspat yükü|İki faktörlü doğrulama olmasa da işlemi yapmadığını müşteri ispatlamalıdır.|Bu durumda ispat yükü işletmeye aittir.|129
+D|Ortamlar|Geliştirme, test ve gerçek ortamlar birbirinden ayrılır.|Yetkisiz erişim ve değişiklik riski azalır.|128
+Y|Ortamlar|Uygulama geliştiricilerin gerçek ortama sürekli erişmesi esastır.|Zorunlu olmadıkça erişimleri engellenir.|128
+D|Sızma testi|Sızma testi raporu tamamlanmasından sonra bir ay içinde Kurula gönderilir.|Son sınır izleyen yılın 31 Ocak günüdür.|133
+Y|Süreklilik|Birincil sistem tümden devre dışı kalırsa faaliyete en geç yetmiş iki saatte dönülür.|En geç yirmi dört saat içinde dönülmesi esastır.|137
+D|Olay müdahalesi|Olay müdahale planı yılda en az bir kez test edilir.|Sonuçlar üst yönetime raporlanır.|135
+Y|Mobil uygulama|Aynı hesapla birden çok cihazda eş zamanlı oturum açılmasına izin verilmelidir.|Eş zamanlı oturum engellenir.|137
+D|İç denetçi bildirimi|BS iç denetimini yapacak kişi, işe başladıktan sonra 10 iş günü içinde SPL'ye bildirilir.|Bildirimi kurum yapar.|132
+Y|Bulut hizmeti|Bulut hizmeti alımı dışarıdan hizmet alımı sayılmaz.|Tebliğ bulutu dışarıdan hizmet alımı olarak değerlendirir.|125
+D|Yapılandırma|Yapılandırma ayarındaki değişiklik gerekçesiyle kaydedilir.|Değişiklik yönetimi içinde ele alınır.|122
+Y|Taşınabilir ortam|Taşınabilir bellek kullanımı için iş gereksinimi yeterlidir, onay aranmaz.|Bilgi güvenliği sorumlusunun onayı da aranır.|122
+@q senaryo|4|Sızma testi|133
+Sızma testi raporu 20 Kasım 2026'da tamamlanıyor. Kurula en geç ne zaman gönderilmelidir?
+* 20 Aralık 2026 ~ Tamamlanmadan sonra bir ay içindedir.
+- 31 Ocak 2027 ~ Bu dış sınırdır; bir aylık süre önce dolar.
+- 31 Aralık 2026 ~ Böyle bir tarih yoktur.
+- 30 Kasım 2026 ~ Süre on gün değildir.
+- 20 Mayıs 2027 ~ Altı aylık süre yoktur.
+= Önce 1 ay; hiçbir durumda 31 Ocak'ı geçme.
+@q senaryo|4|Sızma testi|133
+Rapor 15 Ocak 2027'de tamamlanıyor ve 2026 yılının testine ait. Kurula en geç ne zaman gönderilir?
+* 31 Ocak 2027 ~ Bir aylık süre bu dış sınırı aşamaz.
+- 15 Şubat 2027 ~ Bir ay dolmadan 31 Ocak sınırı gelir.
+- 28 Şubat 2027 ~ Dış sınır aşılmıştır.
+- 15 Ocak 2028 ~ Bir yıllık süre yoktur.
+- 31 Mart 2027 ~ Böyle bir tarih yoktur.
+= 1 ay ile 31 Ocak'tan hangisi önceyse o.
+@q denetim|4|İspat yükü|129
+Müşteri "Bu transferi ben yapmadım" diyor. Aracı kurum yalnız parola ile giriş istemiş. Doğru değerlendirme nedir?
+* İşlemi müşterinin yaptığını kurum ispatlamalıdır ~ İkinci faktör kullanılmamıştır.
+- Parola doğru girildiyse müşteri sorumludur ~ Tek faktör ispat yükünü müşteriye geçirmez.
+- Müşteri ispat edemezse talebi reddedilir ~ Yük müşteride değildir.
+- Sorumluluk parolayı seçen müşteride kalır ~ Kurumun kontrol eksiği vardır.
+- İspat yükü internet sağlayıcısındadır ~ Tebliğ işletmeyi yükümlü tutar.
+= Tek faktör kullanan, ispatı da üstlenir.
+@q denetim|4|Ortamlar|128
+Geliştirici, testini yaptığı kodu kendi hesabıyla gerçek ortama yüklüyor; onay kaydı yok. Kaç temel kontrol eksiktir?
+* İki: ortam erişimi ve onay ~ Geliştirici erişimi sınırlanır, geçiş onaylanır.
+- Bir: yalnız geçiş onayı ~ Erişim de uygun değildir.
+- Bir: yalnız ortam erişimi ~ Onay kaydı da yoktur.
+- Sıfır: test yapılmış olması yeterlidir ~ Test tek başına yetmez.
+- Sıfır: geliştirici kodu en iyi bilen kişidir ~ Bilgi, görev ayrımını kaldırmaz.
+= Yazan yüklemez; yüklenen onaylanır.
+@q karsilastirma|3|Süreler|132
+Sızma testi raporu, iç denetçi bildirimi ve birincil sistem çökünce faaliyete dönüş için süreler sırasıyla nedir?
+* 1 ay – 10 iş günü – 24 saat ~ Rapor, bildirim, süreklilik.
+- 10 iş günü – 1 ay – 24 saat ~ İlk ikisi yer değiştirmiştir.
+- 1 ay – 6 iş günü – 72 saat ~ Son ikisi yanlıştır.
+- 3 ay – 10 iş günü – 48 saat ~ İlk ve son yanlıştır.
+- 1 ay – 24 saat – 10 iş günü ~ Son ikisi yer değiştirmiştir.
+= Rapor 1 ay, denetçi 10 iş günü, sistem 24 saat.
+@topic y21|3|Denetim ekibi, staj, rapor teslimi ve bulgu kodları|97-110, 149-157
+@t den22|Özel bağımsız denetim|Halka arz, birleşme veya tasfiye için belirli tarihli tabloların incelenmesi|98
+@t den22|Tam zamanlılık|Denetçinin mevcut çalışma ortamında sürekli faaliyet göstermesi|105
+@t bulgu|KZ|Kontrol zayıflığı bulgusunun rapordaki kısaltması|157
+@t bulgu|KD|Kayda değer kontrol eksikliğinin rapordaki kısaltması|157
+@t bulgu|ÖK|Önemli kontrol eksikliğinin rapordaki kısaltması|157
+@l
+# Üç denetim türü|97
+| Tür | Ne zaman? | Sonuç |
+| Bağımsız denetim | Yıllık tablolar | **Görüş** |
+| Sınırlı denetim | Ara dönem | **Sonuç** (görüş değil) |
+| Özel denetim | Halka arz, birleşme, bölünme, devir, tasfiye | **Görüş** |
+# Ekip ve staj|105
+- Ekip: en az **3 asil + 3 yedek**; denetimi en az **3 kişi** yapar (s. 109)
+- Staj: fiilen en az **2 yıl**; eğitim **4 ay** ve en az **200 saat**
+- Yeterliğini kaybeden denetçi: **6 iş günü** içinde Kurula bildirilir
+Yarı zamanlı ders vermek **tam zamanlılığa engel değildir**.
+# Raporun kesinleşmesi|110
+Rapor, **sorumlu ortak başdenetçi imzalayınca** kesinleşir. En geç **izleyen ilk iş günü** mesai bitimine kadar müşterinin yönetim kurulu başkanlığına teslim edilir.
+Denetimden sorumlu komite **3 ayda en az bir, yılda en az 4 kez** toplanır.
+# Bulgu numarası|157
+Bulgular her yıl **1'den başlar** ve üç haneli yazılır: 001, 002… Kod: **KZ** zayıflık, **KD** kayda değer, **ÖK** önemli. Sonraki dönemde numara **değişmez**.
+! Yetki koşullarındaki değişiklik **6 iş günü** içinde Kurula bildirilir (s. 149).
+@s
+D|Rapor|Bağımsız denetim raporu sorumlu ortak başdenetçi imzalayınca kesinleşir.|Teslim ayrı bir adımdır.|110
+Y|Rapor|Denetim raporu imzadan sonra bir ay içinde müşteriye teslim edilir.|En geç izleyen ilk iş günü mesai bitimine kadar teslim edilir.|110
+D|Ekip|Denetim ekibi en az üç asil ve üç yedek olmak üzere altı kişiden oluşur.|Denetim en az üç kişiyle yürütülür.|109
+Y|Tam zamanlılık|Tam zamanlı denetçi yarı zamanlı ders veremez.|Yarı zamanlı öğretim engel değildir.|105
+D|Komite|Denetimden sorumlu komite yılda en az dört kez toplanır.|En az üç ayda bir toplanması gerekir.|110
+Y|Sınırlı denetim|Sınırlı bağımsız denetimde denetçi görüş bildirir.|Görüş değil, sonuç bildirir.|97
+D|Özel denetim|Özel bağımsız denetim, güvence düzeyi bakımından bağımsız denetimle aynıdır.|İkisinde de görüş bildirilir.|97
+Y|Bulgu numarası|Bulgu numarası sonraki yıl aynı bulgu sürse bile yeniden verilir.|Numara sonraki dönemlerde değiştirilmez.|157
+D|Bulgu kodları|ÖK kısaltması önemli kontrol eksikliğini gösterir.|KZ kontrol zayıflığı, KD kayda değer eksikliktir.|157
+Y|Staj|Denetçi yardımcısının stajı fiilen en az altı ay sürer.|Fiilen en az iki yıl sürer.|105
+@q karsilastirma|4|Denetim türleri|97
+I. Şirket halka arz için belirli tarihli tablolarını denetletiyor. II. Şirketin altı aylık tabloları inceleniyor. Türleri ve bildirilenler nedir?
+* Özel – görüş; sınırlı – sonuç ~ Halka arz özel denetimdir, ara dönemde görüş verilmez.
+- Sınırlı – sonuç; özel – görüş ~ I ve II yer değiştirmiştir.
+- Özel – sonuç; sınırlı – görüş ~ Bildirilenler yer değiştirmiştir.
+- Bağımsız – görüş; özel – görüş ~ II ara dönemdir.
+- Sınırlı – görüş; sınırlı – sonuç ~ I halka arz içindir.
+= Halka arz özel + görüş, ara dönem sınırlı + sonuç.
+@q karsilastirma|3|Bulgu kodları|157
+Raporda 007-ÖK, 012-KZ ve 015-KD kodları var. En ağırdan en hafife sıralama nasıldır?
+* 007 – 015 – 012 ~ Önemli, kayda değer, zayıflık.
+- 007 – 012 – 015 ~ Kayda değer eksiklik zayıflıktan ağırdır.
+- 012 – 015 – 007 ~ Sıra terstir.
+- 015 – 007 – 012 ~ En ağırı önemli eksikliktir.
+- 015 – 012 – 007 ~ Numara büyüklüğü önem göstermez.
+= ÖK > KD > KZ; sayı yalnız sıra numarasıdır.
+@q senaryo|3|Rapor teslimi|110
+Sorumlu ortak başdenetçi raporu cuma günü imzalıyor. Pazartesi iş günü. Rapor en geç ne zaman teslim edilir?
+* Pazartesi mesai bitimine kadar ~ İzleyen ilk iş günüdür.
+- Cuma mesai bitimine kadar ~ İzleyen iş gününe kadar süre vardır.
+- Altı iş günü içinde ~ Bu süre başka bildirimlere ilişkindir.
+- Bir ay içinde ~ Bu süre sızma testi raporu içindir.
+- Genel kurul gününe kadar ~ Böyle bir süre yoktur.
+= İmza → izleyen ilk iş günü.
+@in y5
+@l
+# Risk değerlendirmesi ne zaman yapılır?|42
+**Yılda en az bir kez** ve yeni tehdit gibi riski artıran durumlarda tekrarlanır. Risk aktarımı olayın olma ihtimalini değiştirmez, **sonucunu telafi eder**. Yaygın çerçeveler: **ISO 31000** ve **COSO**.
+# İnsan kaynağında iki hata|39
+Çalışanın zamanını **%100 verimli** saymak ve yalnız **kişi sayısına** bakmak. Kontroller: zorunlu tatil, iş rotasyonu, görevler ayrılığı, eğitim.
+@s
+D|Kaynak planlama|Kaynak planında çalışanın tüm zamanını verimli saymak yaygın bir hatadır.|Yetkinlik de hesaba katılmalıdır.|39
+Y|Kaynak planlama|İnsan kaynağı planında kişi sayısını bilmek yeterlidir.|Yetkinlik ve yeterlilik de değerlendirilir.|39
+@q senaryo|3|Zorunlu tatil|39
+Bir çalışanın hileyi ancak her gün iş başında olduğu için gizleyebildiğinden şüpheleniliyor. Hangi kontrol bunu ortaya çıkarabilir?
+* Zorunlu tatil ~ İşi başkası yapınca düzensizlik görünür.
+- Fazla mesai ~ Çalışanı yerinde tutar.
+- Kişi sayısını azaltma ~ Yetkiyi tek kişide toplar.
+- Performans primi ~ Hileyi ortaya çıkarmaz.
+- Parola süresini uzatma ~ Riski azaltmaz.
+= Yerine başkası bakınca gizli iş ortaya çıkar.
+@in y12
+@l
+# İyi rapor ve takip|91
+Rapor **açık, kısa, tarafsız** olur; bulgu tek başına anlaşılır. Önem düzeyi: **kritik, yüksek, orta, düşük**.
+Düzeltmeyi **denetlenenin yönetimi** yapar; denetçi yanıtın yeterliliğini değerlendirir ve sonucu izler (s. 94).
+# Tasarım mı, işletim mi?|88
+Önce kontrolün **tasarımı** riski karşılıyor mu diye bakılır, sonra **uygulanıyor mu** diye test edilir. En çok riski azaltan kontrollere **anahtar kontrol** denir.
+@t raporx|Anahtar kontrol|Etkin çalışması sürecin riskini önemli ölçüde düşüren temel önlem|88
+@s
+D|Takip|Bulguların düzeltilmesinden denetlenenin yönetimi sorumludur.|Denetçi yeterliliği değerlendirip izler.|94
+Y|Takip|Bulgular için çözümü uygulamak denetçinin görevidir.|Uygulama yönetimin sorumluluğudur; denetçi izler.|94
+@in y16
+@l
+# İç denetimin çalışmasını kullanma|145
+**BDS 610**, denetçinin iç denetçi çalışmasını ne zaman kullanabileceğini düzenler. İşletmede iç denetim **yoksa uygulanmaz**. BDS 315 riskleri belirlemeyi, BDS 500 kanıtı, BDS 520 analitik prosedürü, BDS 530 örneklemeyi düzenler (s. 152-153).
+@t bds|BDS 315|Önemli yanlışlık risklerini belirleme ve değerlendirme standardı|145
+@t bds|BDS 500|Yeterli ve uygun denetim kanıtına ilişkin standart|152
+@t bds|BDS 520|Analitik prosedürlere ilişkin standart|153
+@t bds|BDS 530|Denetimde örneklemeye ilişkin standart|153
+@t bds|BDS 610|İç denetçilerin çalışmalarını kullanmaya ilişkin standart|145
+@t bds|BDS 705|Olumlu görüş dışındaki görüşlere ilişkin standart|155
+@s
+D|BDS|BDS 610, denetçinin iç denetim çalışmasını kullanmasını düzenler.|İç denetim fonksiyonu yoksa uygulanmaz.|145
+Y|BDS|Örneklemeye ilişkin esaslar BDS 705'te yer alır.|Örnekleme BDS 530'dadır; 705 olumlu dışı görüşlerle ilgilidir.|155
+@q karsilastirma|3|BDS standartları|153
+Kanıt, analitik prosedür ve örnekleme standartları sırasıyla hangisidir?
+* 500 – 520 – 530 ~ Kanıt, analitik, örnekleme.
+- 520 – 500 – 530 ~ İlk ikisi yer değiştirmiştir.
+- 500 – 530 – 520 ~ Son ikisi yer değiştirmiştir.
+- 315 – 500 – 610 ~ Üçü de uyuşmaz.
+- 705 – 520 – 530 ~ 705 görüş türlerine ilişkindir.
+= 500 kanıt, 520 analiz, 530 örnek.
+@in y18
+@l
+# COSO'nun iki çerçevesi|180
+| | Bileşen | İlke |
+| İç kontrol | 5 | **17** (s. 178) |
+| Kurumsal risk yönetimi | 5 | **20** |
+
+Kurumsal risk yönetiminin bileşenleri: yönetişim ve kültür, strateji ve hedef, performans, gözden geçirme, bilgi-iletişim-raporlama.
+# Hilede sorumluluk|185
+Hileyi önleme ve bulma sorumluluğu öncelikle **işletme yönetimindedir**. Denetçi gerektiğinde adli bilişim uzmanı görevlendirebilir.
+@s
+D|COSO|COSO kurumsal risk yönetimi çerçevesi 5 bileşen ve 20 ilkeden oluşur.|Yönetişim ve kültür diğerlerinin temelidir.|180
+Y|Hile|Hileyi önlemenin esas sorumlusu bağımsız denetçidir.|Esas sorumluluk işletme yönetimindedir.|185
+@in y19
+@l
+# Ücret bağımlılığı|193
+Kamu yararını ilgilendiren müşteriden alınan ücret, **iki yıl üst üste** denetim şirketinin toplam ücretinin **%15'ini** aşarsa durum üst yönetime açıklanır ve önlem değerlendirilir.
+@s
+D|Ücret bağımlılığı|Tek müşteriden iki yıl üst üste toplam ücretin %15'inden fazlası alınırsa tehdit değerlendirilir.|Kamu yararını ilgilendiren müşteriler içindir.|193
+Y|Bağımsızlık|Denetçinin yalnızca zihnen bağımsız olması yeterlidir, dış görünüş önemsizdir.|Hem esasta hem şekilde bağımsızlık gerekir.|193
+@q senaryo|4|Ücret bağımlılığı|193
+Kamu yararını ilgilendiren bir müşterinin payı, denetim şirketinin gelirinde iki yıldır %18 ve %17'dir. Ne yapılmalıdır?
+* Üst yönetime açıklanıp önlem değerlendirilmelidir ~ %15 iki yıl üst üste aşılmıştır.
+- Yeni bir işlem gerekmez, sınır %20'dir ~ Sınır %15'tir.
+- Sözleşme aynı gün feshedilmelidir ~ Önce açıklama ve önlem gelir.
+- Müşterinin ücreti iki katına çıkarılmalıdır ~ Bağımlılık artar.
+- Üçüncü yılın da aşılması beklenmelidir ~ Ölçüt iki yıldır.
+= 2 yıl + %15 → açıkla, önlem al.
